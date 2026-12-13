@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="blue">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume &amp; CV Builder | Aditya Pali Bogati</title>
+<meta name="description" content="Create professional resumes, CVs, cover letters and career documents with 39 real template designs, a live drag-and-drop editor, offline smart writing help and PDF / Word export.">
+<meta name="theme-color" content="#0d1426">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Resume &amp; CV Builder | Aditya Pali Bogati">
+<meta property="og:description" content="Create professional resumes, CVs, cover letters and career documents with 39 real template designs, a live drag-and-drop editor, offline smart writing help and PDF / Word export.">
+<meta property="og:url" content="student-resume-builder/builder.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="student-resume-builder/builder.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Career Docs Studio — Resume & CV Builder",
+  "description": "All-in-one resume, CV, cover letter and career document builder with 39 template designs, a live A4 editor and PDF / Word export.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "author": { "@type": "Person", "name": "Aditya Pali Bogati" },
+  "url": "student-resume-builder/builder.html"
+}
+</script>
+<link rel="icon" href="../assets/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="builder.css">
+</head>
+<body data-view="home">
+
+<a class="rb-skip" href="#rb-main">Skip to content</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="rb-header" id="rb-header">
+  <nav class="rb-nav" aria-label="Builder navigation">
+    <a class="rb-logo" href="builder.html">
+      <span class="rb-logo-mark">📄</span>
+      <span class="rb-logo-t"><b>Career Docs</b><i>Resume · CV · Letters</i></span>
+    </a>
+    <ul class="rb-menu" id="rb-menu">
+      <li><a href="#rb-home" data-nav="home" class="is-on">Home</a></li>
+      <li><a href="#rb-categories" data-nav="categories">Categories</a></li>
+      <li><a href="#rb-templates" data-nav="templates">Templates</a></li>
+      <li><a href="#rb-how" data-nav="how">How it works</a></li>
+      <li><a href="#" data-nav="dashboard">Dashboard</a></li>
+    </ul>
+    <div class="rb-utils">
+      <button class="rb-ibtn" id="rb-theme" aria-label="Toggle dark / light mode" title="Theme">🌙</button>
+      <a class="rb-ibtn" href="../index.html" aria-label="Back to the main website" title="Back to portfolio">🏠</a>
+      <button class="rb-btn rb-btn-primary rb-sm" id="rb-new-doc">＋ New document</button>
+      <button class="rb-burger" id="rb-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="rb-main">
+
+<!-- ============================ HOME VIEW ============================ -->
+<div id="view-home">
+
+  <!-- HERO -->
+  <section class="rb-hero" id="rb-home">
+    <div class="rb-hero-bg" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="rb-hero-in">
+      <div class="rb-hero-copy">
+        <span class="rb-eyebrow">✨ All-in-one career document studio</span>
+        <h1>Your Career Journey Starts With a <em>Perfect Resume!</em></h1>
+        <p>Create professional resumes, CVs, cover letters, and career documents with beautiful templates and smart AI assistance.</p>
+        <div class="rb-hero-cta">
+          <button class="rb-btn rb-btn-primary rb-lg" data-start="resume">Create My Resume</button>
+          <a class="rb-btn rb-btn-ghost rb-lg" href="#rb-templates">Explore Templates</a>
+          <button class="rb-btn rb-btn-ghost rb-lg" data-start="letter">Build a Cover Letter</button>
+        </div>
+        <ul class="rb-hero-facts">
+          <li><b data-rb-count="39">0</b><span>Real designs</span></li>
+          <li><b data-rb-count="6">0</b><span>Document families</span></li>
+          <li><b data-rb-count="60">0</b><span>Ready-made types</span></li>
+          <li><b data-rb-count="100">0</b><span>% offline</span></li>
+        </ul>
+      </div>
+      <div class="rb-hero-art" aria-hidden="true">
+        <div class="rb-mock rb-mock-back">
+          <div class="rbm-bar"></div>
+          <div class="rbm-line w80"></div><div class="rbm-line w60"></div>
+          <div class="rbm-cols"><span></span><span></span></div>
+        </div>
+        <div class="rb-mock rb-mock-front" id="rb-hero-mock">
+          <div class="rbm-head"><i class="rbm-ava"></i><div><div class="rbm-line w70"></div><div class="rbm-line w40"></div></div></div>
+          <div class="rbm-line w90"></div><div class="rbm-line w85"></div><div class="rbm-line w65"></div>
+          <div class="rbm-sec"></div>
+          <div class="rbm-line w80"></div><div class="rbm-line w75"></div>
+          <div class="rbm-sec"></div>
+          <div class="rbm-line w88"></div><div class="rbm-line w55"></div>
+        </div>
+        <div class="rb-float rb-float-1">ATS ✓</div>
+        <div class="rb-float rb-float-2">PDF</div>
+        <div class="rb-float rb-float-3">DOCX</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="rb-sec" id="rb-categories">
+    <div class="rb-sec-head">
+      <span class="rb-eyebrow">Build anything career-related</span>
+      <h2>Document Categories</h2>
+      <p>Pick a family, then choose the exact document type. Every type opens straight into the editor with matching sample content.</p>
+    </div>
+    <div class="rb-cats" id="rb-cats"></div>
+  </section>
+
+  <!-- TEMPLATE GALLERY -->
+  <section class="rb-sec rb-sec-alt" id="rb-templates">
+    <div class="rb-sec-head">
+      <span class="rb-eyebrow">See the design before you choose</span>
+      <h2>Explore Professional Templates</h2>
+      <p>Every card below is a real, rendered resume — not a screenshot. Click any design to open a full-size preview with sample content.</p>
+    </div>
+    <div class="rb-tools">
+      <label class="rb-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="rb-tpl-search" placeholder="Search designs, styles or keywords…" autocomplete="off">
+      </label>
+      <div class="rb-chips" id="rb-tpl-filters" role="group" aria-label="Template filters"></div>
+    </div>
+    <p class="rb-count" id="rb-tpl-count"></p>
+    <div class="rb-tpl-grid" id="rb-tpl-grid"></div>
+    <div class="rb-empty" id="rb-tpl-empty" hidden><span>🔍</span><b>No template matches that search</b><p>Try a different keyword, or clear the filter to see all designs.</p></div>
+  </section>
+
+  <!-- WHY -->
+  <section class="rb-sec" id="rb-why">
+    <div class="rb-sec-head">
+      <span class="rb-eyebrow">Built for real applications</span>
+      <h2>Why Choose Our Platform?</h2>
+    </div>
+    <div class="rb-why" id="rb-why-grid"></div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="rb-sec rb-sec-alt" id="rb-how">
+    <div class="rb-sec-head">
+      <span class="rb-eyebrow">Five steps, ten minutes</span>
+      <h2>How It Works</h2>
+    </div>
+    <ol class="rb-steps">
+      <li><b>1</b><div><h4>Choose Your Document</h4><p>Resume, CV, cover letter, application letter, SOP, student document — 60+ ready types.</p></div></li>
+      <li><b>2</b><div><h4>Select Your Favourite Design</h4><p>39 real designs with a full-size preview. Switch at any time without losing your content.</p></div></li>
+      <li><b>3</b><div><h4>Enter and Customize Your Information</h4><p>Type directly on the page, drag sections into order, change colours, fonts, spacing and layouts.</p></div></li>
+      <li><b>4</b><div><h4>Preview Your Document</h4><p>The A4 preview on the right updates on every keystroke — what you see is what prints.</p></div></li>
+      <li><b>5</b><div><h4>Download and Share</h4><p>Export to PDF, save a Word file, print it, or copy the plain text for online forms.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- CTA -->
+  <section class="rb-cta">
+    <div class="rb-cta-in">
+      <h2>Ready to build your document?</h2>
+      <p>Nothing to install, no account required to start, and your work autosaves in this browser.</p>
+      <div class="rb-hero-cta">
+        <button class="rb-btn rb-btn-primary rb-lg" data-start="resume">Create My Resume</button>
+        <button class="rb-btn rb-btn-ghost rb-lg" data-nav="dashboard">Open My Dashboard</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================ EDITOR VIEW ============================ -->
+<div id="view-editor" hidden>
+  <div class="rb-editor">
+    <div class="rb-ed-bar">
+      <button class="rb-btn rb-btn-ghost rb-sm" data-nav="home">‹ Home</button>
+      <div class="rb-ed-id">
+        <input class="rb-ed-name" id="rb-doc-name" type="text" maxlength="70" aria-label="Document name">
+        <span class="rb-ed-type" id="rb-doc-type">Resume</span>
+      </div>
+      <span class="rb-save" id="rb-save-status" aria-live="polite">Saved</span>
+      <div class="rb-ed-acts">
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-btn-templates">🎨 Templates</button>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-btn-dashboard">🗂 Dashboard</button>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-btn-word">Word</button>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-btn-copy">Copy</button>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-btn-print">Print</button>
+        <button class="rb-btn rb-btn-primary rb-sm" id="rb-btn-pdf">⬇ Download PDF</button>
+      </div>
+    </div>
+
+    <div class="rb-ed-body">
+      <!-- LEFT: controls -->
+      <aside class="rb-ed-left" id="rb-ed-left" aria-label="Editor controls">
+        <div class="rb-acc" id="rb-acc"></div>
+        <div class="rb-sec-manage">
+          <h5>Sections <span>drag to reorder</span></h5>
+          <ul class="rb-sec-list" id="rb-sec-list"></ul>
+          <button class="rb-btn rb-btn-ghost rb-sm rb-full" id="rb-add-section">＋ Add section</button>
+        </div>
+      </aside>
+
+      <!-- RIGHT: live A4 preview -->
+      <div class="rb-ed-right">
+        <div class="rb-ed-zoom">
+          <span>A4 · live preview</span>
+          <div class="rb-zoom-ctl">
+            <button id="rb-zoom-out" aria-label="Zoom out">−</button>
+            <b id="rb-zoom-val">100%</b>
+            <button id="rb-zoom-in" aria-label="Zoom in">＋</button>
+            <button id="rb-zoom-fit">Fit</button>
+          </div>
+        </div>
+        <div class="rb-stage" id="rb-stage">
+          <div class="rb-page-wrap" id="rb-page-wrap">
+            <div class="rb-page" id="rb-page" tabindex="0" aria-label="Live resume preview"></div>
+          </div>
+        </div>
+        <p class="rb-hint">💡 Click any text on the page to edit it directly. Changes save automatically.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ LETTER VIEW ============================ -->
+<div id="view-letter" hidden>
+  <div class="rb-editor">
+    <div class="rb-ed-bar">
+      <button class="rb-btn rb-btn-ghost rb-sm" data-nav="home">‹ Home</button>
+      <div class="rb-ed-id">
+        <input class="rb-ed-name" id="rb-let-name" type="text" maxlength="70" aria-label="Document name">
+        <span class="rb-ed-type" id="rb-let-type">Cover Letter</span>
+      </div>
+      <span class="rb-save" id="rb-let-save">Saved</span>
+      <div class="rb-ed-acts">
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-let-dashboard">🗂 Dashboard</button>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-let-word">Word</button>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-let-print">Print</button>
+        <button class="rb-btn rb-btn-primary rb-sm" id="rb-let-pdf">⬇ Download PDF</button>
+      </div>
+    </div>
+    <div class="rb-ed-body">
+      <aside class="rb-ed-left" id="rb-let-left" aria-label="Letter controls"></aside>
+      <div class="rb-ed-right">
+        <div class="rb-ed-zoom"><span>A4 · live preview</span></div>
+        <div class="rb-stage" id="rb-let-stage">
+          <div class="rb-page-wrap"><div class="rb-page rb-letter-page" id="rb-let-page" aria-label="Live letter preview"></div></div>
+        </div>
+        <p class="rb-hint">💡 Every field is editable — click the letter itself to type straight into it.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ DASHBOARD VIEW ============================ -->
+<div id="view-dashboard" hidden>
+  <div class="rb-dash">
+    <div class="rb-dash-head">
+      <div>
+        <span class="rb-eyebrow">Your private workspace</span>
+        <h2>My Documents</h2>
+        <p id="rb-dash-sub">Documents are stored only in this browser.</p>
+      </div>
+      <div class="rb-dash-acts">
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-dash-new-resume">＋ Resume</button>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-dash-new-cv">＋ CV</button>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-dash-new-letter">＋ Letter</button>
+        <button class="rb-btn rb-btn-primary rb-sm" id="rb-dash-new-any">＋ New document</button>
+      </div>
+    </div>
+
+    <div class="rb-gate" id="rb-gate">
+      <div class="rb-gate-card">
+        <span class="rb-gate-ic">🔒</span>
+        <h3>Keep your documents private</h3>
+        <p>Create a local account so only your documents appear in this dashboard. The password never leaves this device — it is stored as a one-way hash, and there is no server.</p>
+        <form id="rb-gate-form" novalidate>
+          <div class="rb-field">
+            <label for="rb-acct-name">Your name</label>
+            <input id="rb-acct-name" type="text" autocomplete="name" maxlength="50" placeholder="e.g. Aditya Pali Bogati">
+          </div>
+          <div class="rb-field">
+            <label for="rb-acct-pass">Password</label>
+            <input id="rb-acct-pass" type="password" autocomplete="new-password" minlength="4" placeholder="At least 4 characters">
+          </div>
+          <p class="rb-err" id="rb-gate-err" hidden></p>
+          <div class="rb-gate-btns">
+            <button class="rb-btn rb-btn-primary" type="submit" id="rb-gate-submit">Create local account</button>
+            <button class="rb-btn rb-btn-ghost" type="button" id="rb-gate-login">Sign in</button>
+          </div>
+        </form>
+        <p class="rb-gate-note">Honest limits: this is browser-side privacy, not bank-grade security. Anyone with access to this browser profile and your password can open these documents.</p>
+      </div>
+    </div>
+
+    <div id="rb-dash-body" hidden>
+      <div class="rb-dash-user">
+        <span class="rb-avatar" id="rb-user-avatar">A</span>
+        <div><b id="rb-user-name">Guest</b><small id="rb-user-meta"></small></div>
+        <button class="rb-btn rb-btn-ghost rb-sm" id="rb-logout">Sign out</button>
+      </div>
+
+      <div class="rb-dash-stats" id="rb-dash-stats"></div>
+
+      <div class="rb-dash-tabs" id="rb-dash-tabs" role="tablist"></div>
+      <div class="rb-dash-grid" id="rb-dash-grid"></div>
+      <div class="rb-empty" id="rb-dash-empty" hidden><span>🗂</span><b>Nothing here yet</b><p>Create your first document and it will appear in this list.</p></div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="rb-footer">
+  <div class="rb-foot-in">
+    <div class="rb-foot-brand">
+      <span class="rb-logo-mark">📄</span>
+      <div><b>Career Docs Studio</b><p>Part of Aditya Pali Bogati's digital world.</p></div>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#rb-categories">Categories</a>
+      <a href="#rb-templates">Templates</a>
+      <a href="#" data-nav="dashboard">Dashboard</a>
+      <a href="../index.html">Portfolio</a>
+      <a href="../admin.html">Admin</a>
+    </nav>
+    <p class="rb-foot-note">🔒 Everything you type stays in this browser (localStorage). No server, no upload, no account required to start — export to PDF or Word whenever you need a file.</p>
+  </div>
+</footer>
+
+<!-- ============================ TEMPLATE PREVIEW MODAL ============================ -->
+<div class="rb-modal" id="rb-tpl-modal" hidden role="dialog" aria-modal="true" aria-labelledby="rb-tpl-modal-title">
+  <div class="rb-modal-card rb-modal-wide">
+    <div class="rb-modal-head">
+      <div>
+        <span class="rb-tag" id="rb-tpl-modal-style">Modern</span>
+        <h3 id="rb-tpl-modal-title">Template</h3>
+        <p id="rb-tpl-modal-desc"></p>
+      </div>
+      <button class="rb-x" id="rb-tpl-modal-close" aria-label="Close preview">✕</button>
+    </div>
+    <div class="rb-modal-body">
+      <div class="rb-modal-preview" id="rb-tpl-modal-preview"></div>
+      <div class="rb-modal-side">
+        <h4>What's in this design</h4>
+        <ul class="rb-tpl-meta" id="rb-tpl-modal-meta"></ul>
+        <h4>Sample content</h4>
+        <p class="rb-small">The preview shows sample data so you can judge the layout. Press <b>Customize</b> and every word becomes editable — nothing in this design is locked.</p>
+        <div class="rb-modal-cta">
+          <button class="rb-btn rb-btn-primary rb-full" id="rb-tpl-use">Use This Template</button>
+          <button class="rb-btn rb-btn-ghost rb-full" id="rb-tpl-customize">Customize This Template</button>
+        </div>
+        <p class="rb-small rb-dim">Switching templates later never loses your information.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ NEW DOCUMENT MODAL ============================ -->
+<div class="rb-modal" id="rb-new-modal" hidden role="dialog" aria-modal="true" aria-labelledby="rb-new-title">
+  <div class="rb-modal-card">
+    <div class="rb-modal-head">
+      <div><span class="rb-tag">Start</span><h3 id="rb-new-title">Create a new document</h3><p>Choose a family, then the exact type.</p></div>
+      <button class="rb-x" id="rb-new-close" aria-label="Close">✕</button>
+    </div>
+    <div class="rb-modal-body rb-new-body">
+      <div class="rb-new-fam" id="rb-new-fam"></div>
+      <div class="rb-new-kinds" id="rb-new-kinds"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ ADD SECTION MODAL ============================ -->
+<div class="rb-modal" id="rb-sec-modal" hidden role="dialog" aria-modal="true" aria-labelledby="rb-sec-title">
+  <div class="rb-modal-card rb-modal-narrow">
+    <div class="rb-modal-head">
+      <div><span class="rb-tag">Sections</span><h3 id="rb-sec-title">Add a section</h3></div>
+      <button class="rb-x" id="rb-sec-close" aria-label="Close">✕</button>
+    </div>
+    <div class="rb-modal-body">
+      <div class="rb-sec-picker" id="rb-sec-picker"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ CONFIRM MODAL ============================ -->
+<div class="rb-modal" id="rb-confirm" hidden role="dialog" aria-modal="true" aria-labelledby="rb-confirm-title">
+  <div class="rb-modal-card rb-modal-narrow">
+    <div class="rb-modal-head">
+      <div><span class="rb-tag">Confirm</span><h3 id="rb-confirm-title">Are you sure?</h3></div>
+      <button class="rb-x" id="rb-confirm-close" aria-label="Close">✕</button>
+    </div>
+    <div class="rb-modal-body">
+      <p id="rb-confirm-msg" class="rb-small"></p>
+      <div class="rb-modal-cta">
+        <button class="rb-btn rb-btn-ghost rb-full" id="rb-confirm-no">Cancel</button>
+        <button class="rb-btn rb-btn-danger rb-full" id="rb-confirm-yes">Yes, continue</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rb-toasts" id="rb-toasts" aria-live="polite"></div>
+<div id="rb-print" aria-hidden="true"></div>
+
+<script src="builder-data.js"></script>
+<script src="builder.js"></script>
+</body>
+</html>

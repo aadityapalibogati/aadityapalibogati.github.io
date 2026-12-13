@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz, Flashcard &amp; Exam Prep Platform | Aditya Pali Bogati</title>
+<meta name="description" content="Learn smarter with interactive quizzes, smart flashcards, formula and theory practice, mock tests and competitive exam preparation — 8 categories, 71 subjects, instant answers with explanations.">
+<meta name="theme-color" content="#0d1426">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Learn Smarter. Practice Better. Achieve More!">
+<meta property="og:description" content="Interactive quizzes, flashcards, formula &amp; theory practice, mock tests and exam preparation for students and competitive candidates.">
+<meta property="og:url" content="quiz-flashcard-trainer/quiz.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="quiz-flashcard-trainer/quiz.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Quiz, Flashcard & Exam Preparation Platform",
+  "description": "Interactive quizzes, smart flashcards, formula and theory practice, mock examinations and competitive exam preparation.",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "author": { "@type": "Person", "name": "Aditya Pali Bogati" },
+  "url": "quiz-flashcard-trainer/quiz.html"
+}
+</script>
+<link rel="icon" href="../assets/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="quiz.css">
+</head>
+<body data-view="home">
+
+<a class="qz-skip" href="#qz-main">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header class="qz-header">
+  <nav class="qz-nav" aria-label="Main navigation">
+    <a class="qz-logo" href="quiz.html">
+      <span class="qz-logo-mark">🧠</span>
+      <span class="qz-logo-t"><b>ExamPrep</b><i>Quiz · Flashcards · Mocks</i></span>
+    </a>
+    <ul class="qz-menu" id="qz-menu">
+      <li><a href="#" data-go="home" class="is-on">Home</a></li>
+      <li><a href="#" data-go="subjects">Subjects</a></li>
+      <li><a href="#" data-go="flash">Flashcards</a></li>
+      <li><a href="#" data-go="mocks">Mock Tests</a></li>
+      <li><a href="#" data-go="dash">My Dashboard</a></li>
+      <li><a href="#" data-go="admin">Admin</a></li>
+    </ul>
+    <div class="qz-utils">
+      <button class="qz-ibtn" id="qz-theme" aria-label="Toggle dark / light mode" title="Theme">🌙</button>
+      <a class="qz-ibtn" href="../index.html" aria-label="Back to the main website" title="Back to portfolio">🏠</a>
+      <button class="qz-btn qz-btn-primary qz-sm" data-go="subjects">Start Learning</button>
+      <button class="qz-burger" id="qz-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="qz-main">
+
+<!-- ================= HOME ================= -->
+<section class="qz-view" id="view-home">
+  <div class="qz-hero">
+    <div class="qz-orb o1"></div><div class="qz-orb o2"></div><div class="qz-orb o3"></div>
+    <div class="qz-hero-in container">
+      <div class="qz-hero-copy">
+        <span class="qz-eyebrow reveal">🎓 Interactive learning platform</span>
+        <h1 class="reveal">Learn Smarter. Practice Better. <em>Achieve More!</em></h1>
+        <p class="qz-sub reveal">Explore thousands of questions, master difficult concepts, practice flashcards, and prepare for your exams with our smart learning platform.</p>
+        <div class="qz-hero-cta reveal">
+          <button class="qz-btn qz-btn-primary qz-lg" data-go="subjects">🚀 Start Learning</button>
+          <button class="qz-btn qz-btn-ghost qz-lg" data-scroll="qz-categories">🧭 Explore Subjects</button>
+          <button class="qz-btn qz-btn-ghost qz-lg" data-quick="quiz">❓ Practice Quiz</button>
+          <button class="qz-btn qz-btn-ghost qz-lg" data-go="flash">🃏 Flashcard Trainer</button>
+          <button class="qz-btn qz-btn-ghost qz-lg" data-go="mocks">📝 Mock Test</button>
+        </div>
+        <ul class="qz-hero-facts reveal">
+          <li><b data-count="subjects">0</b><span>Subjects</span></li>
+          <li><b data-count="questions">0</b><span>Questions</span></li>
+          <li><b data-count="cards">0</b><span>Flashcards</span></li>
+          <li><b data-count="categories">0</b><span>Categories</span></li>
+        </ul>
+      </div>
+      <div class="qz-hero-art reveal" aria-hidden="true">
+        <div class="qz-mock-card">
+          <div class="qz-mock-top"><span class="qz-dot"></span><span class="qz-dot"></span><span class="qz-dot"></span><b>Practice Quiz</b></div>
+          <p class="qz-mock-q">What is the SI unit of frequency?</p>
+          <ul class="qz-mock-opts">
+            <li> Meter</li>
+            <li class="ok"> Hertz <i>✓</i></li>
+            <li> Newton</li>
+            <li> Joule</li>
+          </ul>
+          <div class="qz-mock-msg ok">Correct Answer! Well Done!</div>
+          <div class="qz-mock-bar"><i style="width:72%"></i></div>
+        </div>
+        <div class="qz-float f1">∑ Formula</div>
+        <div class="qz-float f2">📖 Theory</div>
+        <div class="qz-float f3">⚡ Instant results</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container qz-sec">
+    <div class="qz-sec-head reveal">
+      <h2>Study smarter with a complete learning system</h2>
+      <p>Every subject follows the same clear journey — pick a subject, choose your class, select chapters, pick a mode and start practising.</p>
+    </div>
+    <ol class="qz-steps">
+      <li class="reveal"><b>1</b><h4>Select Subject</h4><p>Choose from 8 categories and 71 subjects.</p></li>
+      <li class="reveal"><b>2</b><h4>Select Class / Level</h4><p>Class 6 to Bachelor, competitive exams or custom practice.</p></li>
+      <li class="reveal"><b>3</b><h4>Select Chapters</h4><p>One chapter or several — you decide.</p></li>
+      <li class="reveal"><b>4</b><h4>Choose Your Mode</h4><p>Formula, theory or a balanced mix of both.</p></li>
+      <li class="reveal"><b>5</b><h4>Quiz &amp; Review</h4><p>Instant ✓ / ✗ feedback, then a full performance report.</p></li>
+    </ol>
+  </div>
+
+  <div class="container qz-sec" id="qz-categories">
+    <div class="qz-sec-head reveal">
+      <h2>Explore subject categories</h2>
+      <p>Colourful, progress-tracking cards for every branch of study.</p>
+    </div>
+    <div class="qz-cats" id="qz-cat-grid"></div>
+  </div>
+
+  <div class="container qz-sec">
+    <div class="qz-sec-head reveal">
+      <h2>Popular subjects</h2>
+      <p>Jump straight into the most practised banks.</p>
+    </div>
+    <div class="qz-subjects" id="qz-popular"></div>
+  </div>
+
+  <div class="container qz-sec">
+    <div class="qz-sec-head reveal">
+      <h2>Specialised exam preparation</h2>
+      <p>Dedicated practice zones for the exams that matter.</p>
+    </div>
+    <div class="qz-prep" id="qz-prep"></div>
+  </div>
+
+  <div class="container qz-sec">
+    <div class="qz-cta reveal">
+      <div><h2>Ready to start practising?</h2><p>Your progress, streak and wrong answers are saved automatically on this device.</p></div>
+      <div class="qz-cta-btns">
+        <button class="qz-btn qz-btn-primary qz-lg" data-go="subjects">Start Learning</button>
+        <button class="qz-btn qz-btn-ghost qz-lg" data-go="dash">My Dashboard</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SUBJECT / CATEGORY DASHBOARD ================= -->
+<section class="qz-view" id="view-subjects" hidden>
+  <div class="container qz-page">
+    <div class="qz-page-head">
+      <div>
+        <span class="qz-eyebrow">📚 Subject selection</span>
+        <h1 id="qz-subj-title">Choose a subject</h1>
+        <p id="qz-subj-sub">Search or filter by category — every subject opens its own dashboard.</p>
+      </div>
+      <div class="qz-search">
+        <input type="search" id="qz-search" placeholder="Search subjects…" aria-label="Search subjects">
+      </div>
+    </div>
+    <div class="qz-chips" id="qz-cat-chips"></div>
+    <div class="qz-subjects qz-grid" id="qz-subject-grid"></div>
+    <div class="qz-empty" id="qz-subject-empty" hidden>
+      <span>🔍</span><h3>No subject matches that search</h3>
+      <p>Try a different keyword or clear the category filter.</p>
+      <button class="qz-btn qz-btn-ghost" id="qz-clear-search">Clear filters</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SUBJECT SETUP WIZARD ================= -->
+<section class="qz-view" id="view-subject" hidden>
+  <div class="container qz-page">
+    <button class="qz-back" data-go="subjects">‹ All subjects</button>
+    <div class="qz-subj-head" id="qz-subj-head"></div>
+
+    <ol class="qz-wizard" id="qz-wizard-steps">
+      <li data-step="1"><b>1</b> Class / Level</li>
+      <li data-step="2"><b>2</b> Chapters</li>
+      <li data-step="3"><b>3</b> Learning mode</li>
+      <li data-step="4"><b>4</b> Questions &amp; difficulty</li>
+    </ol>
+
+    <div class="qz-step" data-panel="1">
+      <h2 class="qz-step-title">Select Your Class / Level</h2>
+      <div class="qz-levels" id="qz-levels"></div>
+    </div>
+
+    <div class="qz-step" data-panel="2" hidden>
+      <div class="qz-step-bar">
+        <h2 class="qz-step-title">Select Your Chapter</h2>
+        <div class="qz-step-acts">
+          <button class="qz-btn qz-btn-ghost qz-sm" id="qz-ch-all">Select all</button>
+          <button class="qz-btn qz-btn-ghost qz-sm" id="qz-ch-none">Clear</button>
+        </div>
+      </div>
+      <p class="qz-hint" id="qz-level-note"></p>
+      <div class="qz-chapters" id="qz-chapters"></div>
+    </div>
+
+    <div class="qz-step" data-panel="3" hidden>
+      <h2 class="qz-step-title">Choose your learning mode</h2>
+      <div class="qz-modes" id="qz-modes"></div>
+    </div>
+
+    <div class="qz-step" data-panel="4" hidden>
+      <h2 class="qz-step-title">How many questions?</h2>
+      <div class="qz-counts" id="qz-counts"></div>
+      <div class="qz-custom" id="qz-custom-wrap" hidden>
+        <label for="qz-custom">Custom number (1–200)</label>
+        <input type="number" id="qz-custom" min="1" max="200" value="12">
+      </div>
+      <h2 class="qz-step-title qz-mt">Difficulty</h2>
+      <div class="qz-diffs" id="qz-diffs"></div>
+      <div class="qz-ready" id="qz-ready"></div>
+      <button class="qz-btn qz-btn-primary qz-xl" id="qz-start">▶ Start Quiz</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUIZ ================= -->
+<section class="qz-view qz-flat" id="view-quiz" hidden>
+  <div class="qz-quiz-top">
+    <div class="container qz-quiz-top-in">
+      <button class="qz-back" id="qz-quit">‹ Leave</button>
+      <div class="qz-progress"><i id="qz-progress-bar"></i></div>
+      <div class="qz-quiz-meta">
+        <span class="qz-pill" id="qz-qcount">1 / 10</span>
+        <span class="qz-pill qz-time" id="qz-timer">⏱ 00:00</span>
+        <span class="qz-pill qz-score" id="qz-score">0 ✓</span>
+      </div>
+    </div>
+  </div>
+  <div class="container qz-quiz-body">
+    <div class="qz-quiz-main">
+      <article class="qz-qcard" id="qz-qcard"></article>
+      <div class="qz-quiz-nav">
+        <button class="qz-btn qz-btn-ghost" id="qz-prev">‹ Previous</button>
+        <button class="qz-btn qz-btn-ghost" id="qz-flag">⚑ Mark for review</button>
+        <button class="qz-btn qz-btn-primary" id="qz-next">Next ›</button>
+      </div>
+    </div>
+    <aside class="qz-palette-wrap">
+      <h4>Question navigation</h4>
+      <div class="qz-palette" id="qz-palette"></div>
+      <ul class="qz-legend">
+        <li><i class="lg-cur"></i>Current</li>
+        <li><i class="lg-ok"></i>Correct</li>
+        <li><i class="lg-no"></i>Incorrect</li>
+        <li><i class="lg-un"></i>Unanswered</li>
+        <li><i class="lg-fl"></i>Marked</li>
+      </ul>
+      <button class="qz-btn qz-btn-primary qz-full" id="qz-submit">Submit Quiz</button>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= RESULT ================= -->
+<section class="qz-view" id="view-result" hidden>
+  <div class="container qz-page" id="qz-result-in"></div>
+</section>
+
+<!-- ================= REVIEW ================= -->
+<section class="qz-view" id="view-review" hidden>
+  <div class="container qz-page" id="qz-review-in"></div>
+</section>
+
+<!-- ================= FLASHCARDS ================= -->
+<section class="qz-view" id="view-flash" hidden>
+  <div class="container qz-page">
+    <div class="qz-page-head">
+      <div>
+        <span class="qz-eyebrow">🃏 Smart flashcard trainer</span>
+        <h1>Flashcard Learning</h1>
+        <p>Pick a subject, class, chapter and card type — then flip, shuffle and master with spaced repetition.</p>
+      </div>
+      <div class="qz-flash-stats" id="qz-flash-stats"></div>
+    </div>
+
+    <div class="qz-flash-pick" id="qz-flash-pick">
+      <div class="qz-fp-block">
+        <h4>1 · Subject</h4>
+        <select id="f-sub" aria-label="Flashcard subject"></select>
+      </div>
+      <div class="qz-fp-block">
+        <h4>2 · Class / Level</h4>
+        <select id="f-level" aria-label="Flashcard level"></select>
+      </div>
+      <div class="qz-fp-block">
+        <h4>3 · Chapter</h4>
+        <select id="f-chapter" aria-label="Flashcard chapter"></select>
+      </div>
+      <div class="qz-fp-block">
+        <h4>4 · Card category</h4>
+        <select id="f-type" aria-label="Flashcard type">
+          <option value="all">All card types</option>
+        </select>
+      </div>
+      <div class="qz-fp-block qz-fp-go">
+        <h4>&nbsp;</h4>
+        <button class="qz-btn qz-btn-primary qz-full" id="f-start">Study cards</button>
+      </div>
+    </div>
+
+    <div class="qz-filters" id="qz-flash-filters"></div>
+    <div class="qz-flash-stage" id="qz-flash-stage" hidden>
+      <div class="qz-flash-hud">
+        <span id="f-pos">1 / 10</span>
+        <div class="qz-progress qz-thin"><i id="f-bar"></i></div>
+        <span id="f-left">10 left</span>
+      </div>
+      <div class="qz-card-scene" id="f-card" tabindex="0" role="button" aria-label="Flip flashcard">
+        <div class="qz-card-inner" id="f-inner">
+          <div class="qz-face qz-front"><span class="qz-face-tag">Question</span><p id="f-front"></p><em>Click card to flip</em></div>
+          <div class="qz-face qz-back"><span class="qz-face-tag">Answer</span><p id="f-back"></p><p class="qz-face-exp" id="f-exp"></p></div>
+        </div>
+      </div>
+      <div class="qz-flash-acts">
+        <button class="qz-btn qz-btn-ghost" id="f-prev">‹ Prev</button>
+        <button class="qz-btn qz-btn-ghost" id="f-shuffle">🔀 Shuffle</button>
+        <button class="qz-btn qz-btn-ghost" id="f-flip">↻ Flip</button>
+        <button class="qz-btn qz-btn-ghost" id="f-next">Next ›</button>
+      </div>
+      <div class="qz-flash-marks">
+        <button class="qz-btn qz-ghost-ok" id="f-learned">✅ Mark learned</button>
+        <button class="qz-btn qz-ghost-no" id="f-hard">🔥 Difficult</button>
+        <button class="qz-btn qz-ghost-star" id="f-book">⭐ Bookmark</button>
+      </div>
+      <div class="qz-srs" id="f-srs">
+        <span>How well did you know it?</span>
+        <button data-srs="again">Again</button><button data-srs="hard">Hard</button>
+        <button data-srs="good">Good</button><button data-srs="easy">Easy</button>
+      </div>
+    </div>
+    <div class="qz-empty" id="qz-flash-empty" hidden>
+      <span>🃏</span><h3>No cards for that selection</h3>
+      <p>Try another chapter, card type — or add cards in the Admin panel.</p>
+      <button class="qz-btn qz-btn-ghost" id="f-reset">Change selection</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MOCK TESTS ================= -->
+<section class="qz-view" id="view-mocks" hidden>
+  <div class="container qz-page">
+    <div class="qz-page-head">
+      <div>
+        <span class="qz-eyebrow">📝 Mock examination mode</span>
+        <h1>Mock Tests</h1>
+        <p>Real exam environment — countdown timer, question palette, mark for review and automatic submission.</p>
+      </div>
+    </div>
+    <div class="qz-mocks" id="qz-mock-list"></div>
+
+    <div class="qz-sec-head qz-mt"><h2>Build your own mock test</h2><p>Pick a subject and level — we assemble a timed paper from the question bank.</p></div>
+    <form class="qz-mock-build" id="qz-mock-build">
+      <div class="qz-fp-block"><h4>Subject</h4><select id="m-sub"></select></div>
+      <div class="qz-fp-block"><h4>Level</h4><select id="m-level"></select></div>
+      <div class="qz-fp-block"><h4>Questions</h4><select id="m-count"><option>10</option><option>15</option><option selected>20</option><option>25</option><option>30</option><option>50</option></select></div>
+      <div class="qz-fp-block"><h4>Duration</h4><select id="m-mins"><option>10</option><option selected>20</option><option>30</option><option>45</option><option>60</option></select></div>
+      <div class="qz-fp-block qz-fp-go"><h4>&nbsp;</h4><button class="qz-btn qz-btn-primary qz-full" type="submit">Start mock test</button></div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= STUDENT DASHBOARD ================= -->
+<section class="qz-view" id="view-dash" hidden>
+  <div class="container qz-page" id="qz-dash-in"></div>
+</section>
+
+<!-- ================= ADMIN ================= -->
+<section class="qz-view" id="view-admin" hidden>
+  <div class="container qz-page" id="qz-admin-in"></div>
+</section>
+
+</main>
+
+<footer class="qz-footer">
+  <div class="container qz-foot-in">
+    <div class="qz-foot-brand">
+      <span class="qz-logo-mark">🧠</span>
+      <div><b>ExamPrep Studio</b><p>Part of Aditya Pali Bogati's digital world.</p></div>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#" data-go="subjects">Subjects</a>
+      <a href="#" data-go="flash">Flashcards</a>
+      <a href="#" data-go="mocks">Mock Tests</a>
+      <a href="#" data-go="dash">Dashboard</a>
+      <a href="../index.html">Portfolio</a>
+      <a href="../admin.html">Site Admin</a>
+    </nav>
+    <p class="qz-foot-note">Learning content is stored in this browser only — export your results before clearing site data.</p>
+  </div>
+</footer>
+
+<div class="qz-toasts" id="qz-toasts" aria-live="polite"></div>
+
+<!-- generic modal -->
+<div class="qz-modal" id="qz-modal" hidden>
+  <div class="qz-modal-box" role="dialog" aria-modal="true" aria-labelledby="qz-modal-title">
+    <div class="qz-modal-head">
+      <h3 id="qz-modal-title">Title</h3>
+      <button class="qz-x" id="qz-modal-x" aria-label="Close">✕</button>
+    </div>
+    <div class="qz-modal-body" id="qz-modal-body"></div>
+    <div class="qz-modal-foot" id="qz-modal-foot"></div>
+  </div>
+</div>
+
+<script src="quiz-data.js"></script>
+<script src="bank-science.js"></script>
+<script src="bank-math.js"></script>
+<script src="bank-cs.js"></script>
+<script src="bank-gk.js"></script>
+<script src="bank-competitive.js"></script>
+<script src="bank-driving.js"></script>
+<script src="bank-language.js"></script>
+<script src="bank-hospitality.js"></script>
+<script src="bank-manual.js"></script>
+<script src="flashcards.js"></script>
+<script src="quiz.js"></script>
+<script src="quiz-app.js"></script>
+</body>
+</html>
