@@ -23,13 +23,6 @@ const SOCIAL_DEFAULTS = [
   { id: "youtube",   name: "YouTube",    slug: "youtube",   color: "#FF0000", url: "https://www.youtube.com/@aditya_pali" },
   { id: "snapchat",  name: "Snapchat",   slug: "snapchat",  color: "#FFC300", url: "https://www.snapchat.com/add/aditya_pali" },
   { id: "telegram",  name: "Telegram",   slug: "telegram",  color: "#26A5E4", url: "https://t.me/aditya_pali" },
-  { id: "x",         name: "X (Twitter)",slug: "x",         color: "#E7E9EA", url: "https://x.com/aditya_pali" },
-  { id: "linkedin",  name: "LinkedIn",   slug: "linkedin",  color: "#0A66C2", url: "https://www.linkedin.com/in/aditya_pali" },
-  { id: "pinterest", name: "Pinterest",  slug: "pinterest", color: "#BD081C", url: "https://www.pinterest.com/aditya_pali" },
-  { id: "discord",   name: "Discord",    slug: "discord",   color: "#5865F2", url: "https://discord.com/users/aditya_pali" },
-  { id: "github",    name: "GitHub",     slug: "github",    color: "#8B949E", url: "https://github.com/aditya_pali" },
-  { id: "threads",   name: "Threads",    slug: "threads",   color: "#FFFFFF", url: "https://www.threads.net/@aditya_pali" },
-  { id: "reddit",    name: "Reddit",     slug: "reddit",    color: "#FF4500", url: "https://www.reddit.com/user/aditya_pali" },
   { id: "messenger", name: "Messenger",  slug: "messenger", color: "#00B2FF", url: "https://m.me/aditya_pali" }
 ];
 
@@ -63,7 +56,12 @@ const DEFAULT_DATA = {
     { id: "s5", name: "Programming Basics", category: "Code", level: 45, note: "Practising logic and problem solving." },
     { id: "s6", name: "AI Tools", category: "AI", level: 40, note: "Exploring AI-assisted creation workflows." },
     { id: "s7", name: "Video Creation", category: "Creative", level: 40, note: "Planning, recording and editing videos." },
-    { id: "s8", name: "Creative Design", category: "Creative", level: 45, note: "Experimenting with visuals and layout." }
+    { id: "s8", name: "Creative Design", category: "Creative", level: 45, note: "Experimenting with visuals and layout." },
+    { id: "s9", name: "Digital Literacy", category: "Essentials", level: 65, note: "Files, cloud, online safety and the everyday digital tools of study and work." },
+    { id: "s10", name: "Time Management", category: "Essentials", level: 60, note: "Planning semesters, beating deadlines with schedules and focused work blocks." },
+    { id: "s11", name: "Communication & Presenting", category: "Communication", level: 55, note: "Explaining ideas clearly in class, presentations and group projects." },
+    { id: "s12", name: "Research & Academic Writing", category: "Communication", level: 50, note: "Finding credible sources, citing properly and structuring reports." },
+    { id: "s13", name: "English Proficiency", category: "Communication", level: 60, note: "Reading, writing and understanding academic and professional English." }
   ],
   achievements: [],
   projects: [
@@ -73,14 +71,34 @@ const DEFAULT_DATA = {
       image: "", tech: ["HTML", "CSS", "JavaScript"], live: "#home", github: "", date: "2026", featured: true
     },
     {
-      id: "p2", title: "Your Next Project", category: "programming", placeholder: true,
-      description: "This is a placeholder slot. Add a real project with its description, preview image and links from the admin dashboard.",
-      image: "", tech: [], live: "", github: "", date: "", featured: false
+      id: "p2", title: "Smart Study Notes", category: "web", placeholder: false,
+      description: "All BSc CSIT notes and past papers of the Central Department of CSIT, Farwestern University of Sudurpashim — 1st to 8th semester. Every semester opens into its own Notes and Past Papers folders, one file slot per course, with the official syllabus one click away.",
+      image: "", tech: ["HTML", "CSS", "JavaScript"], live: "", github: "", date: "2026", featured: true
     },
     {
-      id: "p3", title: "Creative / AI Experiment", category: "ai", placeholder: true,
-      description: "Placeholder for your creative, AI-generated or video project. Manage it fully from the admin dashboard.",
-      image: "", tech: [], live: "", github: "", date: "", featured: false
+      id: "p3", title: "CGPA & Grade Calculator", category: "programming", placeholder: false,
+      description: "Six calculators in one — GPA, SGPA, credit-weighted CGPA, percentage conversion, letter grades and a target-CGPA predictor, with an editable grading system (4.0 / 5.0 / 10.0 / percentage / custom), animated charts, semester trends and a downloadable PDF report. Works offline, no login.",
+      image: "", tech: ["JavaScript"], live: "", github: "", date: "2026", featured: false
+    },
+    {
+      id: "p4", title: "Class Timetable & Exam Countdown", category: "web", placeholder: false,
+      description: "A weekly timetable builder with class reminders, an exam countdown and a “what's next” bar — designed around real university schedules and free periods.",
+      image: "", tech: ["HTML", "CSS", "JavaScript"], live: "", github: "", date: "2026", featured: false
+    },
+    {
+      id: "p5", title: "Student Resume Builder", category: "programming", placeholder: false,
+      description: "Fill in your education, experience and skills once in a drag-and-drop editor, pick from 39 real resume and CV templates and export a print-ready PDF or editable Word file — made for first internships, scholarship forms and part-time applications.",
+      image: "", tech: ["JavaScript"], live: "student-resume-builder/builder.html", github: "", date: "2026", featured: false
+    },
+    {
+      id: "p6", title: "Quiz & Flashcard Trainer", category: "ai", placeholder: false,
+      description: "A complete exam-preparation platform: pick a subject, class and chapter, choose formula or theory mode, and practise with instant green-tick / red-cross feedback, smart flashcards with spaced repetition, timed mock tests, results analysis and a personal learning dashboard.",
+      image: "", tech: ["JavaScript", "AI"], live: "quiz-flashcard-trainer/quiz.html", github: "", date: "2026", featured: false
+    },
+    {
+      id: "p7", title: "Student Budget Tracker", category: "programming", placeholder: false,
+      description: "Track pocket money, canteen spends and savings goals with simple charts — see exactly where your money goes each month and where to cut back.",
+      image: "", tech: ["HTML", "CSS", "JavaScript"], live: "", github: "", date: "2026", featured: false
     }
   ],
   gallery: [
@@ -93,7 +111,14 @@ const DEFAULT_DATA = {
     language: "en",
     notifications: [],
     logoText: "Aditya.",
-    fbAppId: ""
+    fbAppId: "",
+    emailjs: {
+      publicKey: "",
+      serviceId: "",
+      templateId: "",
+      confirmTemplateId: "",
+      toEmail: "aadityapalibogati@gmail.com"
+    }
   },
   messages: []
 };
@@ -207,12 +232,68 @@ function normalizeSocials(d) {
 function loadData() {
   try {
     const raw = localStorage.getItem(DATA_KEY);
-    if (!raw) return normalizeSocials(clone(DEFAULT_DATA));
-    return normalizeSocials(deepMerge(clone(DEFAULT_DATA), JSON.parse(raw)));
+    const data = raw ? deepMerge(clone(DEFAULT_DATA), JSON.parse(raw)) : clone(DEFAULT_DATA);
+    return migrateContent(normalizeSocials(data));
   } catch (e) {
     console.warn("[admin] could not read site data, using defaults", e);
-    return normalizeSocials(clone(DEFAULT_DATA));
+    return migrateContent(normalizeSocials(clone(DEFAULT_DATA)));
   }
+}
+function migrateContent(d) {
+  // One-time refresh of untouched default projects/skills (mirrors script.js)
+  try {
+    if (localStorage.getItem("apb:content_v1") !== "1") {
+      const OLD_P = ["My Personal Website", "Your Next Project", "Creative / AI Experiment"];
+      if (Array.isArray(d.projects) && d.projects.length === OLD_P.length &&
+          d.projects.every((p, i) => p && p.title === OLD_P[i])) {
+        d.projects = clone(DEFAULT_DATA.projects);
+      }
+      const OLD_S = ["HTML", "CSS", "JavaScript", "Web Development", "Programming Basics", "AI Tools", "Video Creation", "Creative Design"];
+      if (Array.isArray(d.skills) && d.skills.length === OLD_S.length &&
+          d.skills.every((s, i) => s && s.name === OLD_S[i])) {
+        d.skills = clone(DEFAULT_DATA.skills);
+      }
+      localStorage.setItem("apb:content_v1", "1");
+    }
+  } catch (e) { /* ignore */ }
+  // One-time description refresh for the upgraded calculator (mirrors script.js)
+  try {
+    if (localStorage.getItem("apb:desc_p3_v1") !== "1") {
+      const OLD_D = "Enter credits and grades per semester and instantly see CGPA, percentage and the grades you need next semester to reach your target — built for university result days.";
+      const p3 = Array.isArray(d.projects) && d.projects.find(p => p && p.id === "p3");
+      const defP3 = DEFAULT_DATA.projects.find(p => p.id === "p3");
+      if (p3 && defP3 && p3.description === OLD_D) p3.description = defP3.description;
+      localStorage.setItem("apb:desc_p3_v1", "1");
+    }
+  } catch (e) { /* ignore */ }
+  // One-time wiring of the Student Resume Builder project to the real app in
+  // student-resume-builder/ (mirrors script.js)
+  try {
+    if (localStorage.getItem("apb:p5_live_v1") !== "1") {
+      const OLD_D = "Fill in your education, projects and skills once and export a clean, printable CV — made for first internships, scholarship forms and part-time applications.";
+      const p5 = Array.isArray(d.projects) && d.projects.find(p => p && p.id === "p5");
+      const defP5 = DEFAULT_DATA.projects.find(p => p.id === "p5");
+      if (p5 && defP5) {
+        if (!p5.live) p5.live = defP5.live;
+        if (p5.description === OLD_D) p5.description = defP5.description;
+      }
+      localStorage.setItem("apb:p5_live_v1", "1");
+    }
+  } catch (e) { /* ignore */ }
+  // One-time wiring of the Quiz & Flashcard Trainer project (mirrors script.js)
+  try {
+    if (localStorage.getItem("apb:p6_live_v1") !== "1") {
+      const OLD_D = "Practice with active-recall quizzes and spaced repetition that adapts to what you keep getting wrong — so revision time goes where it matters most.";
+      const p6 = Array.isArray(d.projects) && d.projects.find(p => p && p.id === "p6");
+      const defP6 = DEFAULT_DATA.projects.find(p => p.id === "p6");
+      if (p6 && defP6) {
+        if (!p6.live) p6.live = defP6.live;
+        if (p6.description === OLD_D) p6.description = defP6.description;
+      }
+      localStorage.setItem("apb:p6_live_v1", "1");
+    }
+  } catch (e) { /* ignore */ }
+  return d;
 }
 
 function saveData() {
@@ -645,8 +726,6 @@ function initPersonal() {
    8. SOCIAL TAB
    ========================================================================== */
 function iconUrl(s) {
-  // LinkedIn was removed from Simple Icons — use the official colour logo from Iconify
-  if (s.slug === "linkedin") return "https://api.iconify.design/logos/linkedin-icon.svg";
   const c = String(s.color || "#4f8cff").replace("#", "");
   return "https://cdn.simpleicons.org/" + encodeURIComponent(s.slug) + "/" + encodeURIComponent(c);
 }
@@ -1219,6 +1298,32 @@ function initGallery() {
    ========================================================================== */
 let editingNotifId = null;
 
+function ejsCfg() {
+  return Object.assign({ publicKey: "", serviceId: "", templateId: "", confirmTemplateId: "", toEmail: "aadityapalibogati@gmail.com" }, DATA.site.emailjs || {});
+}
+function updateEjsStatus() {
+  const st = el("adm-ejs-status");
+  if (!st) return;
+  const c = ejsCfg();
+  const ready = c.publicKey && c.serviceId && c.templateId;
+  st.innerHTML = ready
+    ? `Status: <b style="color:#4ade80">configured</b> — new messages are emailed to ${esc(c.toEmail)}. Press “Send test email” to verify delivery.`
+    : `Status: <b>not configured</b> — the form saves messages in the dashboard only.`;
+}
+let admEjsLoading = null;
+function admLoadEmailJS(publicKey) {
+  if (window.emailjs) { try { window.emailjs.init({ publicKey: publicKey }); } catch (e) {} return Promise.resolve(window.emailjs); }
+  if (admEjsLoading) return admEjsLoading;
+  admEjsLoading = new Promise((resolve, reject) => {
+    const s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
+    s.onload = () => { try { window.emailjs.init({ publicKey: publicKey }); } catch (e) {} resolve(window.emailjs); };
+    s.onerror = () => { admEjsLoading = null; reject(new Error("Could not load the EmailJS library — check your internet connection.")); };
+    document.head.appendChild(s);
+  });
+  return admEjsLoading;
+}
+
 function fillSettings() {
   const theme = DATA.site.theme || "dark";
   const dark = el("adm-theme-dark"), light = el("adm-theme-light");
@@ -1229,6 +1334,13 @@ function fillSettings() {
   });
   setVal("adm-f-logoText", DATA.site.logoText || "");
   setVal("adm-fbapp-input", DATA.site.fbAppId || "");
+  const ejs = Object.assign({ publicKey: "", serviceId: "", templateId: "", confirmTemplateId: "", toEmail: "aadityapalibogati@gmail.com" }, DATA.site.emailjs || {});
+  setVal("adm-ejs-to", ejs.toEmail || "");
+  setVal("adm-ejs-public", ejs.publicKey || "");
+  setVal("adm-ejs-service", ejs.serviceId || "");
+  setVal("adm-ejs-template", ejs.templateId || "");
+  setVal("adm-ejs-confirm", ejs.confirmTemplateId || "");
+  updateEjsStatus();
   const lang = el("adm-lang-label");
   if (lang) lang.textContent = DATA.site.language || "en";
   try { document.documentElement.setAttribute("data-theme", theme); } catch (e) {}
@@ -1292,6 +1404,77 @@ function initSettings() {
       toast(id ? "Facebook App ID saved" : "Facebook sign-in disabled",
         id ? "The entrance screen can now use “Continue with Facebook”." : "The button will show setup instructions to visitors.",
         "success", 2800);
+    }
+  });
+
+  /* ---- Email delivery (EmailJS) ---- */
+  on("adm-ejs-form", "submit", e => {
+    e.preventDefault();
+    const cfg = {
+      toEmail: getVal("adm-ejs-to").trim(),
+      publicKey: getVal("adm-ejs-public").trim(),
+      serviceId: getVal("adm-ejs-service").trim(),
+      templateId: getVal("adm-ejs-template").trim(),
+      confirmTemplateId: getVal("adm-ejs-confirm").trim()
+    };
+    if (cfg.publicKey && !cfg.serviceId) { toast("Service ID missing", "Copy the Service ID from Email Services.", "error"); return; }
+    if (cfg.publicKey && !cfg.templateId) { toast("Template ID missing", "Copy the Template ID from your email template.", "error"); return; }
+    DATA.site.emailjs = cfg;
+    if (saveData()) {
+      updateEjsStatus();
+      toast(cfg.publicKey && cfg.serviceId && cfg.templateId ? "Email delivery saved" : "Email settings saved",
+        cfg.publicKey && cfg.serviceId && cfg.templateId
+          ? "New contact-form messages will now be emailed to you."
+          : "Delivery stays off until the three required keys are filled in.",
+        "success", 3200);
+    }
+  });
+
+  on("adm-ejs-clear", "click", () => {
+    DATA.site.emailjs = { publicKey: "", serviceId: "", templateId: "", confirmTemplateId: "", toEmail: getVal("adm-ejs-to").trim() };
+    ["adm-ejs-public", "adm-ejs-service", "adm-ejs-template", "adm-ejs-confirm"].forEach(id => setVal(id, ""));
+    if (saveData()) { updateEjsStatus(); toast("Email delivery turned off", "Messages are saved in the dashboard only.", "info", 2800); }
+  });
+
+  on("adm-ejs-test", "click", async () => {
+    const cfg = {
+      publicKey: getVal("adm-ejs-public").trim(),
+      serviceId: getVal("adm-ejs-service").trim(),
+      templateId: getVal("adm-ejs-template").trim(),
+      toEmail: getVal("adm-ejs-to").trim() || "aadityapalibogati@gmail.com"
+    };
+    if (!cfg.publicKey || !cfg.serviceId || !cfg.templateId) {
+      toast("Not configured yet", "Fill in Public Key, Service ID and Template ID first, then save.", "error", 4200);
+      return;
+    }
+    const btn = el("adm-ejs-test");
+    const label = btn ? btn.textContent : "";
+    if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+    const st = el("adm-ejs-status");
+    try {
+      const sdk = await admLoadEmailJS(cfg.publicKey);
+      await sdk.send(cfg.serviceId, cfg.templateId, {
+        to_email: cfg.toEmail,
+        title: "Test email from your portfolio",
+        from_name: "Aditya — portfolio test",
+        from_email: "test@portfolio.local",
+        visitor_email: "test@portfolio.local",
+        phone: "Not provided",
+        subject: "Test message",
+        message: "This is a test email from your admin dashboard. If you received it, your contact form is fully working!",
+        submitted_at: new Date().toLocaleString(),
+        reply_to: cfg.toEmail,
+        site_name: "Aditya Pali Bogati — My Digital World",
+        site_url: "admin.html"
+      }, { publicKey: cfg.publicKey });
+      if (st) st.innerHTML = `Status: <b style="color:#4ade80">configured &amp; delivered</b> — test email sent to ${esc(cfg.toEmail)}. Check your inbox (and spam folder).`;
+      toast("Test email sent", `Check ${cfg.toEmail} — it should arrive within a minute.`, "success", 5000);
+    } catch (err) {
+      const msg = (err && (err.text || err.message)) || "Unknown error";
+      if (st) st.innerHTML = `Status: <b style="color:#f87171">error</b> — ${esc(String(msg)).slice(0, 160)}`;
+      toast("Test failed", "Check the IDs, that the template exists, and that your Gmail service is connected.", "error", 6000);
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = label; }
     }
   });
 

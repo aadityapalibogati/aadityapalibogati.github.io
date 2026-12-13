@@ -1,0 +1,176 @@
+<!-- =====================================================================
+  EMAILJS TEMPLATES — for Aditya Pali Bogati's portfolio contact form
+  ---------------------------------------------------------------------
+  FREE SETUP (about 5 minutes, once):
+  1. Sign up at https://dashboard.emailjs.com  (free tier = 200 emails/month)
+  2. Email Services → Add New Service → Gmail → connect YOUR Gmail account
+     → copy the SERVICE ID  (e.g. service_x1y2z3a)
+  3. Email Templates → Create New Template:
+       • Paste EVERYTHING BELOW (template 1) into the template editor
+       • Subject line:  New Message Received From Your Website
+       • To Email:     {{to_email}}
+       • From Name:    {{from_name}}
+       • Reply To:     {{reply_to}}
+     → copy the TEMPLATE ID  (e.g. template_ab12cd3)
+  4. Account → General → copy your PUBLIC KEY
+     (the public key is safe for browsers — never share your Private Key)
+  5. Open your site → Admin → Settings → Email delivery
+     → paste Public Key + Service ID + Template ID + your email → Save
+     → click "Send test email" to confirm delivery works.
+  6. (Optional) Repeat step 3 with TEMPLATE 2 for visitor confirmations and
+     paste its ID into "Visitor confirmation Template ID".
+  ===================================================================== -->
+
+
+<!-- ==================== TEMPLATE 1 — OWNER NOTIFICATION ====================
+     Subject: New Message Received From Your Website
+     ===================================================================== -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body style="margin:0;padding:0;background:#0b1020;font-family:Arial,Helvetica,sans-serif;">
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0b1020;padding:28px 12px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#111a33;border-radius:16px;overflow:hidden;border:1px solid #26325a;">
+
+          <!-- Header -->
+          <tr>
+            <td style="background:linear-gradient(120deg,#4f8cff,#8b5cf6);padding:26px 32px;">
+              <p style="margin:0;font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.85;color:#ffffff;">Portfolio notification</p>
+              <h1 style="margin:6px 0 0;font-size:24px;line-height:1.3;color:#ffffff;">New Message Received From Your Website</h1>
+            </td>
+          </tr>
+
+          <!-- Visitor info -->
+          <tr>
+            <td style="padding:26px 32px 8px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;width:130px;vertical-align:top;">
+                    <span style="color:#8fa3d9;font-size:13px;">👤 Name</span>
+                  </td>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;color:#eef2ff;font-size:15px;">
+                    <b>{{from_name}}</b>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;vertical-align:top;">
+                    <span style="color:#8fa3d9;font-size:13px;">✉️ Email</span>
+                  </td>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;color:#eef2ff;font-size:15px;">
+                    <a href="mailto:{{from_email}}" style="color:#6ea8ff;">{{from_email}}</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;vertical-align:top;">
+                    <span style="color:#8fa3d9;font-size:13px;">📞 Phone</span>
+                  </td>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;color:#eef2ff;font-size:15px;">
+                    {{phone}}
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;vertical-align:top;">
+                    <span style="color:#8fa3d9;font-size:13px;">📌 Subject</span>
+                  </td>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;color:#eef2ff;font-size:15px;">
+                    <b>{{subject}}</b>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;vertical-align:top;">
+                    <span style="color:#8fa3d9;font-size:13px;">🕐 Received</span>
+                  </td>
+                  <td style="padding:10px 0;border-bottom:1px solid #26325a;color:#eef2ff;font-size:15px;">
+                    {{submitted_at}}
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Message -->
+          <tr>
+            <td style="padding:18px 32px 6px;">
+              <p style="margin:0 0 8px;color:#8fa3d9;font-size:13px;letter-spacing:1px;text-transform:uppercase;">Message</p>
+              <div style="background:#0b1020;border:1px solid #26325a;border-radius:12px;padding:18px 20px;color:#e7ecff;font-size:15px;line-height:1.65;white-space:pre-wrap;">{{message}}</div>
+            </td>
+          </tr>
+
+          <!-- Quick action -->
+          <tr>
+            <td style="padding:20px 32px 6px;">
+              <a href="mailto:{{from_email}}?subject=Re:%20{{subject}}"
+                 style="display:inline-block;background:linear-gradient(120deg,#4f8cff,#8b5cf6);color:#ffffff;text-decoration:none;padding:12px 26px;border-radius:999px;font-size:14px;font-weight:bold;">
+                ↩ Reply to {{from_name}}
+              </a>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:22px 32px 28px;">
+              <p style="margin:0;color:#6b7bb5;font-size:12px;line-height:1.6;">
+                Sent automatically by the contact form on your portfolio website
+                ({{site_url}}). Visitor's message was submitted on {{submitted_at}}.
+              </p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
+<!-- ==================== END TEMPLATE 1 ==================== -->
+
+
+<!-- ==================== TEMPLATE 2 — VISITOR CONFIRMATION (optional) ====================
+     Subject: Thank you for contacting Aditya Pali Bogati
+     To Email: {{to_email}}   (the site sends this to the visitor's address)
+     ===================================================================== -->
+<!--
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body style="margin:0;padding:0;background:#0b1020;font-family:Arial,Helvetica,sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0b1020;padding:28px 12px;">
+    <tr><td align="center">
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#111a33;border-radius:16px;overflow:hidden;border:1px solid #26325a;">
+        <tr>
+          <td style="background:linear-gradient(120deg,#4f8cff,#8b5cf6);padding:26px 32px;">
+            <h1 style="margin:0;font-size:22px;color:#ffffff;">Thank you for contacting me! ✅</h1>
+            <p style="margin:8px 0 0;color:#e5ecff;font-size:14px;">Your message has been sent successfully.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:24px 32px;color:#e7ecff;font-size:15px;line-height:1.7;">
+            <p style="margin:0 0 14px;">Hi <b>{{from_name}}</b>,</p>
+            <p style="margin:0 0 14px;">Thanks for reaching out! I've received your message and will get back to you as soon as possible — usually within a day or two.</p>
+            <div style="background:#0b1020;border:1px solid #26325a;border-radius:12px;padding:16px 18px;">
+              <p style="margin:0 0 6px;color:#8fa3d9;font-size:12px;text-transform:uppercase;letter-spacing:1px;">Your message</p>
+              <p style="margin:0;color:#e7ecff;font-size:14px;line-height:1.6;"><b>Subject:</b> {{subject}}</p>
+              <p style="margin:8px 0 0;color:#c3cdf5;font-size:14px;line-height:1.6;white-space:pre-wrap;">{{message}}</p>
+            </div>
+            <p style="margin:18px 0 0;color:#8fa3d9;font-size:13px;">Received: {{submitted_at}}</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:0 32px 28px;">
+            <p style="margin:0;color:#6b7bb5;font-size:12px;">— Aditya Pali Bogati · Mahendranagar, Nepal · {{site_url}}</p>
+          </td>
+        </tr>
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>
+-->
+<!-- ==================== END TEMPLATE 2 ==================== -->

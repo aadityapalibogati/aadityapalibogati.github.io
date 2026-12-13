@@ -352,7 +352,7 @@
         <div class="adm-panel-head">
           <div>
             <h1>Social</h1>
-            <p class="adm-muted">All 15 platforms. Cards without a URL still appear on the site, but show “Profile link not published yet” instead of a Visit button.</p>
+            <p class="adm-muted">All 8 platforms. Cards without a URL still appear on the site, but show “Profile link not published yet” instead of a Visit button.</p>
           </div>
         </div>
 
@@ -636,6 +636,43 @@
                 <p class="adm-hint">Enables the “Continue with Facebook” button on the entrance screen. Create a free app at <b>developers.facebook.com</b> → My Apps → Create App → add <b>Facebook Login</b> and your site’s URL under Settings → Basic → App Domains, then paste the App ID here. Leave blank to show setup instructions instead. Note: Facebook login only works on a deployed HTTPS site, never on <code>file://</code>.</p>
               </div>
               <button type="submit" class="adm-btn adm-btn--primary">Save App ID</button>
+            </form>
+          </div>
+
+          <div class="adm-card">
+            <h3>Email delivery (contact form)</h3>
+            <p class="adm-muted">When these are filled in, every contact-form message is emailed to you automatically. Get the free keys at <b>dashboard.emailjs.com</b> and copy the template in <code>emailjs-template.html</code>.</p>
+            <form id="adm-ejs-form" class="adm-stack" novalidate>
+              <div class="adm-field">
+                <label for="adm-ejs-to">Your email (where messages arrive) *</label>
+                <input id="adm-ejs-to" type="email" autocomplete="off" placeholder="aadityapalibogati@gmail.com">
+              </div>
+              <div class="adm-field">
+                <label for="adm-ejs-public">EmailJS Public Key *</label>
+                <input id="adm-ejs-public" type="text" autocomplete="off" placeholder="e.g. AbCdEfGh12345678">
+                <p class="adm-hint">Dashboard → <b>Account → General</b> → Public Key. This key is safe to use in the browser — never paste your EmailJS *Private Key* here.</p>
+              </div>
+              <div class="adm-field">
+                <label for="adm-ejs-service">EmailJS Service ID *</label>
+                <input id="adm-ejs-service" type="text" autocomplete="off" placeholder="e.g. service_x1y2z3a">
+                <p class="adm-hint">Dashboard → <b>Email Services</b> → connect your Gmail → copy the Service ID.</p>
+              </div>
+              <div class="adm-field">
+                <label for="adm-ejs-template">EmailJS Template ID *</label>
+                <input id="adm-ejs-template" type="text" autocomplete="off" placeholder="e.g. template_ab12cd3">
+                <p class="adm-hint">Create a template with subject <b>New Message Received From Your Website</b> — the ready-made HTML is in <code>emailjs-template.html</code>.</p>
+              </div>
+              <div class="adm-field">
+                <label for="adm-ejs-confirm">Visitor confirmation Template ID (optional)</label>
+                <input id="adm-ejs-confirm" type="text" autocomplete="off" placeholder="e.g. template_confirm1">
+                <p class="adm-hint">If set, visitors also receive an automatic “we got your message” confirmation email.</p>
+              </div>
+              <div class="adm-inline-actions">
+                <button type="submit" class="adm-btn adm-btn--primary">Save email settings</button>
+                <button type="button" class="adm-btn" id="adm-ejs-test">Send test email</button>
+                <button type="button" class="adm-btn adm-btn--ghost" id="adm-ejs-clear">Turn off</button>
+              </div>
+              <p class="adm-hint" id="adm-ejs-status">Status: <b>not configured</b> — the form saves messages in the dashboard only.</p>
             </form>
           </div>
 

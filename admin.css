@@ -667,6 +667,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
   margin-bottom: 6px;
 }
 .adm-inline-form .adm-field { margin-bottom: 0; }
+.adm-inline-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .adm-field--narrow { width: 90px; flex-shrink: 0; }
 .adm-field--grow { flex: 1; min-width: 170px; }
 .adm-field--action { flex-shrink: 0; }

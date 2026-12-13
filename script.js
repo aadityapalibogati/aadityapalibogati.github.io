@@ -26,13 +26,6 @@ const SOCIAL_DEFAULTS = [
   { id: "youtube",   name: "YouTube",    slug: "youtube",   color: "#FF0000", url: "https://www.youtube.com/@aditya_pali" },
   { id: "snapchat",  name: "Snapchat",   slug: "snapchat",  color: "#FFC300", url: "https://www.snapchat.com/add/aditya_pali" },
   { id: "telegram",  name: "Telegram",   slug: "telegram",  color: "#26A5E4", url: "https://t.me/aditya_pali" },
-  { id: "x",         name: "X (Twitter)",slug: "x",         color: "#E7E9EA", url: "https://x.com/aditya_pali" },
-  { id: "linkedin",  name: "LinkedIn",   slug: "linkedin",  color: "#0A66C2", url: "https://www.linkedin.com/in/aditya_pali" },
-  { id: "pinterest", name: "Pinterest",  slug: "pinterest", color: "#BD081C", url: "https://www.pinterest.com/aditya_pali" },
-  { id: "discord",   name: "Discord",    slug: "discord",   color: "#5865F2", url: "https://discord.com/users/aditya_pali" },
-  { id: "github",    name: "GitHub",     slug: "github",    color: "#8B949E", url: "https://github.com/aditya_pali" },
-  { id: "threads",   name: "Threads",    slug: "threads",   color: "#FFFFFF", url: "https://www.threads.net/@aditya_pali" },
-  { id: "reddit",    name: "Reddit",     slug: "reddit",    color: "#FF4500", url: "https://www.reddit.com/user/aditya_pali" },
   { id: "messenger", name: "Messenger",  slug: "messenger", color: "#00B2FF", url: "https://m.me/aditya_pali" }
 ];
 
@@ -66,7 +59,12 @@ const DEFAULT_DATA = {
     { id: "s5", name: "Programming Basics", category: "Code", level: 45, note: "Practising logic and problem solving." },
     { id: "s6", name: "AI Tools", category: "AI", level: 40, note: "Exploring AI-assisted creation workflows." },
     { id: "s7", name: "Video Creation", category: "Creative", level: 40, note: "Planning, recording and editing videos." },
-    { id: "s8", name: "Creative Design", category: "Creative", level: 45, note: "Experimenting with visuals and layout." }
+    { id: "s8", name: "Creative Design", category: "Creative", level: 45, note: "Experimenting with visuals and layout." },
+    { id: "s9", name: "Digital Literacy", category: "Essentials", level: 65, note: "Files, cloud, online safety and the everyday digital tools of study and work." },
+    { id: "s10", name: "Time Management", category: "Essentials", level: 60, note: "Planning semesters, beating deadlines with schedules and focused work blocks." },
+    { id: "s11", name: "Communication & Presenting", category: "Communication", level: 55, note: "Explaining ideas clearly in class, presentations and group projects." },
+    { id: "s12", name: "Research & Academic Writing", category: "Communication", level: 50, note: "Finding credible sources, citing properly and structuring reports." },
+    { id: "s13", name: "English Proficiency", category: "Communication", level: 60, note: "Reading, writing and understanding academic and professional English." }
   ],
   achievements: [],
   projects: [
@@ -76,14 +74,34 @@ const DEFAULT_DATA = {
       image: "", tech: ["HTML", "CSS", "JavaScript"], live: "#home", github: "", date: "2026", featured: true
     },
     {
-      id: "p2", title: "Your Next Project", category: "programming", placeholder: true,
-      description: "This is a placeholder slot. Add a real project with its description, preview image and links from the admin dashboard.",
-      image: "", tech: [], live: "", github: "", date: "", featured: false
+      id: "p2", title: "Smart Study Notes", category: "web", placeholder: false,
+      description: "All BSc CSIT notes and past papers of the Central Department of CSIT, Farwestern University of Sudurpashim — 1st to 8th semester. Every semester opens into its own Notes and Past Papers folders, one file slot per course, with the official syllabus one click away.",
+      image: "", tech: ["HTML", "CSS", "JavaScript"], live: "", github: "", date: "2026", featured: true
     },
     {
-      id: "p3", title: "Creative / AI Experiment", category: "ai", placeholder: true,
-      description: "Placeholder for your creative, AI-generated or video project. Manage it fully from the admin dashboard.",
-      image: "", tech: [], live: "", github: "", date: "", featured: false
+      id: "p3", title: "CGPA & Grade Calculator", category: "programming", placeholder: false,
+      description: "Six calculators in one — GPA, SGPA, credit-weighted CGPA, percentage conversion, letter grades and a target-CGPA predictor, with an editable grading system (4.0 / 5.0 / 10.0 / percentage / custom), animated charts, semester trends and a downloadable PDF report. Works offline, no login.",
+      image: "", tech: ["JavaScript"], live: "", github: "", date: "2026", featured: false
+    },
+    {
+      id: "p4", title: "Class Timetable & Exam Countdown", category: "web", placeholder: false,
+      description: "A weekly timetable builder with class reminders, an exam countdown and a “what's next” bar — designed around real university schedules and free periods.",
+      image: "", tech: ["HTML", "CSS", "JavaScript"], live: "", github: "", date: "2026", featured: false
+    },
+    {
+      id: "p5", title: "Student Resume Builder", category: "programming", placeholder: false,
+      description: "Fill in your education, experience and skills once in a drag-and-drop editor, pick from 39 real resume and CV templates and export a print-ready PDF or editable Word file — made for first internships, scholarship forms and part-time applications.",
+      image: "", tech: ["JavaScript"], live: "student-resume-builder/builder.html", github: "", date: "2026", featured: false
+    },
+    {
+      id: "p6", title: "Quiz & Flashcard Trainer", category: "ai", placeholder: false,
+      description: "A complete exam-preparation platform: pick a subject, class and chapter, choose formula or theory mode, and practise with instant green-tick / red-cross feedback, smart flashcards with spaced repetition, timed mock tests, results analysis and a personal learning dashboard.",
+      image: "", tech: ["JavaScript", "AI"], live: "quiz-flashcard-trainer/quiz.html", github: "", date: "2026", featured: false
+    },
+    {
+      id: "p7", title: "Student Budget Tracker", category: "programming", placeholder: false,
+      description: "Track pocket money, canteen spends and savings goals with simple charts — see exactly where your money goes each month and where to cut back.",
+      image: "", tech: ["HTML", "CSS", "JavaScript"], live: "", github: "", date: "2026", featured: false
     }
   ],
   gallery: [
@@ -96,7 +114,14 @@ const DEFAULT_DATA = {
     language: "en",
     notifications: [],
     logoText: "Aditya.",
-    fbAppId: ""
+    fbAppId: "",
+    emailjs: {
+      publicKey: "",
+      serviceId: "",
+      templateId: "",
+      confirmTemplateId: "",
+      toEmail: "aadityapalibogati@gmail.com"
+    }
   },
   messages: []
 };
@@ -120,7 +145,73 @@ function loadData() {
   try {
     const raw = localStorage.getItem(DATA_KEY);
     if (!raw) return structuredCloneSafe(DEFAULT_DATA);
-    return deepMerge(structuredCloneSafe(DEFAULT_DATA), JSON.parse(raw));
+    const data = deepMerge(structuredCloneSafe(DEFAULT_DATA), JSON.parse(raw));
+    // One-time cleanup: the owner deleted these platforms — drop them from
+    // previously stored data too (they can always be re-added in Admin).
+    try {
+      if (localStorage.getItem("apb:social_prune_v1") !== "1") {
+        const GONE = ["x", "twitter", "linkedin", "pinterest", "discord", "github", "threads", "reddit"];
+        if (Array.isArray(data.socials)) data.socials = data.socials.filter(s => s && GONE.indexOf(s.slug) === -1);
+        localStorage.setItem("apb:social_prune_v1", "1");
+      }
+    } catch (e) { /* ignore */ }
+    // One-time content refresh: swap the old untouched default projects/skills
+    // for the new student-focused set (anything the owner edited is kept).
+    try {
+      if (localStorage.getItem("apb:content_v1") !== "1") {
+        const OLD_P = ["My Personal Website", "Your Next Project", "Creative / AI Experiment"];
+        if (Array.isArray(data.projects) && data.projects.length === OLD_P.length &&
+            data.projects.every((p, i) => p && p.title === OLD_P[i])) {
+          data.projects = structuredCloneSafe(DEFAULT_DATA.projects);
+        }
+        const OLD_S = ["HTML", "CSS", "JavaScript", "Web Development", "Programming Basics", "AI Tools", "Video Creation", "Creative Design"];
+        if (Array.isArray(data.skills) && data.skills.length === OLD_S.length &&
+            data.skills.every((s, i) => s && s.name === OLD_S[i])) {
+          data.skills = structuredCloneSafe(DEFAULT_DATA.skills);
+        }
+        localStorage.setItem("apb:content_v1", "1");
+      }
+    } catch (e) { /* ignore */ }
+    // One-time copy refresh: the calculator grew into a full suite, so update the
+    // project description — but only where the owner never edited the old default.
+    try {
+      if (localStorage.getItem("apb:desc_p3_v1") !== "1") {
+        const OLD_D = "Enter credits and grades per semester and instantly see CGPA, percentage and the grades you need next semester to reach your target — built for university result days.";
+        const p3 = Array.isArray(data.projects) && data.projects.find(p => p && p.id === "p3");
+        const defP3 = DEFAULT_DATA.projects.find(p => p.id === "p3");
+        if (p3 && defP3 && p3.description === OLD_D) p3.description = defP3.description;
+        localStorage.setItem("apb:desc_p3_v1", "1");
+      }
+    } catch (e) { /* ignore */ }
+    // One-time wiring of the Student Resume Builder project to the real app in
+    // student-resume-builder/ (only touches values the owner never edited).
+    try {
+      if (localStorage.getItem("apb:p5_live_v1") !== "1") {
+        const OLD_D = "Fill in your education, projects and skills once and export a clean, printable CV — made for first internships, scholarship forms and part-time applications.";
+        const p5 = Array.isArray(data.projects) && data.projects.find(p => p && p.id === "p5");
+        const defP5 = DEFAULT_DATA.projects.find(p => p.id === "p5");
+        if (p5 && defP5) {
+          if (!p5.live) p5.live = defP5.live;
+          if (p5.description === OLD_D) p5.description = defP5.description;
+        }
+        localStorage.setItem("apb:p5_live_v1", "1");
+      }
+    } catch (e) { /* ignore */ }
+    // One-time wiring of the Quiz & Flashcard Trainer project to the real app in
+    // quiz-flashcard-trainer/ (only touches values the owner never edited).
+    try {
+      if (localStorage.getItem("apb:p6_live_v1") !== "1") {
+        const OLD_D = "Practice with active-recall quizzes and spaced repetition that adapts to what you keep getting wrong — so revision time goes where it matters most.";
+        const p6 = Array.isArray(data.projects) && data.projects.find(p => p && p.id === "p6");
+        const defP6 = DEFAULT_DATA.projects.find(p => p.id === "p6");
+        if (p6 && defP6) {
+          if (!p6.live) p6.live = defP6.live;
+          if (p6.description === OLD_D) p6.description = defP6.description;
+        }
+        localStorage.setItem("apb:p6_live_v1", "1");
+      }
+    } catch (e) { /* ignore */ }
+    return data;
   } catch (e) { return structuredCloneSafe(DEFAULT_DATA); }
 }
 function structuredCloneSafe(obj) { return JSON.parse(JSON.stringify(obj)); }
@@ -129,6 +220,10 @@ function saveData() {
   catch (e) { toast("Storage full", "Could not save — browser storage is full. Try removing large photos.", "error"); return false; }
 }
 let DATA = loadData();
+
+/* Public handle for quick console tweaks — all site data lives in this
+   browser's localStorage anyway (see README), so exposing it is safe. */
+window.APB = { get data() { return DATA; }, save: saveData };
 
 const $ = (sel, root) => (root || document).querySelector(sel);
 const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
@@ -211,8 +306,6 @@ function setPhoto(imgEl, fallbackEl, src) {
   }
 }
 function iconImg(slug, color, alt) {
-  // LinkedIn was removed from Simple Icons — use the official colour logo from Iconify instead
-  if (slug === "linkedin") return "https://api.iconify.design/logos/linkedin-icon.svg";
   const c = (color || "#4f8cff").replace("#", "");
   return `https://cdn.simpleicons.org/${slug}/${c}`;
 }
@@ -412,9 +505,41 @@ const CATEGORIES = [
 const catLabel = id => (CATEGORIES.find(c => c.id === id) || { label: id || "Project" }).label;
 let pfFilter = "all", prFilter = "all";
 
+const CAT_EMOJI = { web: "🌐", programming: "💻", ai: "🤖", creative: "🎨", video: "🎬", experiment: "🧪", other: "🚀" };
+
+/* A living, animated mock of Aditya's own personal website — shown as the
+   preview of the "My Personal Website" project card. */
+function websiteMock() {
+  return `<div class="pw">
+    <div class="pw-bar"><i></i><i></i><i></i><span class="pw-url">index.html</span></div>
+    <div class="pw-hero">
+      <span class="pw-orb"></span>
+      <p class="pw-hello">Hi, I'm <b>Aditya Pali Bogati</b></p>
+      <p class="pw-type"><span>Student &middot; Creator &middot; Developer</span><i class="pw-caret"></i></p>
+      <div class="pw-btns"><span class="pw-btn on">Let's Talk</span><span class="pw-btn">View Work</span></div>
+    </div>
+    <div class="pw-grid">
+      <div class="pw-card"><b>About</b><span class="pw-line" style="width:90%"></span><span class="pw-line" style="width:64%"></span><span class="pw-line" style="width:78%"></span></div>
+      <div class="pw-card"><b>Skills</b><span class="pw-skl"><u style="--w:82%"></u></span><span class="pw-skl"><u style="--w:60%"></u></span><span class="pw-skl"><u style="--w:72%"></u></span></div>
+      <div class="pw-card"><b>Projects</b><span class="pw-tiles"><u></u><u></u><u></u></span></div>
+    </div>
+    <span class="pw-badge">&#9679; LIVE PREVIEW</span>
+    <span class="pw-shine"></span>
+  </div>`;
+}
+
 function projectMedia(p) {
   if (p.image) return `<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">`;
-  return `<div class="pf-ph"><span>🖼</span>Preview image not added yet</div>`;
+  if (p.id === "p1") return websiteMock();
+  if (p.id === "p2") return notesCoverHTML();
+  if (p.id === "p4") return examCoverHTML();
+  if (p.id === "p3") return cgCoverHTML();
+  const emoji = CAT_EMOJI[p.category] || "🚀";
+  return `<div class="pf-cover" data-cat="${esc(p.category || "other")}">
+    <span class="pf-cover-emoji">${emoji}</span>
+    <h5>${esc(p.title)}</h5>
+    <div class="pf-cover-tags">${(p.tech || []).slice(0, 4).map(t => `<i>${esc(t)}</i>`).join("")}</div>
+  </div>`;
 }
 function renderFilters() {
   const html = CATEGORIES.map(c => `<button class="filter-btn ${c.id === "all" ? "active" : ""}" data-filter="${c.id}">${c.label}</button>`).join("");
@@ -424,26 +549,44 @@ function renderFilters() {
   $$("#project-filters .filter-btn").forEach(b => b.addEventListener("click", () => { prFilter = b.dataset.filter; renderProjects(); }));
 }
 function renderPortfolio() {
-  $$("#portfolio-filters .filter-btn").forEach(b => b.classList.toggle("active", b.dataset.filter === pfFilter));
+  $$("#portfolio-filters .filter-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.filter === pfFilter);
+    const f = b.dataset.filter;
+    const n = f === "all" ? DATA.projects.length : DATA.projects.filter(p => p.category === f).length;
+    if (b.dataset.base === undefined) b.dataset.base = b.textContent.trim();
+    b.innerHTML = `${esc(b.dataset.base)}<b class="fcount">${n}</b>`;
+  });
   const list = DATA.projects.filter(p => pfFilter === "all" || p.category === pfFilter);
-  $("#portfolio-grid").innerHTML = list.length ? list.map(p => `
-    <article class="pf-item" data-project="${esc(p.id)}">
+  $("#portfolio-grid").innerHTML = list.length ? list.map(p => {
+    const isMock = p.id === "p1";
+    const showTitle = !!p.image || isMock;
+    return `
+    <article class="pf-item reveal${isMock ? " pf-item-mock" : ""}" data-project="${esc(p.id)}" data-cat="${esc(p.category || "other")}">
       <span class="pf-tag">${esc(catLabel(p.category))}</span>
       ${p.placeholder ? `<span class="pf-badge-placeholder">PLACEHOLDER</span>` : ""}
       <div class="pf-media">${projectMedia(p)}</div>
-      <div class="pf-overlay"><h4>${esc(p.title)}</h4><p>Click to view details</p></div>
-    </article>`).join("")
+      <div class="pf-overlay">
+        ${showTitle ? `<h4>${esc(p.title)}</h4>` : ""}
+        <div class="pf-ov-tags">${showTitle ? (p.tech || []).slice(0, 4).map(t => `<span>${esc(t)}</span>`).join("") : ""}<span class="pf-ov-open">View details ↗</span></div>
+      </div>
+    </article>`;
+  }).join("")
     : `<div class="empty-state"><b>Nothing in this category yet</b>New work will appear here as it is added.</div>`;
   $$("#portfolio-grid .pf-item").forEach(el => el.addEventListener("click", () => openProject(el.dataset.project)));
+  observeReveals();
 }
 function renderProjects() {
-  $$("#project-filters .filter-btn").forEach(b => b.classList.toggle("active", b.dataset.filter === prFilter));
+  $$("#project-filters .filter-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.filter === prFilter);
+    const f = b.dataset.filter;
+    const n = f === "all" ? DATA.projects.length : DATA.projects.filter(p => p.category === f).length;
+    if (b.dataset.base === undefined) b.dataset.base = b.textContent.trim();
+    b.innerHTML = `${esc(b.dataset.base)}<b class="fcount">${n}</b>`;
+  });
   const list = DATA.projects.filter(p => prFilter === "all" || p.category === prFilter);
   $("#projects-grid").innerHTML = list.length ? list.map(p => `
     <article class="project-card reveal">
-      <div class="pc-media">${p.image
-        ? `<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">`
-        : `<div class="pf-ph"><span>🖼</span>No preview yet</div>`}
+      <div class="pc-media${p.image ? "" : " pc-media-fill"}">${projectMedia(p)}
         ${p.placeholder ? `<span class="pf-badge-placeholder">PLACEHOLDER</span>` : ""}
       </div>
       <div class="pc-body">
@@ -466,11 +609,31 @@ function renderProjects() {
 }
 function openProject(id) {
   const p = DATA.projects.find(x => x.id === id); if (!p) return;
-  $("#pm-img").innerHTML = p.image ? `<img src="${esc(p.image)}" alt="${esc(p.title)}">` : `<div class="pf-ph"><span>🖼</span>Preview image not added yet</div>`;
+  const pmBox = $("#pm-img");
+  pmBox.classList.toggle("pm-fill", !p.image);
+  pmBox.innerHTML = projectMedia(p);
   $("#pm-cat").textContent = catLabel(p.category) + (p.date ? " · " + p.date : "");
   $("#pm-title").textContent = p.title;
   $("#pm-desc").textContent = p.description;
   $("#pm-tech").innerHTML = (p.tech || []).map(t => `<span>${esc(t)}</span>`).join("");
+  const extra = $("#pm-extra");
+  if (p.id === "p4" && extra) {
+    extra.hidden = false;
+    extra.innerHTML = examPanelHTML();
+    examTick();
+  } else if (p.id === "p2" && extra) {
+    extra.hidden = false;
+    extra.innerHTML = notesPanelHTML();
+    initNotesPanel();
+  } else if (p.id === "p3" && extra) {
+    extra.hidden = false;
+    extra.innerHTML = `<div class="cg" id="cg-root"></div>`;
+    cgLoad();
+    initCGPA();
+  } else if (extra) {
+    extra.hidden = true;
+    extra.innerHTML = "";
+  }
   $("#pm-links").innerHTML = [
     p.live ? `<a class="btn btn-primary btn-sm" href="${esc(p.live)}" target="_blank" rel="noopener">Live Project ↗</a>` : "",
     p.github ? `<a class="btn btn-outline btn-sm" href="${esc(p.github)}" target="_blank" rel="noopener">GitHub</a>` : ""
@@ -478,6 +641,1360 @@ function openProject(id) {
   openModal("#project-modal");
   pushRecent(p.title);
 }
+
+/* ==========================================================================
+   CLASS TIMETABLE + EXAM COUNTDOWN  (live widget for project "p4")
+   Exam: Falgun 11, 2083 BS (≈ 23 Feb 2027)  ·  Today: Mangsir 27, 2083 BS
+   ========================================================================== */
+const EXAM = {
+  target:  Date.parse("2027-02-23T00:00:00+05:45"), // Falgun 11, 2083 BS
+  start:   Date.parse("2026-11-17T00:00:00+05:45"), // Mangsir 1, 2083 BS
+  bsDate:  "Falgun 11, 2083",
+  adDate:  "23 February 2027",
+  todayBS: "Mangsir 27, 2083",
+  days: ["Sun", "Mon", "Tue", "Wed", "Thu"],
+  rows: ["09:00 – 09:45", "09:45 – 10:30", "10:30 – 11:15", "11:15 – 11:30", "11:30 – 12:15", "12:15 – 13:00"],
+  subjects: {
+    math:    { name: "Mathematics",   short: "Math",          color: "#4f8cff", emoji: "📐" },
+    english: { name: "English",       short: "English",       color: "#f472b6", emoji: "📖" },
+    c:       { name: "C-Programming", short: "C-Programming", color: "#22c55e", emoji: "💻" },
+    it:      { name: "IT",            short: "IT",            color: "#a78bfa", emoji: "🖥️" },
+    physics: { name: "Physics",       short: "Physics",       color: "#f59e0b", emoji: "⚛️" },
+    brk:     { name: "Break",         short: "Break",         color: "#64748b", emoji: "☕" }
+  },
+  grid: {
+    Sun: ["math",    "english", "c",       "brk", "it",      "physics"],
+    Mon: ["physics", "math",    "english", "brk", "c",       "it"],
+    Tue: ["c",       "it",      "math",    "brk", "physics", "english"],
+    Wed: ["english", "physics", "it",      "brk", "math",    "c"],
+    Thu: ["it",      "c",       "physics", "brk", "english", "math"]
+  }
+};
+
+function examTimetableHTML() {
+  const todayName = EXAM.days[new Date().getDay()] || "";
+  const head = `<tr><th class="tt-time-h">Time</th>${EXAM.days.map(d =>
+    `<th class="tt-day${d === todayName ? " is-today" : ""}">${d}${d === todayName ? "<i>&#9679; today</i>" : ""}</th>`).join("")}</tr>`;
+  const body = EXAM.rows.map((t, r) => `<tr><th class="tt-time">${esc(t)}</th>${EXAM.days.map(d => {
+    const k = EXAM.grid[d][r];
+    const s = EXAM.subjects[k] || EXAM.subjects.brk;
+    const isBrk = k === "brk";
+    return `<td class="${isBrk ? "tt-break " : ""}${d === todayName ? "is-today" : ""}">` +
+      `<span class="tt-pill" style="--sc:${s.color}">${isBrk ? s.emoji + " Break" : `<i></i>${s.emoji} ${esc(s.short)}`}</span></td>`;
+  }).join("")}</tr>`).join("");
+  const legend = Object.keys(EXAM.subjects).filter(k => k !== "brk").map(k => {
+    const s = EXAM.subjects[k];
+    return `<span><i style="background:${s.color}"></i>${s.emoji} ${esc(s.name)}</span>`;
+  }).join("");
+  return `<div class="tt-block">
+    <div class="tt-head">
+      <h4>&#127891; Weekly Class Timetable</h4>
+      <span class="tt-chip">${todayName ? "Today &middot; " + todayName : "Weekend &mdash; no classes"}</span>
+    </div>
+    <div class="tt-wrap"><table class="tt"><thead>${head}</thead><tbody>${body}</tbody></table></div>
+    <div class="tt-legend">${legend}</div>
+  </div>`;
+}
+
+const EC_UNITS = [["d", "Days"], ["h", "Hours"], ["m", "Minutes"], ["s", "Seconds"]];
+function examCountHTML() {
+  return `<div class="exam">
+    <div class="exam-head">
+      <span class="exam-live"><i></i> EXAM COUNTDOWN</span>
+      <span class="exam-when">&#128197; ${EXAM.bsDate} <b>&middot;</b> ${EXAM.adDate}</span>
+    </div>
+    <div class="ec-grid">${EC_UNITS.map(([u, l]) => `
+      <div class="ec-unit ec-${u}">
+        <span class="ec-num js-ec-${u}">--</span>
+        <span class="ec-lbl">${l}</span>
+        <span class="ec-glow" aria-hidden="true"></span>
+      </div>`).join("")}</div>
+    <div class="exam-progress">
+      <div class="ep-track"><span class="js-ep-fill"></span></div>
+      <div class="ep-meta">
+        <span>&#127793; ${EXAM.todayBS}</span>
+        <b class="js-ep-note">calculating…</b>
+        <span>&#127919; ${EXAM.bsDate}</span>
+      </div>
+    </div>
+  </div>`;
+}
+function examPanelHTML() { return examCountHTML() + examTimetableHTML(); }
+function examCoverHTML() {
+  return `<div class="pf-cover exam-cover" data-cat="web">
+    <span class="ec-mini-badge"><i></i> EXAM IN</span>
+    <div class="ec-mini"><b class="js-ec-d">--</b><span>days to go</span></div>
+    <h5>Class Timetable &amp; Exam Countdown</h5>
+    <div class="pf-cover-tags"><i>Math</i><i>English</i><i>C-Programming</i><i>IT</i><i>Physics</i></div>
+  </div>`;
+}
+
+let examTimer = null;
+function setEC(u, v) {
+  const str = String(v).padStart(2, "0");
+  $$(".js-ec-" + u).forEach(el => {
+    if (el.textContent !== str) {
+      el.textContent = str;
+      el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick");
+    }
+  });
+}
+function examTick() {
+  const now = Date.now();
+  const diff = EXAM.target - now;
+  if (diff <= 0) {
+    setEC("d", 0); setEC("h", 0); setEC("m", 0); setEC("s", 0);
+    $$(".js-ep-note").forEach(el => { el.textContent = "&#127919; Exam day is here!"; el.innerHTML = "&#127919; Exam day is here!"; });
+    return;
+  }
+  setEC("d", Math.floor(diff / 86400000));
+  setEC("h", Math.floor(diff / 3600000) % 24);
+  setEC("m", Math.floor(diff / 60000) % 60);
+  setEC("s", Math.floor(diff / 1000) % 60);
+  const pct = Math.min(100, Math.max(0, ((now - EXAM.start) / (EXAM.target - EXAM.start)) * 100));
+  $$(".js-ep-fill").forEach(el => { el.style.width = pct.toFixed(2) + "%"; });
+  $$(".js-ep-note").forEach(el => { el.textContent = pct.toFixed(1) + "% of the journey done"; });
+}
+function startExamClock() { examTick(); if (!examTimer) examTimer = setInterval(examTick, 1000); }
+startExamClock();
+
+/* ==========================================================================
+   SMART STUDY NOTES — BSc CSIT drive (project "p2")
+   Course list taken verbatim from the official TU / IoST syllabus
+   "Bsc CSIT new course (2079)" published by the Central Department:
+   https://cdcsit.tu.edu.np/downloads
+   ========================================================================== */
+const CSIT = {
+  dept: "Central Department of Computer Science & Information Technology",
+  uni: "Farwestern University of Sudurpashim",
+  site: "https://cdcsit.tu.edu.np/pages/bs-2733",
+  syllabus: "https://portal.tu.edu.np/downloads/2025_12_03_16_19_29.pdf",
+  semesters: [
+    { n: "I", label: "Semester I", credit: 15, core: [
+      ["CSC114", "Introduction to Information Technology"], ["CSC115", "C Programming"],
+      ["", "English"], ["MTH117", "Mathematics I"], ["PHY118", "Physics"] ] },
+    { n: "II", label: "Semester II", credit: 15, core: [
+      ["CSC165", "Discrete Structure"], ["CSC166", "Object Oriented Programming"],
+      ["CSC167", "Microprocessor"], ["MTH168", "Mathematics II"], ["STA169", "Statistics I"] ] },
+    { n: "III", label: "Semester III", credit: 15, core: [
+      ["CSC211", "Data Structure and Algorithms"], ["CSC212", "Numerical Method"],
+      ["CSC213", "Computer Architecture"], ["CSC214", "Computer Graphics"], ["STA215", "Statistics II"] ] },
+    { n: "IV", label: "Semester IV", credit: 15, core: [
+      ["CSC262", "Theory of Computation"], ["CSC263", "Computer Networks"],
+      ["CSC264", "Operating Systems"], ["CSC265", "Database Management System"], ["CSC266", "Artificial Intelligence"] ] },
+    { n: "V", label: "Semester V", credit: 18, core: [
+      ["CSC325", "Design and Analysis of Algorithms"], ["CSC326", "System Analysis and Design"],
+      ["CSC327", "Cryptography"], ["CSC328", "Simulation and Modeling"], ["CSC329", "Web Technology"] ],
+      electives: [["CSC330", "Multimedia Computing"], ["CSC331", "Wireless Networking"], ["CSC332", "Image Processing"],
+      ["CSC333", "Knowledge Management"], ["CSC334", "Society and Ethics in Information Technology"], ["CSC335", "Microprocessor Based Design"]],
+      electiveLabel: "Elective I" },
+    { n: "VI", label: "Semester VI", credit: 18, core: [
+      ["CSC375", "Software Engineering"], ["CSC376", "Compiler Design and Construction"],
+      ["CSC377", "E-Governance"], ["CSC378", "NET Centric Computing"], ["CSC379", "Technical Writing"] ],
+      electives: [["CSC380", "Applied Logic"], ["CSC381", "E-commerce"], ["CSC382", "Automation and Robotics"],
+      ["CSC383", "Neural Networks"], ["CSC384", "Computer Hardware Design"], ["CSC385", "Cognitive Science"]],
+      electiveLabel: "Elective II" },
+    { n: "VII", label: "Semester VII", credit: 15, core: [
+      ["CSC419", "Advanced Java Programming"], ["CSC420", "Data Warehousing and Data Mining"],
+      ["MGT421", "Principles of Management"], ["CSC422", "Project Work"] ],
+      electives: [["CSC423", "Information Retrieval"], ["CSC424", "Database Administration"], ["CSC425", "Software Project Management"],
+      ["CSC426", "Network Security"], ["CSC427", "Digital System Design"], ["MGT428", "International Marketing"]],
+      electiveLabel: "Elective III" },
+    { n: "VIII", label: "Semester VIII", credit: 15, core: [
+      ["CSC475", "Advanced Database"], ["CSC476", "Internship (6 credit hours)"] ],
+      electives: [["CSC477", "Advanced Networking with IPV6"], ["CSC478", "Distributed Networking"], ["CSC479", "Game Technology"],
+      ["CSC480", "Distributed and Object-Oriented Database"], ["CSC481", "Introduction to Cloud Computing"],
+      ["CSC482", "Geographical Information System"], ["CSC483", "Decision Support System and Expert System"],
+      ["CSC484", "Mobile Application Development"], ["CSC485", "Real Time Systems"],
+      ["CSC486", "Network and System Administration"], ["CSC487", "Embedded Systems Programming"],
+      ["MGT488", "International Business Management"]],
+      electiveLabel: "Elective IV & V (pick two)" }
+  ]
+};
+const nsAllCourses = () => CSIT.semesters.reduce((list, s) =>
+  list.concat(s.core.map(c => ({ c, sem: s, group: "core" })),
+              (s.electives || []).map(c => ({ c, sem: s, group: "elective" }))), []);
+const nsCourseCount = () => nsAllCourses().length;
+
+let nsState = { sem: null, folder: null, course: null, q: "" };
+
+/* ---- syllabus data, loaded on demand (script tag keeps file:// working) ---- */
+let nsSylState = "idle", nsSylQueue = [];
+function ensureSyllabus(cb) {
+  if (nsSylState === "ready" && window.APB_SYLLABUS) return cb();
+  if (nsSylState === "loading") return nsSylQueue.push(cb);
+  nsSylState = "loading"; nsSylQueue = [cb];
+  const s = document.createElement("script");
+  s.src = "syllabus.js";
+  const done = ok => {
+    nsSylState = ok && window.APB_SYLLABUS ? "ready" : "error";
+    const q = nsSylQueue; nsSylQueue = []; q.forEach(f => f());
+  };
+  s.onload = () => done(true);
+  s.onerror = () => done(false);
+  document.head.appendChild(s);
+}
+const nsFindCourse = code => (window.APB_SYLLABUS || {})[code] || null;
+
+function nsAskLink(code, title, semLabel, kind) {
+  const ref = code ? `${code} — ${title}` : title;
+  const msg = `Hi Aditya! Please share the ${kind} for ${ref} (${semLabel}, BSc CSIT).`;
+  return `https://wa.me/9779763835564?text=${encodeURIComponent(msg)}`;
+}
+
+function nsFileRows(sem, kind) {
+  const rows = sem.core.map(c => ({ c, group: "core" })).concat((sem.electives || []).map(c => ({ c, group: "elective" })));
+  const q = nsState.q.trim().toLowerCase();
+  const list = rows.filter(r => !q || r.c[0].toLowerCase().includes(q) || r.c[1].toLowerCase().includes(q));
+  if (!list.length) return `<div class="ns-empty"><b>No match</b>Try another subject name or course code.</div>`;
+  return `<div class="ns-files">${list.map((r, i) => `
+    <div class="ns-file" style="--i:${i}">
+      <span class="ns-ico">${kind === "notes" ? "📝" : "📄"}</span>
+      <span class="ns-fmeta">
+        <b>${esc(r.c[1])}</b>
+        <i>${r.c[0] ? esc(r.c[0]) : esc(sem.label)}${r.group === "elective" ? " · " + esc(sem.electiveLabel) : ""}</i>
+      </span>
+      <span class="ns-state">not uploaded yet</span>
+      <button class="ns-syl" data-course="${r.c[0] || "ENG"}" data-title="${esc(r.c[1])}" title="Open the official syllabus for ${esc(r.c[1])}">📘 Syllabus</button>
+      <a class="ns-req" href="${nsAskLink(r.c[0], r.c[1], sem.label, kind)}" target="_blank" rel="noopener" title="Ask Aditya for this ${kind === "notes" ? "note" : "paper"}">Request ↗</a>
+    </div>`).join("")}</div>`;
+}
+
+function nsSubjectChips(sem) {
+  const q = nsState.q.trim().toLowerCase();
+  const chips = sem.core.map(c => ({ c, g: "" })).concat((sem.electives || []).map(c => ({ c, g: "E" })))
+    .filter(x => !q || x.c[0].toLowerCase().includes(q) || x.c[1].toLowerCase().includes(q));
+  if (!chips.length) return `<div class="ns-empty"><b>No match</b>Try another subject name or course code.</div>`;
+  return `<div class="ns-chips">${chips.map((x, i) => `
+    <button class="ns-chip${x.g ? " is-elective" : ""}${nsState.course === (x.c[0] || "ENG") ? " is-open" : ""}" data-course="${x.c[0] || "ENG"}" data-title="${esc(x.c[1])}" style="--i:${i}">
+      ${x.c[0] ? `<b>${esc(x.c[0])}</b>` : ""}${esc(x.c[1])}${x.g ? `<u>${esc(sem.electiveLabel)}</u>` : ""}<em class="ns-chip-go">📘</em>
+    </button>`).join("")}</div>`;
+}
+
+function nsSplitSentences(t) {
+  return (t || "").split(/\u2022|(?<=[.!?])\s+/).map(s => s.trim().replace(/^[.\s]+/, "")).filter(Boolean);
+}
+
+function nsCourseHTML(sem) {
+  const code = nsState.course, title = nsState.courseTitle || "";
+  const head = `<div class="ns-syl-head" style="--i:0">
+      <button class="ns-back" data-course-back>‹ ${esc(sem.label)}</button>
+      <span class="ns-syl-code${code === "ENG" ? " is-plain" : ""}">${code === "ENG" ? "TU 2079" : esc(code)}</span>
+      <h4>${esc(title)}</h4>
+    </div>`;
+  if (nsSylState === "loading") {
+    return head + `<div class="ns-skel"><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></div>
+      <p class="ns-note" style="--i:6">Loading the official syllabus…</p>`;
+  }
+  if (nsSylState === "error") {
+    return head + `<div class="ns-empty" style="--i:1"><b>Syllabus file not found</b>Keep <code>syllabus.js</code> next to <code>index.html</code>, then try again.
+      <div><button class="ns-req" data-syl-retry style="margin-top:12px">Retry</button></div></div>`;
+  }
+  const c = nsFindCourse(code);
+  if (!c) {
+    return head + `<div class="ns-nosyl" style="--i:1">
+        <span class="ns-nosyl-ico">🧩</span>
+        <b>No official syllabus for this subject</b>
+        <p><b>${esc(title)}</b> does not appear as a separate course in the official <i>BSc CSIT (2079) syllabus</i> published by the Central Department — so nothing is invented here.</p>
+        <div class="ns-nosyl-acts">
+          <a href="${CSIT.syllabus}" target="_blank" rel="noopener">📘 Open the official syllabus PDF ↗</a>
+          <a href="${nsAskLink("", title, sem.label, "syllabus")}" target="_blank" rel="noopener">Ask Aditya for the syllabus ↗</a>
+        </div>
+      </div>`;
+  }
+  const units = c.units || [];
+  const totalHrs = units.reduce((a, u) => a + (u.h || 0), 0);
+  const meta = [
+    ["credit", `${c.credit} credit hrs`],
+    ["full marks", c.full || "—"],
+    ["pass marks", c.pass || "—"],
+    ["semester", c.sem || sem.n]
+  ];
+  const obj = nsSplitSentences(c.obj);
+  return head + `
+    <div class="ns-syl-meta" style="--i:1">${meta.map(([k, v]) => `<span><i>${k}</i><b>${esc(String(v))}</b></span>`).join("")}</div>
+    ${c.desc ? `<section class="ns-syl-card" style="--i:2"><h5>📖 Course description</h5><p>${esc(c.desc)}</p></section>` : ""}
+    ${obj.length ? `<section class="ns-syl-card" style="--i:3"><h5>🎯 Course objectives</h5><ol class="ns-obj">${obj.map(o => `<li>${esc(o)}</li>`).join("")}</ol></section>` : ""}
+    ${(units.length || c.detail) ? `<section class="ns-syl-card" style="--i:4">
+      <h5>📚 ${units.length ? "Course contents" : "Course details"} <span class="ns-hrs">${units.length ? `${units.length} units · ${totalHrs} hrs` : "as prescribed"}</span></h5>
+      ${units.length ? `<div class="ns-units">${units.map((u, i) => `
+        <div class="ns-unit${i === 0 ? " is-open" : ""}" data-unit style="--i:${i}">
+          <button class="ns-unit-head" aria-expanded="${i === 0}">
+            <span class="ns-unit-n">${u.n}</span>
+            <span class="ns-unit-t">${esc(u.t || "Unit " + u.n)}</span>
+            <span class="ns-unit-h">${u.h} hrs</span>
+            <span class="ns-unit-caret">▾</span>
+          </button>
+          <div class="ns-unit-body"><div class="ns-unit-in"><p>${u.x ? esc(u.x) : "Detailed contents not listed in the syllabus document."}</p></div></div>
+        </div>`).join("")}</div>`
+      : `<div class="ns-prose">${esc(c.detail)}</div>
+         <p class="ns-note">This course is prescribed as continuous prose in the official syllabus (no numbered units) — shown here exactly as written.</p>`}
+    </section>` : ""}
+    ${c.lab ? `<section class="ns-syl-card" style="--i:5"><h5>🧪 Laboratory works</h5><p>${esc(c.lab)}</p></section>` : ""}
+    ${(c.text && c.text.length) || (c.refs && c.refs.length) ? `
+    <section class="ns-syl-card" style="--i:6">
+      ${c.text && c.text.length ? `<h5>📗 Text books</h5><ol class="ns-books">${c.text.map(b => `<li>${esc(b)}</li>`).join("")}</ol>` : ""}
+      ${c.refs && c.refs.length ? `<h5>📘 Reference books</h5><ol class="ns-books">${c.refs.map(b => `<li>${esc(b)}</li>`).join("")}</ol>` : ""}
+    </section>` : ""}
+    <div class="ns-syl-foot" style="--i:7">
+      <a href="${CSIT.syllabus}" target="_blank" rel="noopener">Full syllabus PDF ↗</a>
+      <a href="${nsAskLink(c.code, c.title, sem.label, "notes")}" target="_blank" rel="noopener">Request notes ↗</a>
+      <a href="${nsAskLink(c.code, c.title, sem.label, "past papers")}" target="_blank" rel="noopener">Request past papers ↗</a>
+    </div>`;
+}
+
+function nsBodyHTML() {
+  const s = nsState;
+  if (s.sem === null) {
+    const total = nsCourseCount();
+    return `<div class="ns-stats" style="--i:0">
+        <div class="ns-stat"><b>${CSIT.semesters.length}</b><span>Semesters</span></div>
+        <div class="ns-stat"><b>${total}</b><span>Courses</span></div>
+        <div class="ns-stat"><b>Notes</b><span>1st → 8th</span></div>
+        <div class="ns-stat"><b>0</b><span>Files uploaded</span></div>
+      </div>
+      <div class="ns-folders">${CSIT.semesters.map((sem, i) => `
+        <button class="ns-folder" data-sem="${i}" style="--i:${i}">
+          <span class="ns-fold-ico"><i></i><i></i><em>📁</em></span>
+          <span class="ns-fold-meta">
+            <b>${esc(sem.label)}</b>
+            <i>${sem.core.length + (sem.electives ? sem.electives.length : 0)} courses · ${sem.credit} credits</i>
+          </span>
+          <span class="ns-arrow">›</span>
+        </button>`).join("")}</div>
+      <p class="ns-note">Every semester contains two folders — <b>📝 Notes</b> and <b>📄 Past Papers</b> — one file slot per course. Files appear here as soon as they are added.</p>`;
+  }
+  const sem = CSIT.semesters[s.sem];
+  if (s.course) return nsCourseHTML(sem);
+  if (s.folder === null) {
+    return `<div class="ns-subfolders">
+        <button class="ns-sub" data-folder="notes" style="--i:0">
+          <span class="ns-sub-ico">📝</span>
+          <b>Notes</b><i>${sem.core.length + (sem.electives ? sem.electives.length : 0)} slots</i>
+        </button>
+        <button class="ns-sub" data-folder="papers" style="--i:1">
+          <span class="ns-sub-ico">📄</span>
+          <b>Past Papers</b><i>${sem.core.length + (sem.electives ? sem.electives.length : 0)} slots</i>
+        </button>
+      </div>
+      <p class="ns-sec" style="--i:2">Courses in ${esc(sem.label)}</p>
+      ${nsSubjectChips(sem)}
+      <p class="ns-note" style="--i:9">Source: official <a href="${CSIT.syllabus}" target="_blank" rel="noopener">BSc CSIT (2079) syllabus</a> · ${esc(CSIT.dept)}</p>`;
+  }
+  return `<p class="ns-sec" style="--i:0">${s.folder === "notes" ? "📝 Notes" : "📄 Past Papers"} · ${esc(sem.label)}</p>
+    ${nsFileRows(sem, s.folder)}
+    <p class="ns-note" style="--i:9">No file here yet — press <b>Request</b> and Aditya will be notified on WhatsApp, or drop your own notes in from the admin dashboard.</p>`;
+}
+
+function nsCrumb() {
+  const sem = nsState.sem === null ? null : CSIT.semesters[nsState.sem];
+  const kind = nsState.folder === "notes" ? "Notes" : nsState.folder === "papers" ? "Past Papers" : "";
+  return `<button class="ns-crumbs" data-go="root">📚 Study Drive</button>` +
+    (sem ? `<span>›</span><button class="ns-crumbs" data-go="sem">${esc(sem.label)}</button>` : "") +
+    (kind && !nsState.course ? `<span>›</span><b>${kind}</b>` : "") +
+    (nsState.course ? `<span>›</span><b>📘 ${esc(nsState.courseTitle || nsState.course)}</b>` : "");
+}
+
+function nsBind(body) {
+  body.querySelectorAll("[data-sem]").forEach(b => b.onclick = () => {
+    nsState.sem = +b.dataset.sem; nsState.folder = null; nsState.course = null; nsState.q = ""; nsSyncSearch(""); nsRender();
+  });
+  body.querySelectorAll("[data-folder]").forEach(b => b.onclick = () => {
+    nsState.folder = b.dataset.folder; nsState.course = null; nsState.q = ""; nsSyncSearch(""); nsRender();
+  });
+  body.querySelectorAll("[data-course]").forEach(b => b.onclick = () => {
+    nsState.course = b.dataset.course; nsState.courseTitle = b.dataset.title || "";
+    nsRender();
+    if (nsSylState !== "ready") ensureSyllabus(() => nsRender());
+  });
+  body.querySelectorAll("[data-course-back]").forEach(b => b.onclick = () => { nsState.course = null; nsRender(); });
+  body.querySelectorAll("[data-syl-retry]").forEach(b => b.onclick = () => {
+    nsSylState = "idle"; nsRender(); ensureSyllabus(() => nsRender());
+  });
+  body.querySelectorAll("[data-unit]").forEach(u => {
+    const head = u.querySelector(".ns-unit-head"); if (!head) return;
+    head.onclick = () => {
+      const open = u.classList.toggle("is-open");
+      head.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+  });
+}
+
+function nsRender() {
+  const body = document.getElementById("ns-body"); if (!body) return;
+  const back = document.getElementById("ns-back");
+  if (back) back.hidden = nsState.sem === null;
+  const crumb = document.getElementById("ns-crumb"); if (crumb) crumb.innerHTML = nsCrumb();
+  body.innerHTML = nsBodyHTML();
+  // re-trigger entrance choreography
+  body.classList.remove("ns-anim"); void body.offsetWidth; body.classList.add("ns-anim");
+  nsBind(body);
+}
+function nsSyncSearch(v) { const i = document.getElementById("ns-search"); if (i && i.value !== v) i.value = v; }
+
+function notesPanelHTML() {
+  return `<div class="ns" id="ns-root">
+    <div class="ns-head">
+      <div class="ns-title">
+        <span class="ns-logo">📚</span>
+        <div><h4>BSc CSIT Study Drive</h4><p>${esc(CSIT.dept)} · ${esc(CSIT.uni)}</p></div>
+      </div>
+      <div class="ns-links">
+        <a href="${CSIT.site}" target="_blank" rel="noopener">🏛 Department ↗</a>
+        <a href="${CSIT.syllabus}" target="_blank" rel="noopener">📘 Syllabus PDF ↗</a>
+      </div>
+    </div>
+    <div class="ns-bar">
+      <button class="ns-back" id="ns-back" hidden aria-label="Back one level">‹ Back</button>
+      <nav class="ns-nav" id="ns-crumb"></nav>
+      <label class="ns-searchwrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="ns-search" type="search" placeholder="Search subject or code…" autocomplete="off">
+      </label>
+    </div>
+    <div class="ns-body ns-anim" id="ns-body"></div>
+  </div>`;
+}
+
+function initNotesPanel() {
+  const root = document.getElementById("ns-root"); if (!root) return;
+  nsState = { sem: null, folder: null, course: null, courseTitle: "", q: "" };
+  nsRender();
+  const back = document.getElementById("ns-back");
+  if (back) back.onclick = () => {
+    if (nsState.course !== null) nsState.course = null;
+    else if (nsState.folder !== null) nsState.folder = null;
+    else nsState.sem = null;
+    nsRender();
+  };
+  const crumb = document.getElementById("ns-crumb");
+  if (crumb) crumb.onclick = e => {
+    const b = e.target.closest("[data-go]"); if (!b) return;
+    if (b.dataset.go === "root") { nsState = { sem: null, folder: null, course: null, courseTitle: "", q: "" }; nsSyncSearch(""); }
+    else { nsState.folder = null; nsState.course = null; }
+    nsRender();
+  };
+  const search = document.getElementById("ns-search");
+  if (search) search.oninput = () => {
+    nsState.q = search.value;
+    if (nsState.course !== null) nsState.course = null;
+    nsRender();
+  };
+}
+
+/* ==========================================================================
+   CGPA · GPA · GRADE CALCULATOR   (live widget for project "p3")
+   Everything is computed client-side; nothing is sent anywhere.
+   ========================================================================== */
+const CG_KEY = "apb:cgpa_v1";
+
+const CG_PRESETS = {
+  "4":   { label: "4.0 scale",   max: 4,   rows: [["A+", 4, 80], ["A", 3.6, 70], ["B+", 3.2, 60], ["B", 2.8, 50], ["C+", 2.4, 40], ["C", 2, 35], ["D", 1.6, 30], ["F", 0, 0]] },
+  "5":   { label: "5.0 scale",   max: 5,   rows: [["A+", 5, 80], ["A", 4.5, 70], ["B+", 4, 60], ["B", 3.5, 50], ["C+", 3, 40], ["C", 2.5, 35], ["D", 2, 30], ["F", 0, 0]] },
+  "10":  { label: "10.0 scale",  max: 10,  rows: [["A+", 10, 90], ["A", 9, 80], ["B+", 8, 70], ["B", 7, 60], ["C+", 6, 50], ["C", 5, 40], ["D", 4, 35], ["F", 0, 0]] },
+  "pct": { label: "Percentage",  max: 100, rows: [["A+", 90, 90], ["A", 80, 80], ["B+", 70, 70], ["B", 60, 60], ["C+", 50, 50], ["C", 40, 40], ["D", 35, 35], ["F", 0, 0]] }
+};
+const CG_FORMULAS = [
+  ["scale", "Percentage of scale (÷ max × 100)"], ["x10", "CGPA × 10"],
+  ["x95", "CGPA × 9.5"], ["x9", "CGPA × 9"], ["custom", "Custom multiplier"]
+];
+const CG_TABS = [
+  ["gpa", "🎓 GPA &amp; SGPA"], ["cgpa", "📈 CGPA"], ["pct", "% Percentage"],
+  ["grade", "🏅 Grade"], ["target", "🎯 Target CGPA"], ["scale", "⚙️ Grading system"]
+];
+
+let CG = cgDefaultState();
+let cgSaveTimer = null;
+
+function cgDefaultState() {
+  return {
+    v: 1, tab: "gpa", preset: "4", max: 4,
+    grades: CG_PRESETS["4"].rows.map(r => ({ g: r[0], gp: r[1], min: r[2] })),
+    mode: "grade",                       // marks | grade | points
+    pctFormula: "scale", pctFactor: 10, pctVal: "",
+    name: "", sel: 0,
+    semesters: [{
+      name: "Semester 1",
+      subjects: [
+        { n: "", c: 3, marks: "", g: "A+", gp: "" },
+        { n: "", c: 3, marks: "", g: "A",  gp: "" },
+        { n: "", c: 2, marks: "", g: "B+", gp: "" }
+      ]
+    }],
+    target: { cur: "", done: "", rem: "", want: "" },
+    gradeIn: { marks: "" }
+  };
+}
+function cgLoad() {
+  try {
+    const raw = localStorage.getItem(CG_KEY); if (!raw) return;
+    const s = JSON.parse(raw);
+    if (s && s.v === 1 && Array.isArray(s.semesters) && Array.isArray(s.grades) && s.grades.length) {
+      CG = Object.assign(cgDefaultState(), s);
+      CG.semesters.forEach(sm => { if (!Array.isArray(sm.subjects)) sm.subjects = []; });
+      if (CG.sel > CG.semesters.length - 1) CG.sel = 0;
+    }
+  } catch (e) {}
+}
+function cgSaveNow() { try { localStorage.setItem(CG_KEY, JSON.stringify(CG)); } catch (e) {} }
+function cgSave() { clearTimeout(cgSaveTimer); cgSaveTimer = setTimeout(cgSaveNow, 400); }
+
+/* ---------- maths ---------- */
+const cgNum = v => { if (v === "" || v === null || v === undefined) return null; const n = parseFloat(v); return isFinite(n) ? n : null; };
+const cgGradeRow = letter => CG.grades.find(x => x.g === letter) || null;
+function cgMarksGP(marks) {
+  let best = null;
+  CG.grades.forEach(x => { if (marks >= x.min && (!best || x.min > best.min)) best = x; });
+  return best ? best.gp : null;
+}
+function cgSubjGP(s) {
+  if (CG.mode === "grade") { const r = cgGradeRow(s.g); return r ? r.gp : null; }
+  if (CG.mode === "marks") { const m = cgNum(s.marks); return m === null ? null : cgMarksGP(m); }
+  const p = cgNum(s.gp); return p === null ? null : Math.max(0, Math.min(CG.max, p));
+}
+function cgRowError(s) {
+  const c = cgNum(s.c);
+  if (s.c === "" || s.c === null) return "Enter credit hours";
+  if (c === null || c <= 0) return "Credits must be above 0";
+  if (c > 30) return "Credits look too high (max 30)";
+  if (CG.mode === "grade" && !s.g) return "Select a grade";
+  if (CG.mode === "marks") {
+    const m = cgNum(s.marks);
+    if (s.marks === "") return "Enter obtained marks";
+    if (m === null || m < 0 || m > 100) return "Marks must be between 0 and 100";
+  }
+  if (CG.mode === "points") {
+    const p = cgNum(s.gp);
+    if (s.gp === "") return "Enter a grade point";
+    if (p === null || p < 0 || p > CG.max) return `Grade point must be 0 – ${CG.max}`;
+  }
+  if (cgSubjGP(s) === null) return "No grade in your scale matches those marks";
+  return "";
+}
+function cgSem(sem) {
+  let qp = 0, cr = 0, filled = 0, errs = 0;
+  sem.subjects.forEach(s => {
+    const gp = cgSubjGP(s), c = cgNum(s.c);
+    if (cgRowError(s)) { errs++; return; }
+    qp += gp * c; cr += c; filled++;
+  });
+  return { qp, cr, gpa: cr > 0 ? qp / cr : null, filled, total: sem.subjects.length, errs };
+}
+function cgAll() {
+  let qp = 0, cr = 0; const rows = [];
+  CG.semesters.forEach(s => { const r = cgSem(s); if (r.gpa !== null) { qp += r.qp; cr += r.cr; } rows.push(r); });
+  return { qp, cr, cgpa: cr > 0 ? qp / cr : null, rows };
+}
+function cgPercent(v) {
+  if (v === null) return null;
+  switch (CG.pctFormula) {
+    case "x10": return v * 10;
+    case "x95": return v * 9.5;
+    case "x9": return v * 9;
+    case "custom": return v * (cgNum(CG.pctFactor) || 0);
+    default: return (v / CG.max) * 100;
+  }
+}
+function cgUnpercent(p) {
+  if (p === null) return null;
+  switch (CG.pctFormula) {
+    case "x10": return p / 10;
+    case "x95": return p / 9.5;
+    case "x9": return p / 9;
+    case "custom": { const f = cgNum(CG.pctFactor); return f ? p / f : null; }
+    default: return (p / 100) * CG.max;
+  }
+}
+function cgLetter(scalePct) {
+  let best = null;
+  CG.grades.forEach(x => { if (scalePct >= x.min && (!best || x.min > best.min)) best = x; });
+  return best ? best.g : "—";
+}
+function cgCategory(ratio) {
+  const r = ratio * 100;
+  if (r >= 90) return ["Outstanding", "🏆"];
+  if (r >= 80) return ["Excellent", "🥇"];
+  if (r >= 70) return ["Very good", "✨"];
+  if (r >= 60) return ["Good", "👍"];
+  if (r >= 50) return ["Average", "📊"];
+  return ["Needs improvement", "📈"];
+}
+const cgFmt = (v, d = 2) => (v === null || !isFinite(v)) ? "—" : v.toFixed(d);
+
+/* ---------- animation helpers ---------- */
+function cgCountUp(el) {
+  const to = parseFloat(el.dataset.count);
+  if (!isFinite(to)) return;
+  const dec = +(el.dataset.dec || 2), suf = el.dataset.suf || "", dur = 780, t0 = performance.now();
+  const step = t => {
+    const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+    el.textContent = (to * e).toFixed(dec) + suf;
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+function cgAnimate(scope) {
+  const root = scope || document; if (!root) return;
+  const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  root.querySelectorAll("[data-count]").forEach(el => {
+    const dec = +(el.dataset.dec || 2), suf = el.dataset.suf || "";
+    if (reduce) el.textContent = (+el.dataset.count).toFixed(dec) + suf;
+    else cgCountUp(el);
+  });
+  requestAnimationFrame(() => {
+    root.querySelectorAll(".cg-g-prog").forEach(c => { c.style.strokeDashoffset = c.dataset.off; });
+    root.querySelectorAll("[data-w]").forEach(b => { b.style.width = b.dataset.w + "%"; });
+    root.querySelectorAll("[data-h]").forEach(b => { b.style.height = b.dataset.h + "%"; });
+  });
+}
+
+/* ---------- visual builders ---------- */
+function cgGauge(value, max, caption, dec = 2) {
+  const r = 52, C = 2 * Math.PI * r;
+  const ratio = value === null || !isFinite(value) ? 0 : Math.max(0, Math.min(1, value / max));
+  const off = (C * (1 - ratio)).toFixed(1);
+  const suffix = max === 100 ? "%" : "";
+  return `<div class="cg-gauge">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <circle class="cg-g-track" cx="60" cy="60" r="52"></circle>
+      <circle class="cg-g-prog" cx="60" cy="60" r="52" data-off="${off}" style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${C.toFixed(1)}"></circle>
+    </svg>
+    <div class="cg-g-val">
+      <b data-count="${value === null || !isFinite(value) ? 0 : value}" data-dec="${dec}">${(value === null || !isFinite(value) ? 0 : value).toFixed(dec)}</b>
+      <i>${suffix}</i><span>${esc(caption)}</span>
+    </div>
+  </div>`;
+}
+function cgDist(subjects) {
+  const map = new Map();
+  subjects.forEach(s => {
+    const gp = cgSubjGP(s); if (gp === null) return;
+    const row = CG.mode === "grade" ? cgGradeRow(s.g) : null;
+    const letter = row ? row.g : cgLetter((gp / CG.max) * 100);
+    map.set(letter, (map.get(letter) || 0) + 1);
+  });
+  const list = CG.grades.map(x => ({ g: x.g, n: map.get(x.g) || 0 })).filter(x => x.n > 0);
+  const maxN = Math.max(1, ...list.map(x => x.n));
+  if (!list.length) return `<p class="cg-hint">No completed subjects yet — the grade spread appears here once you enter grades.</p>`;
+  return `<div class="cg-dist">${list.map((x, i) => `
+    <div class="cg-dist-row" style="--i:${i}">
+      <span class="cg-pill">${esc(x.g)}</span>
+      <span class="cg-dist-track"><i data-w="${(x.n / maxN * 100).toFixed(1)}"></i></span>
+      <b>${x.n}</b>
+    </div>`).join("")}</div>`;
+}
+function cgSemChart(rows) {
+  if (!rows.length) return `<p class="cg-hint">Add a semester to see the performance graph.</p>`;
+  const max = CG.max;
+  return `<div class="cg-chart">${rows.map((r, i) => {
+    const v = r.gpa === null ? 0 : r.gpa;
+    return `<div class="cg-col" style="--i:${i}">
+      <span class="cg-col-val" data-count="${v}" data-dec="2">0.00</span>
+      <span class="cg-col-track"><i data-h="${(v / max * 100).toFixed(1)}"></i></span>
+      <span class="cg-col-lab">${esc(r.name || "Sem " + (i + 1))}</span>
+    </div>`;
+  }).join("")}</div>`;
+}
+function cgDeltaBadge(cur, prev) {
+  if (prev === null || cur === null || prev === undefined) return `<span class="cg-delta is-new">first</span>`;
+  const d = cur - prev;
+  if (Math.abs(d) < 0.005) return `<span class="cg-delta is-flat">• steady</span>`;
+  return d > 0
+    ? `<span class="cg-delta is-up">▲ ${d.toFixed(2)}</span>`
+    : `<span class="cg-delta is-down">▼ ${Math.abs(d).toFixed(2)}</span>`;
+}
+function cgTrend(values) {
+  const v = values.filter(x => x !== null);
+  if (v.length < 2) return { text: "Add more semesters to see your trend.", dir: "flat" };
+  let up = 0, down = 0;
+  for (let i = 1; i < v.length; i++) { const d = v[i] - v[i - 1]; if (d > 0.005) up++; else if (d < -0.005) down++; }
+  const first = v[0], last = v[v.length - 1], diff = last - first;
+  if (up > down) return { text: `Improving steadily — up ${diff >= 0 ? "+" : ""}${diff.toFixed(2)} since your first semester. 📈`, dir: "up" };
+  if (down > up) return { text: `Sliding a little — ${diff.toFixed(2)} since your first semester. A small push can reverse it. 📉`, dir: "down" };
+  return { text: `Holding steady — only ${Math.abs(diff).toFixed(2)} between your first and latest semester.`, dir: "flat" };
+}
+function cgEmptyBox(title, msg) {
+  return `<div class="cg-empty"><span>🧮</span><b>${esc(title)}</b><p>${msg}</p></div>`;
+}
+
+/* ---------- panels ---------- */
+function cgTabsHTML() {
+  return `<div class="cg-tabs" role="tablist" aria-label="Calculator modes">${CG_TABS.map(([id, label]) => `
+    <button class="cg-tab${CG.tab === id ? " is-on" : ""}" role="tab" aria-selected="${CG.tab === id}" data-cg-act="tab" data-cg-t="${id}">${label}</button>`).join("")}
+    <span class="cg-tab-ink" aria-hidden="true"></span>
+  </div>`;
+}
+function cgEntryField(si, i, s) {
+  if (CG.mode === "marks") {
+    return `<input class="cg-in cg-in-mark" type="number" inputmode="decimal" min="0" max="100" step="0.01" data-cg-f="marks" data-cg-s="${si}" data-cg-i="${i}" value="${esc(s.marks)}" placeholder="Marks /100" aria-label="Obtained marks">`;
+  }
+  if (CG.mode === "points") {
+    return `<input class="cg-in cg-in-mark" type="number" inputmode="decimal" min="0" max="${CG.max}" step="0.01" data-cg-f="gp" data-cg-s="${si}" data-cg-i="${i}" value="${esc(s.gp)}" placeholder="0 – ${CG.max}" aria-label="Grade point">`;
+  }
+  return `<select class="cg-in cg-in-g" data-cg-f="g" data-cg-s="${si}" data-cg-i="${i}" aria-label="Grade">
+    <option value="">Grade</option>
+    ${CG.grades.map(x => `<option value="${esc(x.g)}"${s.g === x.g ? " selected" : ""}>${esc(x.g)} · ${x.gp}</option>`).join("")}
+  </select>`;
+}
+function cgSubjectRow(si, i, s) {
+  const gp = cgSubjGP(s), err = cgRowError(s);
+  return `<div class="cg-row${err ? " has-err" : ""}" style="--i:${i}">
+    <span class="cg-idx">${i + 1}</span>
+    <input class="cg-in cg-in-name" type="text" data-cg-f="n" data-cg-s="${si}" data-cg-i="${i}" value="${esc(s.n)}" placeholder="e.g. Mathematics" maxlength="60" aria-label="Subject name">
+    <input class="cg-in cg-in-cr" type="number" inputmode="decimal" min="0" max="30" step="0.5" data-cg-f="c" data-cg-s="${si}" data-cg-i="${i}" value="${esc(s.c)}" placeholder="Cr." aria-label="Credit hours">
+    ${cgEntryField(si, i, s)}
+    <span class="cg-gp${gp === null ? " is-none" : ""}" data-cg-gp="${si}:${i}" title="Grade point (credits × point)">${gp === null ? "—" : gp.toFixed(2)}</span>
+    <button class="cg-x" data-cg-act="del-sub" data-cg-s="${si}" data-cg-i="${i}" aria-label="Remove subject ${i + 1}">✕</button>
+    <span class="cg-rowerr${err ? " show" : ""}" data-cg-err="${si}:${i}">${esc(err)}</span>
+  </div>`;
+}
+function cgModeBar() {
+  const modes = [["grade", "Letter grade"], ["marks", "Marks /100"], ["points", "Grade point"]];
+  return `<div class="cg-modes" role="group" aria-label="How you enter results">
+    <span>Enter results as</span>
+    ${modes.map(([id, l]) => `<button class="cg-chip${CG.mode === id ? " is-on" : ""}" data-cg-act="mode" data-cg-m="${id}">${l}</button>`).join("")}
+  </div>`;
+}
+function cgGpaPanel() {
+  if (!CG.semesters.length) return cgEmptyBox("No semester yet", "Add a semester to start calculating.");
+  const si = Math.min(CG.sel, CG.semesters.length - 1);
+  const sem = CG.semesters[si];
+  return `
+  <div class="cg-card cg-inputs">
+    <div class="cg-card-head">
+      <h4>📘 ${esc(sem.name || "Semester " + (si + 1))}</h4>
+      <div class="cg-semchips" role="group" aria-label="Choose semester">
+        ${CG.semesters.map((s, i) => `<button class="cg-chip${i === si ? " is-on" : ""}" data-cg-act="sel-sem" data-cg-s="${i}">${esc(s.name || "Sem " + (i + 1))}</button>`).join("")}
+        <button class="cg-chip is-add" data-cg-act="add-sem" title="Add another semester">＋ Semester</button>
+      </div>
+    </div>
+    ${cgModeBar()}
+    <p class="cg-help">Add every subject of this semester, its <b>credit hours</b> and your result. Everything updates instantly — no “Calculate” button, no login, no data leaves your browser.</p>
+    <div class="cg-thead"><span>#</span><span>Subject</span><span>Credits</span><span>${CG.mode === "grade" ? "Grade" : CG.mode === "marks" ? "Marks" : "Point"}</span><span>GP</span><span></span></div>
+    <div class="cg-rows">${sem.subjects.map((s, i) => cgSubjectRow(si, i, s)).join("") || `<p class="cg-hint">No subjects yet — press “＋ Subject”.</p>`}</div>
+    <div class="cg-row-actions">
+      <button class="cg-btn" data-cg-act="add-sub" data-cg-s="${si}">＋ Subject</button>
+      <button class="cg-btn is-ghost" data-cg-act="del-sem" data-cg-s="${si}" ${CG.semesters.length < 2 ? "disabled" : ""}>Remove semester</button>
+    </div>
+  </div>
+  <div class="cg-results" data-cg-results>${cgResultsHTML()}</div>`;
+}
+function cgCgpaPanel() {
+  const all = cgAll();
+  const sems = CG.semesters.map((s, i) => ({ name: s.name || "Sem " + (i + 1), gpa: cgSem(s).gpa, cr: cgSem(s).cr, i }));
+  return `
+  <div class="cg-card cg-inputs">
+    <div class="cg-card-head">
+      <h4>🗂️ Your semesters</h4>
+      <button class="cg-btn" data-cg-act="add-sem">＋ Semester</button>
+    </div>
+    <p class="cg-help">CGPA is <b>credit-weighted</b>: total quality points ÷ total credit hours — never a plain average of semester GPAs.</p>
+    <div class="cg-semlist">
+      ${CG.semesters.map((s, i) => {
+        const r = cgSem(s);
+        const prev = i > 0 ? cgSem(CG.semesters[i - 1]).gpa : null;
+        return `<div class="cg-semcard" style="--i:${i}">
+          <input class="cg-in cg-in-semname" type="text" data-cg-f="sem" data-cg-s="${i}" value="${esc(s.name)}" placeholder="Semester name" maxlength="40" aria-label="Semester name">
+          <div class="cg-semcard-meta">
+            <b>${r.gpa === null ? "—" : r.gpa.toFixed(2)}</b>
+            <span>${r.cr ? r.cr + " credits" : "no credits yet"}</span>
+            ${cgDeltaBadge(r.gpa, prev)}
+          </div>
+          <div class="cg-semcard-bar"><i data-w="${r.gpa === null ? 0 : (r.gpa / CG.max * 100).toFixed(1)}"></i></div>
+          <div class="cg-semcard-acts">
+            <button class="cg-btn is-mini" data-cg-act="edit-sem" data-cg-s="${i}">Edit subjects</button>
+            <button class="cg-btn is-mini is-ghost" data-cg-act="del-sem" data-cg-s="${i}" ${CG.semesters.length < 2 ? "disabled" : ""}>Remove</button>
+          </div>
+        </div>`;
+      }).join("")}
+    </div>
+    ${all.cgpa === null ? "" : `<div class="cg-trend ${cgTrend(sems.map(s => s.gpa)).dir}">${cgTrend(sems.map(s => s.gpa)).text}</div>`}
+    <div class="cg-card-sub"><h5>Semester-wise performance</h5>${cgSemChart(sems)}</div>
+    <div class="cg-card-sub"><h5>Grade distribution (all semesters)</h5>${cgDist(CG.semesters.flatMap(s => s.subjects))}</div>
+  </div>
+  <div class="cg-results" data-cg-results>${cgResultsHTML()}</div>`;
+}
+function cgPctPanel() {
+  const label = (CG_FORMULAS.find(f => f[0] === CG.pctFormula) || [])[1] || "";
+  return `
+  <div class="cg-card cg-inputs">
+    <h4>％ GPA / CGPA → Percentage</h4>
+    <p class="cg-help">Different institutions convert differently, so pick the formula your university uses. Default is <b>percentage of scale</b>, which is correct for every scale.</p>
+    <div class="cg-field">
+      <label for="cg-pctval">GPA or CGPA</label>
+      <input id="cg-pctval" class="cg-in" type="number" inputmode="decimal" min="0" step="0.01" data-cg-f="pctVal" value="${esc(CG.pctVal)}" placeholder="e.g. ${CG.max === 100 ? "82" : "3.6"}">
+      <button class="cg-btn is-mini" data-cg-act="pct-use">Use my CGPA (${cgFmt(cgAll().cgpa)})</button>
+    </div>
+    <div class="cg-field">
+      <label for="cg-pctf">Conversion formula</label>
+      <select id="cg-pctf" class="cg-in" data-cg-f="pctFormula">
+        ${CG_FORMULAS.map(([id, l]) => `<option value="${id}"${CG.pctFormula === id ? " selected" : ""}>${esc(l)}</option>`).join("")}
+      </select>
+    </div>
+    ${CG.pctFormula === "custom" ? `<div class="cg-field">
+      <label for="cg-pctfactor">Multiplier</label>
+      <input id="cg-pctfactor" class="cg-in" type="number" inputmode="decimal" min="0" step="0.1" data-cg-f="pctFactor" value="${esc(CG.pctFactor)}" placeholder="e.g. 9.5">
+    </div>` : ""}
+    <p class="cg-help cg-formula-note">Current formula: <b>${esc(label)}</b></p>
+  </div>
+  <div class="cg-results" data-cg-results>${cgResultsHTML()}</div>`;
+}
+function cgGradePanel() {
+  const m = cgNum(CG.gradeIn.marks);
+  return `
+  <div class="cg-card cg-inputs">
+    <h4>🏅 Marks → Grade</h4>
+    <p class="cg-help">Enter marks out of 100 to get the letter grade, grade point and result band from <b>your</b> grading system.</p>
+    <div class="cg-field">
+      <label for="cg-gmarks">Obtained marks (%)</label>
+      <input id="cg-gmarks" class="cg-in" type="number" inputmode="decimal" min="0" max="100" step="0.01" data-cg-f="gradeMarks" value="${esc(CG.gradeIn.marks)}" placeholder="e.g. 86">
+      ${m === null ? "" : `<span class="cg-inline-err">${m < 0 || m > 100 ? "Marks must be 0 – 100" : ""}</span>`}
+    </div>
+    <div class="cg-scalemini">
+      <h5>Your scale</h5>
+      ${CG.grades.map((g, i) => `<span class="cg-scalemini-row" style="--i:${i}"><b>${esc(g.g)}</b><i>${g.gp}</i><em>${g.min}+</em></span>`).join("")}
+    </div>
+    <p class="cg-help">Need a different system? Edit it in the <b>Grading system</b> tab.</p>
+  </div>
+  <div class="cg-results" data-cg-results>${cgResultsHTML()}</div>`;
+}
+function cgTargetPanel() {
+  const t = CG.target;
+  const field = (k, label, ph, extra = "") => `<div class="cg-field">
+    <label for="cg-t-${k}">${label}</label>
+    <input id="cg-t-${k}" class="cg-in" type="number" inputmode="decimal" min="0" step="0.01" data-cg-f="t" data-cg-k="${k}" value="${esc(t[k])}" placeholder="${ph}" ${extra}>
+  </div>`;
+  return `
+  <div class="cg-card cg-inputs">
+    <h4>🎯 Target CGPA predictor</h4>
+    <p class="cg-hint">“I’m at <b>${cgFmt(cgAll().cgpa)}</b> with <b>${cgFmt(cgAll().cr, 0)}</b> credits done — what do I need next?”</p>
+    <div class="cg-grid2">
+      ${field("cur", "Current CGPA", cgFmt(cgAll().cgpa))}
+      ${field("done", "Completed credits", String(cgFmt(cgAll().cr, 0)))}
+      ${field("rem", "Remaining credits", "e.g. 45")}
+      ${field("want", "Desired final CGPA", `e.g. ${CG.max === 100 ? "85" : "3.5"}`)}
+    </div>
+    <div class="cg-row-actions">
+      <button class="cg-btn" data-cg-act="t-use">Fill from my result</button>
+    </div>
+    <p class="cg-help">Required GPA = (desired × total credits − current × completed credits) ÷ remaining credits.</p>
+  </div>
+  <div class="cg-results" data-cg-results>${cgResultsHTML()}</div>`;
+}
+function cgScalePanel() {
+  return `
+  <div class="cg-card cg-inputs">
+    <div class="cg-card-head">
+      <h4>⚙️ Grading system</h4>
+      <button class="cg-btn is-ghost" data-cg-act="restore-scale">Restore preset</button>
+    </div>
+    <p class="cg-hint">Pick a preset, then edit any value — <b>no university’s system is forced on you</b>. Changes apply to every tab instantly.</p>
+    <div class="cg-presets">
+      ${Object.keys(CG_PRESETS).map(k => `<button class="cg-chip${CG.preset === k ? " is-on" : ""}" data-cg-act="preset" data-cg-p="${k}">${esc(CG_PRESETS[k].label)}</button>`).join("")}
+      ${CG.preset === "custom" ? `<span class="cg-chip is-on is-custom">Custom</span>` : ""}
+    </div>
+    <div class="cg-scale-head"><span>Grade</span><span>Grade point</span><span>Min marks</span><span></span></div>
+    <div class="cg-scalerows">
+      ${CG.grades.map((g, i) => `<div class="cg-scalerow" style="--i:${i}">
+        <input class="cg-in" type="text" data-cg-f="row-g" data-cg-r="${i}" value="${esc(g.g)}" maxlength="6" aria-label="Letter grade">
+        <input class="cg-in" type="number" inputmode="decimal" min="0" max="${CG.max}" step="0.1" data-cg-f="row-gp" data-cg-r="${i}" value="${esc(g.gp)}" aria-label="Grade point">
+        <input class="cg-in" type="number" inputmode="decimal" min="0" max="100" step="1" data-cg-f="row-min" data-cg-r="${i}" value="${esc(g.min)}" aria-label="Minimum marks">
+        <button class="cg-x" data-cg-act="del-grade" data-cg-r="${i}" aria-label="Remove grade">✕</button>
+      </div>`).join("")}
+    </div>
+    <div class="cg-row-actions">
+      <button class="cg-btn" data-cg-act="add-grade">＋ Grade row</button>
+      <span class="cg-hint">Grade point 0 – ${CG.max} · min marks 0 – 100</span>
+    </div>
+  </div>
+  <div class="cg-results" data-cg-results>${cgResultsHTML()}</div>`;
+}
+
+/* ---------- results ---------- */
+function cgResultsHTML() {
+  switch (CG.tab) {
+    case "gpa": return cgGpaRes();
+    case "cgpa": return cgCgpaRes();
+    case "pct": return cgPctRes();
+    case "grade": return cgGradeRes();
+    case "target": return cgTargetRes();
+    default: return cgScaleRes();
+  }
+}
+function cgResultHead(caption, gpa, letter, cat) {
+  const pctOfScale = gpa === null ? 0 : (gpa / CG.max) * 100;
+  return `<div class="cg-res-main">
+    ${cgGauge(gpa, CG.max, caption)}
+    <div class="cg-res-side">
+      <span class="cg-letter">${esc(letter)}</span>
+      <b class="cg-cat">${cat[1]} ${esc(cat[0])}</b>
+      <span class="cg-sub">Grade based on your position on the ${CG.max === 100 ? "percentage" : CG.max + ".0"} scale</span>
+      <span class="cg-mini">${cgFmt(pctOfScale, 1)}% of scale</span>
+    </div>
+  </div>`;
+}
+function cgStat(label, value, dec = 2, suffix = "") {
+  return `<div class="cg-stat"><b data-count="${value}" data-dec="${dec}" data-suf="${esc(suffix)}">${value.toFixed(dec)}${esc(suffix)}</b><span>${esc(label)}</span></div>`;
+}
+function cgGpaRes() {
+  const sem = CG.semesters[Math.min(CG.sel, CG.semesters.length - 1)];
+  if (!sem) return cgEmptyBox("Nothing to calculate yet", "Add a subject with credits and a grade.");
+  const r = cgSem(sem);
+  if (r.gpa === null) return cgEmptyBox("Waiting for your results", "Fill in <b>credits</b> and a <b>grade / marks / point</b> for at least one subject — the GPA appears instantly.");
+  const cat = cgCategory(r.gpa / CG.max);
+  const pct = cgPercent(r.gpa);
+  return `<div class="cg-res">
+    ${cgResultHead(`SGPA · ${sem.name || "Semester"}`, r.gpa, cgLetter((r.gpa / CG.max) * 100), cat)}
+    <div class="cg-stats">
+      ${cgStat("Total credits", r.cr, 1)}
+      ${cgStat("Quality points", r.qp, 2)}
+      ${cgStat("Subjects counted", r.filled, 0)}
+      ${cgStat("Percentage", pct, 1, "%")}
+    </div>
+    ${r.errs ? `<p class="cg-warn">⚠ ${r.errs} subject${r.errs > 1 ? "s have" : " has"} a problem — fix the highlighted row${r.errs > 1 ? "s" : ""} to include it.</p>` : ""}
+    <div class="cg-card-sub"><h5>Grade distribution · ${esc(sem.name || "this semester")}</h5>${cgDist(sem.subjects)}</div>
+  </div>`;
+}
+function cgCgpaRes() {
+  const all = cgAll();
+  if (all.cgpa === null) return cgEmptyBox("No results yet", "Open a semester, add subjects and grades — the overall CGPA is calculated across all semesters.");
+  const cat = cgCategory(all.cgpa / CG.max);
+  const pct = cgPercent(all.cgpa);
+  return `<div class="cg-res">
+    ${cgResultHead("Overall CGPA", all.cgpa, cgLetter((all.cgpa / CG.max) * 100), cat)}
+    <div class="cg-stats">
+      ${cgStat("Total credits", all.cr, 1)}
+      ${cgStat("Quality points", all.qp, 2)}
+      ${cgStat("Semesters", all.rows.filter(r => r.gpa !== null).length, 0)}
+      ${cgStat("Percentage", pct, 1, "%")}
+    </div>
+    <p class="cg-formula">CGPA = ${all.qp.toFixed(2)} quality points ÷ ${all.cr.toFixed(1)} credit hours = <b>${all.cgpa.toFixed(3)}</b></p>
+    <div class="cg-card-sub"><h5>Performance trend</h5>
+      <div class="cg-trend ${cgTrend(all.rows.map(r => r.gpa)).dir}">${cgTrend(all.rows.map(r => r.gpa)).text}</div>
+    </div>
+  </div>`;
+}
+function cgPctRes() {
+  const v = cgNum(CG.pctVal);
+  if (v === null) return cgEmptyBox("Enter a GPA or CGPA", "Type a value above (or press <b>Use my CGPA</b>) to convert it to a percentage.");
+  const p = cgPercent(v), back = cgUnpercent(p);
+  const label = (CG_FORMULAS.find(f => f[0] === CG.pctFormula) || [])[1] || "";
+  const ratio = CG.pctFormula === "scale" ? (v / CG.max) : null;
+  return `<div class="cg-res">
+    <div class="cg-res-main">
+      ${cgGauge(p, 100, "Percentage", 1)}
+      <div class="cg-res-side">
+        <span class="cg-letter">${esc(ratio === null ? "—" : cgLetter(ratio * 100))}</span>
+        <b class="cg-cat">${esc(label)}</b>
+        <span class="cg-sub">${CG.pctFormula === "scale" ? "Correct for every grading scale" : "Formula chosen by your institution"}</span>
+      </div>
+    </div>
+    <div class="cg-stats">
+      ${cgStat("Input value", v, 2)}
+      ${cgStat("Percentage", p, 1, "%")}
+      ${cgStat("Back-converts to", back === null ? 0 : back, 2)}
+    </div>
+    <p class="cg-formula">${v} × ${CG.pctFormula === "scale" ? `100 ÷ ${CG.max}` : (CG.pctFormula === "custom" ? CG.pctFactor : CG.pctFormula === "x95" ? "9.5" : CG.pctFormula === "x9" ? "9" : "10")} = <b>${p.toFixed(2)}%</b> · reverse: ${p.toFixed(2)}% → <b>${back === null ? "—" : back.toFixed(2)}</b></p>
+  </div>`;
+}
+function cgGradeRes() {
+  const m = cgNum(CG.gradeIn.marks);
+  if (m === null || m < 0 || m > 100) return cgEmptyBox("Enter your marks", "Type marks between 0 and 100 to see the letter grade, grade point and band.");
+  const gp = cgMarksGP(m);
+  const letter = cgLetter(m);
+  const row = cgGradeRow(letter);
+  const cat = cgCategory(m / 100);
+  const pass = letter !== "F" && gp !== null && gp > 0;
+  const band = row ? `${row.min}% and above` : "—";
+  return `<div class="cg-res">
+    <div class="cg-res-main">
+      ${cgGauge(m, 100, "Marks", 1)}
+      <div class="cg-res-side">
+        <span class="cg-letter">${esc(letter)}</span>
+        <b class="cg-cat">${cat[1]} ${esc(cat[0])}</b>
+        <span class="cg-sub">Grade point <b>${gp === null ? "—" : gp.toFixed(2)}</b> · band ${esc(band)}</span>
+        <span class="cg-mini ${pass ? "is-pass" : "is-fail"}">${pass ? "PASSED ✅" : "FAILED ❌"}</span>
+      </div>
+    </div>
+    <div class="cg-stats">
+      ${cgStat("Marks", m, 1, "%")}
+      ${cgStat("Grade point", gp === null ? 0 : gp, 2)}
+      ${cgStat("Points above pass", Math.max(0, (gp || 0) - (CG.grades.length > 1 ? CG.grades[CG.grades.length - 1].gp : 0)), 2)}
+    </div>
+    <div class="cg-card-sub"><h5>Full grading scale</h5>${cgScaleTable()}</div>
+  </div>`;
+}
+function cgScaleTable() {
+  return `<div class="cg-scaletable">
+    <div class="cg-scale-head is-3"><span>Grade</span><span>Grade point</span><span>Marks</span></div>
+    ${CG.grades.map((g, i) => {
+      const next = CG.grades[i + 1];
+      const range = next ? `${g.min} – ${Math.max(g.min, next.min - 0.01)}` : `${g.min}+`;
+      return `<div class="cg-scale-row" style="--i:${i}"><b>${esc(g.g)}</b><span>${g.gp}</span><em>${esc(range)}</em></div>`;
+    }).join("")}
+  </div>`;
+}
+function cgTargetRes() {
+  const t = CG.target;
+  const cur = cgNum(t.cur), done = cgNum(t.done), rem = cgNum(t.rem), want = cgNum(t.want);
+  const problems = [];
+  if (cur === null || cur < 0 || cur > CG.max) problems.push(`Current CGPA must be between 0 and ${CG.max}.`);
+  if (done === null || done < 0) problems.push("Completed credits must be 0 or more.");
+  if (rem === null || rem <= 0) problems.push("Remaining credits must be greater than 0.");
+  if (want === null || want < 0 || want > CG.max) problems.push(`Desired CGPA must be between 0 and ${CG.max}.`);
+  if (problems.length) return cgEmptyBox("A few details are missing", problems.map(p => `<br>• ${p}`).join(""));
+  const total = done + rem;
+  const need = (want * total - cur * done) / rem;
+  const best = (cur * done + CG.max * rem) / total;
+  const verdict = need <= 0
+    ? { cls: "is-ok", title: "Target already secured 🎉", body: `You can stop here — your current result already meets <b>${want.toFixed(2)}</b>.` }
+    : need > CG.max
+      ? { cls: "is-bad", title: "Not achievable on this scale", body: `You would need <b>${need.toFixed(2)}</b> in the remaining credits, but the maximum is <b>${CG.max}</b>. Best possible final CGPA with perfect scores is <b>${best.toFixed(2)}</b>${best < want ? " — so lower the target or take more credits." : "."}` }
+      : { cls: "is-ok", title: "Achievable — here’s your plan", body: `Average <b>${need.toFixed(2)}</b> across the remaining <b>${rem}</b> credits lands you exactly on <b>${want.toFixed(2)}</b>.` };
+  const pctOfScale = (need / CG.max) * 100;
+  return `<div class="cg-res">
+    ${cgResultHead("Required GPA ahead", Math.max(0, Math.min(need, CG.max)), cgLetter(Math.max(0, Math.min(pctOfScale, 100))), cgCategory(Math.max(0, Math.min(pctOfScale, 100)) / 100))}
+    <div class="cg-verdict ${verdict.cls}"><b>${verdict.title}</b><p>${verdict.body}</p></div>
+    <div class="cg-stats">
+      ${cgStat("Current CGPA", cur, 2)}
+      ${cgStat("Credits done", done, 1)}
+      ${cgStat("Credits left", rem, 1)}
+      ${cgStat("Required GPA", Math.max(0, need), 2)}
+    </div>
+    <div class="cg-card-sub"><h5>What different scores would give you</h5>
+      <div class="cg-whatif">
+        ${[1, 0.9, 0.75, 0.6].map((f, i) => {
+          const score = CG.max * f;
+          const final = (cur * done + score * rem) / total;
+          return `<div class="cg-whatif-row" style="--i:${i}">
+            <span>Score <b>${score.toFixed(2)}</b> (${(f * 100).toFixed(0)}% of scale)</span>
+            <i></i>
+            <b>→ ${final.toFixed(2)} final CGPA</b>
+          </div>`;
+        }).join("")}
+      </div>
+    </div>
+  </div>`;
+}
+function cgScaleRes() {
+  const invalid = CG.grades.some(g => g.gp < 0 || g.gp > CG.max || g.min < 0 || g.min > 100 || !String(g.g).trim());
+  return `<div class="cg-res">
+    <div class="cg-scalepreview">
+      <h5>Live preview</h5>
+      <div class="cg-chips">${CG.grades.map((g, i) => `<span class="cg-pill" style="--i:${i}">${esc(g.g || "?")} <i>${g.gp}</i> <em>${g.min}+</em></span>`).join("")}</div>
+      <p class="cg-help">Scale maximum <b>${CG.max}</b> · ${CG.grades.length} grade rows · ${esc(CG_PRESETS[CG.preset] ? CG_PRESETS[CG.preset].label : "custom system")}</p>
+      ${invalid ? `<p class="cg-warn">⚠ Some values are outside the allowed range — grade points 0–${CG.max}, marks 0–100, every grade needs a letter.</p>` : `<p class="cg-ok">✅ Your grading system is valid and applied everywhere.</p>`}
+    </div>
+    <div class="cg-card-sub"><h5>How your scale maps marks → grade</h5>${cgScaleTable()}</div>
+    <div class="cg-card-sub"><h5>Try it</h5>
+      <div class="cg-field cg-tryfield">
+        <label for="cg-try">Marks</label>
+        <input id="cg-try" class="cg-in" type="number" min="0" max="100" step="0.01" data-cg-f="gradeMarks" value="${esc(CG.gradeIn.marks)}" placeholder="e.g. 74">
+        <span class="cg-tryres">${(() => { const m = cgNum(CG.gradeIn.marks); return m === null || m < 0 || m > 100 ? "—" : `${cgLetter(m)} · ${cgMarksGP(m) === null ? "—" : cgMarksGP(m)}`; })()}</span>
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ---------- chrome: header, actions ---------- */
+function cgHeaderHTML() {
+  const acts = [
+    ["save", "💾 Save"], ["print", "⬇️ PDF / Print"], ["copy", "📋 Copy"], ["share", "📤 Share"], ["reset", "⟲ Reset"]
+  ];
+  return `<div class="cg-head">
+    <div class="cg-logo">🎓</div>
+    <div class="cg-head-titles">
+      <h4>CGPA · Grade Calculator</h4>
+      <p>GPA, SGPA, CGPA, percentage &amp; target predictor — free, offline, no login</p>
+    </div>
+    <div class="cg-namefield">
+      <label class="sr-only" for="cg-name">Student name for the report</label>
+      <input id="cg-name" class="cg-in" type="text" data-cg-f="name" value="${esc(CG.name)}" placeholder="Your name (for the PDF report)" maxlength="60">
+    </div>
+    <div class="cg-acts">${acts.map(([a, l]) => `<button class="cg-btn is-ghost" data-cg-act="${a}">${l}</button>`).join("")}</div>
+  </div>`;
+}
+function cgPanelHTML() {
+  const body =
+    CG.tab === "gpa" ? cgGpaPanel() :
+    CG.tab === "cgpa" ? cgCgpaPanel() :
+    CG.tab === "pct" ? cgPctPanel() :
+    CG.tab === "grade" ? cgGradePanel() :
+    CG.tab === "target" ? cgTargetPanel() : cgScalePanel();
+  return `${cgHeaderHTML()}
+    ${cgTabsHTML()}
+    <div class="cg-body cg-anim" data-cg-body>${body}</div>
+    <p class="cg-foot">🔒 Everything is calculated in this browser and saved only on this device (<code>${CG_KEY}</code>). Nothing is uploaded.</p>`;
+}
+
+/* ---------- report / sharing ---------- */
+function cgSummaryText() {
+  const all = cgAll();
+  const lines = [];
+  lines.push(`Academic result${CG.name ? " — " + CG.name : ""}`);
+  lines.push(`Scale: ${CG.max === 100 ? "Percentage" : CG.max + ".0"} · ${CG.grades.length} grades`);
+  CG.semesters.forEach((s, i) => {
+    const r = cgSem(s);
+    if (r.gpa === null) return;
+    lines.push(`${s.name || "Semester " + (i + 1)}: SGPA ${r.gpa.toFixed(2)} (${r.cr} credits, ${r.qp.toFixed(2)} QP)`);
+  });
+  if (all.cgpa !== null) {
+    lines.push(`CGPA: ${all.cgpa.toFixed(2)} / ${CG.max} · ${cgFmt(cgPercent(all.cgpa), 1)}% · ${cgLetter((all.cgpa / CG.max) * 100)} · ${cgCategory(all.cgpa / CG.max)[0]}`);
+    lines.push(`Total credits: ${all.cr} · Quality points: ${all.qp.toFixed(2)}`);
+  }
+  return lines.join("\n");
+}
+function cgReportHTML() {
+  const all = cgAll();
+  const date = new Date().toLocaleString();
+  const pct = cgPercent(all.cgpa);
+  return `<div class="cgrep">
+    <header><h1>Academic Result Report</h1>
+      <p>${CG.name ? `<b>${esc(CG.name)}</b> · ` : ""}Generated ${esc(date)} · Scale ${CG.max === 100 ? "Percentage" : CG.max + ".0"}</p>
+    </header>
+    ${all.cgpa !== null ? `<section class="cgrep-sum">
+      <div><span>CGPA</span><b>${all.cgpa.toFixed(2)} / ${CG.max}</b></div>
+      <div><span>Percentage</span><b>${pct.toFixed(1)}%</b></div>
+      <div><span>Grade</span><b>${esc(cgLetter((all.cgpa / CG.max) * 100))}</b></div>
+      <div><span>Credits</span><b>${all.cr}</b></div>
+      <div><span>Quality points</span><b>${all.qp.toFixed(2)}</b></div>
+      <div><span>Performance</span><b>${esc(cgCategory(all.cgpa / CG.max)[0])}</b></div>
+    </section>` : ""}
+    ${CG.semesters.map((s, i) => {
+      const r = cgSem(s);
+      return `<section><h2>${esc(s.name || "Semester " + (i + 1))}${r.gpa !== null ? ` — SGPA ${r.gpa.toFixed(2)}` : ""}</h2>
+        <table><thead><tr><th>#</th><th>Subject</th><th>Credits</th><th>Grade</th><th>Marks</th><th>Grade point</th><th>Quality points</th></tr></thead>
+        <tbody>${s.subjects.map((sub, j) => {
+          const gp = cgSubjGP(sub), c = cgNum(sub.c);
+          const letter = CG.mode === "grade" ? sub.g : (gp === null ? "—" : cgLetter((gp / CG.max) * 100));
+          return `<tr><td>${j + 1}</td><td>${esc(sub.n || "Subject " + (j + 1))}</td><td>${c === null ? "—" : c}</td><td>${esc(letter || "—")}</td><td>${sub.marks === "" || sub.marks === undefined ? "—" : esc(sub.marks)}</td><td>${gp === null ? "—" : gp.toFixed(2)}</td><td>${gp === null || c === null ? "—" : (gp * c).toFixed(2)}</td></tr>`;
+        }).join("")}</tbody></table>
+        ${r.gpa !== null ? `<p class="cgrep-semfoot">Semester total: ${r.cr} credits · ${r.qp.toFixed(2)} quality points · SGPA <b>${r.gpa.toFixed(2)}</b></p>` : ""}
+      </section>`;
+    }).join("")}
+    <section class="cgrep-scale"><h2>Grading system used</h2>
+      <table><thead><tr><th>Grade</th><th>Grade point</th><th>Minimum marks</th></tr></thead>
+      <tbody>${CG.grades.map(g => `<tr><td>${esc(g.g)}</td><td>${g.gp}</td><td>${g.min}</td></tr>`).join("")}</tbody></table>
+    </section>
+    <footer>Calculated with the CGPA &amp; Grade Calculator · Aditya Pali Bogati — mydigitalworld</footer>
+  </div>`;
+}
+function cgPrint() {
+  let box = document.getElementById("cg-print");
+  if (!box) { box = document.createElement("div"); box.id = "cg-print"; document.body.appendChild(box); }
+  box.innerHTML = cgReportHTML();
+  document.body.classList.add("cg-printing");
+  const done = () => document.body.classList.remove("cg-printing");
+  window.addEventListener("afterprint", done, { once: true });
+  setTimeout(() => { try { window.print(); } catch (e) {} setTimeout(done, 1200); }, 80);
+}
+async function cgCopy() {
+  const txt = cgSummaryText();
+  try {
+    await navigator.clipboard.writeText(txt);
+    toast("Copied", "Your result summary is on the clipboard.", "success");
+  } catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); toast("Copied", "Your result summary is on the clipboard.", "success"); }
+    catch (e2) { toast("Could not copy", "Select the results and copy manually.", "error"); }
+    ta.remove();
+  }
+}
+function cgShare() {
+  const txt = cgSummaryText();
+  if (navigator.share) {
+    navigator.share({ title: "My academic result", text: txt }).catch(() => {});
+  } else cgCopy();
+}
+
+/* ---------- render + events ---------- */
+function cgRender() {
+  const root = document.getElementById("cg-root"); if (!root) return;
+  root.innerHTML = cgPanelHTML();
+  cgPositionInk(root);
+  requestAnimationFrame(() => cgPositionInk(root));
+  cgAnimate(root);
+}
+function cgPositionInk(root) {
+  const ink = root.querySelector(".cg-tab-ink"), on = root.querySelector(".cg-tab.is-on");
+  if (!ink || !on) return;
+  ink.style.left = on.offsetLeft + "px";
+  ink.style.width = on.offsetWidth + "px";
+}
+function cgUpdateResults() {
+  const root = document.getElementById("cg-root"); if (!root) return;
+  CG.semesters.forEach((sem, si) => sem.subjects.forEach((s, i) => {
+    const gpEl = root.querySelector(`[data-cg-gp="${si}:${i}"]`);
+    if (gpEl) {
+      const v = cgSubjGP(s);
+      gpEl.textContent = v === null ? "—" : v.toFixed(2);
+      gpEl.classList.toggle("is-none", v === null);
+    }
+    const errEl = root.querySelector(`[data-cg-err="${si}:${i}"]`);
+    if (errEl) {
+      const msg = cgRowError(s);
+      errEl.textContent = msg;
+      errEl.classList.toggle("show", !!msg);
+      const row = errEl.closest(".cg-row");
+      if (row) row.classList.toggle("has-err", !!msg);
+    }
+  }));
+  const box = root.querySelector("[data-cg-results]");
+  if (box) { box.innerHTML = cgResultsHTML(); cgAnimate(box); }
+  cgSave();
+}
+function cgArmReset(btn) {
+  if (btn.dataset.armed === "1") {
+    CG = cgDefaultState();
+    try { localStorage.removeItem(CG_KEY); } catch (e) {}
+    cgRender();
+    toast("Calculator reset", "All subjects and semesters were cleared.", "success");
+    return;
+  }
+  btn.dataset.armed = "1";
+  const old = btn.textContent;
+  btn.textContent = "Tap again to reset";
+  btn.classList.add("is-armed");
+  setTimeout(() => {
+    if (btn.dataset.armed === "1") { btn.dataset.armed = "0"; btn.textContent = old; btn.classList.remove("is-armed"); }
+  }, 3200);
+}
+function cgAction(act, el) {
+  const si = el && el.dataset.cgS !== undefined ? +el.dataset.cgS : -1;
+  const i = el && el.dataset.cgI !== undefined ? +el.dataset.cgI : -1;
+  const ri = el && el.dataset.cgR !== undefined ? +el.dataset.cgR : -1;
+  switch (act) {
+    case "tab": CG.tab = el.dataset.cgT; cgRender(); break;
+    case "mode": CG.mode = el.dataset.cgM; cgRender(); break;
+    case "preset": {
+      const p = CG_PRESETS[el.dataset.cgP];
+      CG.preset = el.dataset.cgP; CG.max = p.max;
+      CG.grades = p.rows.map(r => ({ g: r[0], gp: r[1], min: r[2] }));
+      if (CG.preset === "pct" && CG.mode === "grade") CG.mode = "marks";
+      cgRender();
+      toast("Grading system applied", `${p.label} is now used in every tab.`, "success");
+      break;
+    }
+    case "restore-scale": {
+      const key = CG_PRESETS[CG.preset] ? CG.preset : "4";
+      const p = CG_PRESETS[key];
+      CG.max = p.max; CG.grades = p.rows.map(r => ({ g: r[0], gp: r[1], min: r[2] }));
+      cgRender();
+      toast("Preset restored", `${p.label} defaults are back.`, "success");
+      break;
+    }
+    case "add-grade":
+      CG.grades.push({ g: "New", gp: 0, min: 0 });
+      CG.preset = "custom";
+      cgRender();
+      break;
+    case "del-grade":
+      if (CG.grades.length <= 2) { toast("Keep at least two grades", "A scale needs at least a pass and a fail row.", "error"); break; }
+      CG.grades.splice(ri, 1); CG.preset = "custom"; cgRender();
+      break;
+    case "sel-sem": CG.sel = si; CG.tab = "gpa"; cgRender(); break;
+    case "edit-sem": CG.sel = si; CG.tab = "gpa"; cgRender(); break;
+    case "add-sem": {
+      CG.semesters.push({ name: `Semester ${CG.semesters.length + 1}`, subjects: [{ n: "", c: 3, marks: "", g: "", gp: "" }] });
+      CG.sel = CG.semesters.length - 1;
+      cgRender();
+      break;
+    }
+    case "del-sem":
+      if (CG.semesters.length < 2) break;
+      CG.semesters.splice(si, 1);
+      if (CG.sel > CG.semesters.length - 1) CG.sel = CG.semesters.length - 1;
+      cgRender();
+      break;
+    case "add-sub":
+      CG.semesters[si].subjects.push({ n: "", c: 3, marks: "", g: "", gp: "" });
+      cgRender();
+      break;
+    case "del-sub": {
+      const subs = CG.semesters[si].subjects;
+      subs.splice(i, 1);
+      if (!subs.length) subs.push({ n: "", c: 3, marks: "", g: "", gp: "" });
+      cgRender();
+      break;
+    }
+    case "pct-use": {
+      const v = cgAll().cgpa;
+      if (v === null) { toast("Nothing to convert yet", "Calculate a GPA first, or type a value.", "error"); break; }
+      CG.pctVal = v.toFixed(2); cgRender();
+      break;
+    }
+    case "t-use": {
+      const all = cgAll();
+      if (all.cgpa === null) { toast("Nothing to fill yet", "Calculate a GPA first.", "error"); break; }
+      CG.target = Object.assign({}, CG.target, { cur: all.cgpa.toFixed(2), done: String(all.cr) });
+      cgRender();
+      break;
+    }
+    case "save": cgSaveNow(); toast("Saved", "Your calculation is stored in this browser.", "success"); break;
+    case "print": cgPrint(); break;
+    case "copy": cgCopy(); break;
+    case "share": cgShare(); break;
+    case "reset": cgArmReset(el); break;
+  }
+}
+function initCGPA() {
+  const root = document.getElementById("cg-root"); if (!root || root.dataset.ready === "1") return;
+  root.dataset.ready = "1";
+  const handle = e => {
+    const el = e.target.closest("[data-cg-act]"); if (!el || !root.contains(el)) return;
+    e.preventDefault();
+    cgAction(el.dataset.cgAct, el);
+  };
+  root.addEventListener("click", handle);
+  const onField = e => {
+    const el = e.target.closest("[data-cg-f]"); if (!el || !root.contains(el)) return;
+    const f = el.dataset.cgF, si = +el.dataset.cgS, i = +el.dataset.cgI, ri = +el.dataset.cgR;
+    if (f === "name") CG.name = el.value.slice(0, 60);
+    else if (f === "sem") { const s = CG.semesters[si]; if (s) s.name = el.value.slice(0, 40); }
+    else if (f === "n" || f === "c" || f === "marks" || f === "g" || f === "gp") {
+      const s = CG.semesters[si] && CG.semesters[si].subjects[i];
+      if (s) s[f] = el.value;
+    }
+    else if (f === "t") CG.target[el.dataset.cgK] = el.value;
+    else if (f === "pctVal") CG.pctVal = el.value;
+    else if (f === "pctFactor") CG.pctFactor = el.value;
+    else if (f === "pctFormula") { CG.pctFormula = el.value; }
+    else if (f === "gradeMarks") CG.gradeIn.marks = el.value;
+    else if (f === "row-g" || f === "row-gp" || f === "row-min") {
+      const g = CG.grades[ri]; if (!g) return;
+      if (f === "row-g") g.g = el.value.slice(0, 6);
+      else if (f === "row-gp") g.gp = el.value === "" ? 0 : Math.max(0, Math.min(CG.max, parseFloat(el.value) || 0));
+      else g.min = el.value === "" ? 0 : Math.max(0, Math.min(100, parseFloat(el.value) || 0));
+      CG.preset = "custom";
+    }
+    if (f === "pctFormula") { CG.pctFormula = el.value; cgRender(); return; }
+    cgUpdateResults();
+  };
+  root.addEventListener("input", onField);
+  root.addEventListener("change", onField);
+  window.addEventListener("resize", () => { if (document.contains(root)) cgPositionInk(root); }, { passive: true });
+  cgRender();
+}
+function cgCoverHTML() {
+  const bars = [58, 74, 68, 86, 80, 96];
+  return `<div class="pf-cover cg-cover" data-cat="programming">
+    <div class="cgc-bars" aria-hidden="true">${bars.map((h, i) => `<i style="--i:${i};--h:${h}%"></i>`).join("")}</div>
+    <span class="pf-cover-emoji">🎓</span>
+    <h5>CGPA · Grade Calculator</h5>
+    <div class="pf-cover-tags"><i>GPA</i><i>SGPA</i><i>CGPA</i><i>PDF report</i></div>
+  </div>`;
+}
+function notesCoverHTML() {
+  return `<div class="pf-cover notes-cover" data-cat="web">
+    <span class="nc-badge">1ST → 8TH SEMESTER</span>
+    <span class="pf-cover-emoji">📚</span>
+    <h5>Smart Study Notes</h5>
+    <div class="pf-cover-tags"><i>Notes</i><i>Past Papers</i><i>${nsCourseCount()} Courses</i><i>FWU · CDCSIT</i></div>
+  </div>`;
+}
+
 function pushRecent(title) {
   let list = []; try { list = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]"); } catch (e) {}
   list = [title, ...list.filter(t => t !== title)].slice(0, 6);
@@ -673,6 +2190,8 @@ function buildSearchIndex() {
   items.push({ kind: "Page", icon: "🛡", title: "Privacy Policy", sub: "Legal", action: () => openModal("#privacy-modal") });
   items.push({ kind: "Page", icon: "📄", title: "Terms & Conditions", sub: "Legal", action: () => openModal("#terms-modal") });
   items.push({ kind: "Page", icon: "✦", title: "Ask Aditya's AI Assistant", sub: "Chat about this portfolio", action: () => openAI() });
+  items.push({ kind: "Page", icon: "📄", title: "Resume & CV Builder", sub: "Career Docs Studio · resumes, CVs, letters", action: () => window.open("student-resume-builder/builder.html", "_blank", "noopener") });
+  items.push({ kind: "Page", icon: "🧠", title: "Quiz & Flashcard Trainer", sub: "Quizzes · flashcards · mock tests", action: () => window.open("quiz-flashcard-trainer/quiz.html", "_blank", "noopener") });
   items.push({ kind: "Page", icon: "⚙", title: "Admin Dashboard", sub: "Manage this website", action: () => window.open("admin.html", "_blank", "noopener") });
   items.push({ kind: "Page", icon: "404", title: "Custom 404 Page", sub: "See the not-found experience", action: () => window.open("404.html", "_blank", "noopener") });
   return items;
@@ -790,6 +2309,15 @@ function aiAnswer(qRaw) {
   if (has("location", "where", "live", "nepal"))
     return `Aditya is based in <b>${esc(p.location)}</b> 🇳🇵 and works with people worldwide online.`;
 
+  if (has("notes", "syllabus", "csit", "past paper", "question paper", "semester", "study material"))
+    return `Aditya keeps a <b>BSc CSIT Study Drive</b> with <b>notes and past papers</b> for the Central Department of Computer Science &amp; Information Technology, Farwestern University of Sudurpashim — all <b>8 semesters (66 courses)</b>, each with its own <b>Notes</b> and <b>Past Papers</b> folder. Open the <a href="#projects" data-nav="projects">Smart Study Notes</a> project to browse it, and press <b>Request</b> on any file to ask him for it on WhatsApp. The official syllabus PDF is linked right inside the drive.`;
+
+  if (has("countdown", "timetable", "class schedule", "exam date", "when is the exam"))
+    return `Aditya's exam starts on <b>${esc(EXAM.bsDate)}</b> (${esc(EXAM.adDate)}) 📅 — and there's a <b>live animated countdown</b> plus his weekly class timetable (<b>Math, English, C-Programming, IT, Physics</b>) inside the <a href="#projects" data-nav="projects">Class Timetable &amp; Exam Countdown</a> project. Open it from the Projects section!`;
+
+  if (has("student", "exam", "study tips", "how to study", "revision", "scholarship", "internship"))
+    return `There's a whole <b><a href="#students" data-nav="students">For Students</a></b> section on this site: study methods that work (Pomodoro, active recall, spaced repetition), free learning resources, essential tools, a semester-by-semester skill roadmap, opportunities &amp; student income, and an exam-season survival checklist.<br><br>🌱 Tip from Aditya: start with one method, one resource, one skill — consistency beats intensity.`;
+
   if (has("education", "study", "school", "college", "degree"))
     return p.education
       ? `Aditya's education: ${esc(p.education)}`
@@ -816,6 +2344,8 @@ function aiAnswer(qRaw) {
   const kb = [
     { words: ["about", "bio", "intro", "who"], nav: "about", text: "About section" },
     { words: ["skill", "learn"], nav: "skills", text: "Skills section" },
+    { words: ["student", "study tips", "exam", "resources", "study smarter"], nav: "students", text: "For Students toolkit" },
+    { words: ["countdown", "timetable", "class schedule", "exam date", "when is exam"], nav: "projects", text: "Exam countdown & class timetable" },
     { words: ["portfolio", "gallery of work"], nav: "portfolio", text: "Portfolio" },
     { words: ["project", "code", "build"], nav: "projects", text: "Projects section" },
     { words: ["photo", "picture", "image"], nav: "gallery", text: "Gallery" },
@@ -853,22 +2383,100 @@ function setErr(id, msg) {
   if (small) small.textContent = msg || "";
 }
 function validEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }
-contactForm.addEventListener("submit", e => {
+function validPhone(v) { return /^[+\d][\d\s\-()]{5,19}$/.test(v); }
+
+/* ==========================================================================
+   13b. EMAIL DELIVERY — EmailJS sends every message straight to your inbox.
+   Only the *public* frontend key is ever used here (EmailJS's design), never
+   a secret. The owner pastes their keys in Admin → Settings → Email delivery;
+   they are stored in localStorage only, never committed to these files.
+   ========================================================================== */
+const EMAILJS_DEFAULTS = {
+  publicKey: "", serviceId: "", templateId: "", confirmTemplateId: "",
+  toEmail: "aadityapalibogati@gmail.com"
+};
+function emailjsCfg() {
+  return Object.assign({}, EMAILJS_DEFAULTS, (DATA.site && DATA.site.emailjs) || {});
+}
+function emailjsReady() {
+  const c = emailjsCfg();
+  return !!(c.publicKey && c.serviceId && c.templateId);
+}
+let emailjsLoading = null;
+function loadEmailJS() {
+  if (window.emailjs) return Promise.resolve(window.emailjs);
+  if (emailjsLoading) return emailjsLoading;
+  emailjsLoading = new Promise((resolve, reject) => {
+    const s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
+    s.onload = () => resolve(window.emailjs || null);
+    s.onerror = () => { emailjsLoading = null; reject(new Error("sdk-load-failed")); };
+    document.head.appendChild(s);
+  });
+  return emailjsLoading;
+}
+function prettyWhen(d) {
+  try {
+    return new Date(d).toLocaleString(undefined, { year: "numeric", month: "long", day: "numeric", hour: "2-digit", minute: "2-digit" });
+  } catch (e) { return new Date(d).toISOString(); }
+}
+async function sendContactEmail(msg) {
+  const cfg = emailjsCfg();
+  if (!cfg.publicKey || !cfg.serviceId || !cfg.templateId) {
+    const err = new Error("Email delivery not configured");
+    err.code = "NOT_CONFIGURED";
+    throw err;
+  }
+  const sdk = await loadEmailJS();
+  if (!sdk || typeof sdk.send !== "function") throw new Error("sdk-unavailable");
+  const params = {
+    to_email: cfg.toEmail || EMAILJS_DEFAULTS.toEmail,
+    title: "New Message Received From Your Website",
+    from_name: msg.name,
+    from_email: msg.email,
+    visitor_email: msg.email,
+    phone: msg.phone || "Not provided",
+    subject: msg.subject,
+    message: msg.message,
+    submitted_at: prettyWhen(msg.date || Date.now()),
+    reply_to: msg.email,
+    site_name: "Aditya Pali Bogati — My Digital World",
+    site_url: location.href.split("#")[0]
+  };
+  const opts = { publicKey: cfg.publicKey };
+  await sdk.send(cfg.serviceId, cfg.templateId, params, opts);
+  // Optional: automatic confirmation email to the visitor
+  if (cfg.confirmTemplateId) {
+    try {
+      await sdk.send(cfg.serviceId, cfg.confirmTemplateId, Object.assign({}, params, { to_email: msg.email }), opts);
+    } catch (e) { /* confirmation is a nice-to-have; never fails the main send */ }
+  }
+  return true;
+}
+function mailtoFallback(msg) {
+  const body = `Name: ${msg.name}\nEmail: ${msg.email}\nPhone: ${msg.phone || "-"}\nSubject: ${msg.subject}\n\n${msg.message}`;
+  return `mailto:${EMAILJS_DEFAULTS.toEmail}?subject=${encodeURIComponent("New Message Received From Your Website — " + msg.subject)}&body=${encodeURIComponent(body)}`;
+}
+
+contactForm.addEventListener("submit", async e => {
   e.preventDefault();
   const name = $("#cf-name").value.trim(), email = $("#cf-email").value.trim(),
-        subject = $("#cf-subject").value.trim(), message = $("#cf-message").value.trim();
+        phone = $("#cf-phone").value.trim(), subject = $("#cf-subject").value.trim(),
+        message = $("#cf-message").value.trim();
   let ok = true;
   setErr("cf-name", name.length < 2 ? "Please enter your name (min 2 characters)." : "");
   if (name.length < 2) ok = false;
   setErr("cf-email", !validEmail(email) ? "Please enter a valid email address." : "");
   if (!validEmail(email)) ok = false;
+  setErr("cf-phone", phone && !validPhone(phone) ? "Enter a valid phone number (digits, +, −, spaces) or leave it empty." : "");
+  if (phone && !validPhone(phone)) ok = false;
   setErr("cf-subject", subject.length < 3 ? "Please add a subject (min 3 characters)." : "");
   if (subject.length < 3) ok = false;
   setErr("cf-message", message.length < 10 ? "Please write at least 10 characters." : "");
   if (message.length < 10) ok = false;
   if (!ok) { $("#form-status").textContent = "Please fix the highlighted fields."; $("#form-status").className = "form-status error"; return; }
 
-  // spam protection: honeypot
+  // spam protection: honeypot (hidden field only bots fill)
   if ($("#website-field").value) { $("#form-status").textContent = "Thank you! Your message was received."; $("#form-status").className = "form-status success"; contactForm.reset(); return; }
   // spam protection: too-fast submission
   if (Date.now() - formOpenedAt < 2500) { $("#form-status").textContent = "Please take a moment and try again."; $("#form-status").className = "form-status error"; return; }
@@ -878,14 +2486,39 @@ contactForm.addEventListener("submit", e => {
   if (rate.length >= 3) { $("#form-status").textContent = "Too many messages sent recently — please try again in a few minutes."; $("#form-status").className = "form-status error"; return; }
   rate.push(Date.now()); localStorage.setItem(RATE_KEY, JSON.stringify(rate));
 
-  DATA.messages.unshift({ id: uid(), name, email, subject, message, date: new Date().toISOString(), read: false });
+  const record = { id: uid(), name, email, phone, subject, message, date: new Date().toISOString(), read: false };
+  DATA.messages.unshift(record);
   saveData();
 
-  $("#form-status").textContent = `Thank you, ${name}! Your message has been delivered successfully ✅`;
-  $("#form-status").className = "form-status success";
-  toast("Message sent", "Thanks for reaching out — it's now in the inbox.", "success");
-  contactForm.reset();
-  trackEvent("contact_form_submit");
+  const status = $("#form-status"), btn = $("#cf-submit");
+  const prevLabel = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = "Sending…";
+  status.className = "form-status";
+  status.textContent = "Sending your message…";
+
+  try {
+    await sendContactEmail(record);
+    status.textContent = "Thank you for contacting me! Your message has been sent successfully.";
+    status.className = "form-status success";
+    toast("Message sent", "Your message has reached Aditya's inbox.", "success");
+    contactForm.reset();
+    trackEvent("contact_form_submit");
+    trackEvent("contact_email_sent");
+  } catch (err) {
+    status.className = "form-status error";
+    if (err && err.code === "NOT_CONFIGURED") {
+      status.innerHTML = `Your message has been saved. Automatic email delivery isn't switched on yet — the owner can enable it in <b>Admin → Settings</b>, or you can <a href="${mailtoFallback(record)}">send it by email instead</a>.`;
+      toast("Saved — email not configured yet", "Owner: add your EmailJS keys in Admin → Settings → Email delivery.", "info", 5000);
+    } else {
+      status.innerHTML = `Your message is saved, but the email service couldn't be reached. You can <a href="${mailtoFallback(record)}">send it by email instead</a>.`;
+      toast("Delivery failed", "Message saved — please retry or use the email link.", "error", 4200);
+    }
+    trackEvent("contact_form_submit");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = prevLabel;
+  }
 });
 
 /* ==========================================================================
@@ -989,9 +2622,20 @@ function tickClock() {
 setInterval(tickClock, 1000); tickClock();
 $("#current-year").textContent = new Date().getFullYear();
 
-const revealObs = new IntersectionObserver(entries => entries.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add("show"); revealObs.unobserve(e.target); }
-}), { threshold: 0.12 });
+const revealObs = new IntersectionObserver(entries => {
+  const entering = entries.filter(e => e.isIntersecting);
+  entering.forEach((e, i) => {
+    const el = e.target;
+    if (!reduceMotion) {
+      // choreography: stagger everything entering in the same batch
+      const delay = Math.min(i * 90, 540);
+      el.style.transitionDelay = delay + "ms";
+      setTimeout(() => { el.style.transitionDelay = ""; }, delay + 950);
+    }
+    el.classList.add("show");
+    revealObs.unobserve(el);
+  });
+}, { threshold: 0.12 });
 function observeReveals() { $$(".reveal:not(.show)").forEach(el => revealObs.observe(el)); }
 
 /* ==========================================================================
