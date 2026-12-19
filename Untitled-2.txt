@@ -1,0 +1,14 @@
+
+#include<stdio.h>
+#include<conio.h>
+int main()
+{
+int a,b,;
+printf ("enter any two numbers as a and b");
+scanf ("%d%d",&a,&b);
+a = b;
+b = a;
+printf ("%d=a && %d=b"a,b);
+getch();
+return 0;
+}
