@@ -1,0 +1,9 @@
+# Netlify: serve the SPA entry point for every path so deep links and refreshes
+# never return a 404. Real files (assets, favicon, robots.txt) are matched first.
+#
+# /api is listed first on purpose: there is no Node process on a static host, so
+# rewriting it to index.html would hand the app HTML with a 200 and hide the
+# problem. Answer honestly with a 404 instead — the client turns that into a
+# plain "question service is not connected" message, never a raw 404 on screen.
+/api/*    /404.html   404
+/*        /index.html 200

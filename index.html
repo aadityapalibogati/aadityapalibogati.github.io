@@ -21,8 +21,28 @@
       rel="stylesheet"
     />
     <title>DR CHETAN NOTES | CEE Preparation Platform</title>
-    <script type="module" crossorigin src="/assets/index-BIySLNHS.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Bru3si7S.css">
+    <script>
+      /*
+       * Static hosts that cannot rewrite URLs answer a deep link with public/404.html,
+       * which hands the requested path over as "/?/subject/mathematics". Restore the
+       * real address before the router boots so the correct page renders and the URL
+       * stays clean. Runs before the deferred module script, so React sees the final path.
+       */
+      (function (l) {
+        if (l.search && l.search.charAt(1) === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(null, '', l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+    <script type="module" crossorigin src="/assets/index-Dne6LFII.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-ziXannc9.css">
   </head>
   <body>
     <div id="root"></div>

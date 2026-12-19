@@ -1,72 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>404 | Aditya Pali Bogati — My Digital World</title>
-<style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{
-    min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;
-    font-family:'Inter',system-ui,-apple-system,sans-serif;color:#eef2ff;
-    background:#05070f;overflow:hidden;position:relative;
-  }
-  .bg{position:absolute;inset:-20%;background:
-    radial-gradient(600px 380px at 20% 30%,rgba(79,140,255,.20),transparent 62%),
-    radial-gradient(640px 420px at 80% 70%,rgba(139,92,246,.20),transparent 62%),
-    radial-gradient(460px 320px at 60% 15%,rgba(34,211,238,.14),transparent 60%);
-    animation:drift 16s ease-in-out infinite alternate;filter:hue-rotate(0deg)}
-  @keyframes drift{to{transform:translate3d(-3%,3%,0) scale(1.06)}}
-  .orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;animation:float 8s ease-in-out infinite}
-  .o1{width:80px;height:80px;top:18%;left:10%;background:linear-gradient(135deg,rgba(79,140,255,.7),transparent)}
-  .o2{width:54px;height:54px;bottom:20%;right:14%;background:linear-gradient(135deg,rgba(139,92,246,.7),transparent);animation-delay:-3s}
-  .o3{width:38px;height:38px;top:30%;right:26%;background:linear-gradient(135deg,rgba(34,211,238,.7),transparent);animation-delay:-5s}
-  @keyframes float{50%{transform:translateY(-26px) translateX(10px)}}
-  .card{position:relative;max-width:560px;padding:54px 40px;border-radius:28px;
-    background:rgba(255,255,255,.045);border:1px solid rgba(148,163,216,.16);
-    backdrop-filter:blur(16px);box-shadow:0 34px 80px rgba(0,0,0,.5);
-    animation:in .8s cubic-bezier(.22,1,.36,1) both}
-  @keyframes in{from{opacity:0;transform:translateY(28px) scale(.97)}}
-  .code{font-family:'Sora',system-ui,sans-serif;font-size:clamp(5rem,18vw,9rem);font-weight:800;line-height:1;
-    background:linear-gradient(120deg,#4f8cff,#8b5cf6,#22d3ee);-webkit-background-clip:text;background-clip:text;
-    -webkit-text-fill-color:transparent;letter-spacing:-.03em;animation:glow 3s ease-in-out infinite alternate}
-  @keyframes glow{to{filter:drop-shadow(0 0 24px rgba(79,140,255,.55))}}
-  h1{font-family:'Sora',system-ui,sans-serif;font-size:clamp(1.3rem,4vw,1.9rem);font-weight:700;margin:14px 0 12px}
-  p{color:#9aa7c7;font-size:.98rem;line-height:1.7}
-  .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;
-    font-family:'Sora',system-ui,sans-serif;font-weight:600;font-size:.93rem;cursor:pointer;
-    border:1px solid transparent;transition:.35s cubic-bezier(.22,1,.36,1);text-decoration:none}
-  .btn:hover{transform:translateY(-3px)}
-  .primary{background:linear-gradient(120deg,#4f8cff,#8b5cf6,#22d3ee);color:#fff;box-shadow:0 10px 26px rgba(79,140,255,.32)}
-  .primary:hover{box-shadow:0 16px 38px rgba(79,140,255,.45)}
-  .ghost{border-color:rgba(148,163,216,.32);color:#eef2ff;background:rgba(255,255,255,.045)}
-  .ghost:hover{border-color:#4f8cff}
-  .hint{margin-top:26px;font-size:.8rem;color:#6d7a9c}
-  kbd{font-size:.72rem;padding:3px 8px;border-radius:6px;background:rgba(255,255,255,.07);
-    border:1px solid rgba(148,163,216,.24);color:#9aa7c7;font-family:inherit}
-  footer{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:.8rem;color:#6d7a9c}
-  footer b{color:#9aa7c7}
-</style>
-</head>
-<body>
-  <div class="bg" aria-hidden="true"></div>
-  <i class="orb o1" aria-hidden="true"></i>
-  <i class="orb o2" aria-hidden="true"></i>
-  <i class="orb o3" aria-hidden="true"></i>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0b1230" />
+    <title>DR CHETAN NOTES | CEE Preparation Platform</title>
+    <!--
+      Single-page-app fallback for static hosts that answer a missing path with a
+      custom 404 page (GitHub Pages and similar). Instead of showing a 404 we send
+      the visitor back to the app with the requested path packed into the query
+      string, e.g. /?/subject/mathematics. That address always exists, so the loop
+      cannot repeat; index.html unpacks it and restores the real URL.
 
-  <main class="card">
-    <div class="code">404</div>
-    <h1>This page drifted out of my digital world</h1>
-    <p>The link you followed doesn't exist — but the good news is, you're only one click away from everything worth seeing.</p>
-    <div class="actions">
-      <a class="btn primary" href="index.html">⌂ Back to My Digital World</a>
-      <a class="btn ghost" href="index.html#contact">✉ Contact Aditya</a>
-    </div>
-    <p class="hint">Tip: on the main site press <kbd>Ctrl</kbd> + <kbd>K</kbd> to search sections, projects and skills.</p>
-  </main>
-
-  <footer>© <span id="y"></span> <b>Aditya Pali Bogati</b> · Mahendranagar, Nepal</footer>
-  <script>document.getElementById("y").textContent=new Date().getFullYear();</script>
-</body>
+      If the site is mounted under a sub-path (https://user.github.io/dr-chetan-notes/),
+      set pathSegmentsToKeep to 1 so the sub-path is preserved by the redirect.
+    -->
+    <script>
+      (function () {
+        var pathSegmentsToKeep = 0;
+        var l = window.location;
+        // Already at the site root: there is no path to hand back to the app.
+        // Redirecting here would append "/?/" forever, so never touch it.
+        var rest = l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/');
+        if (!rest) return;
+        l.replace(
+          l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+          l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+          l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+          (l.search && l.search !== '?' ? '?' + l.search.replace(/&/g, '~and~').slice(1) : '') +
+          l.hash.replace(/&/g, '~and~')
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
 </html>
