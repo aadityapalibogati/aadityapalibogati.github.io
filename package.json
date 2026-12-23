@@ -1,35 +1,28 @@
 {
-  "name": "dr-chetan-notes",
+  "name": "hotel-himalayan-palace",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "DR CHETAN NOTES - The Ultimate CEE Preparation Platform",
+  "description": "Hotel Himalayan Palace - Premium hotel & restaurant website, Lakeside Road, Pokhara, Nepal",
   "scripts": {
-    "dev": "concurrently -n server,client -c blue,magenta \"npm:dev:server\" \"npm:dev:client\"",
-    "dev:server": "node --watch --watch-path=server server/index.js",
-    "dev:client": "vite",
+    "dev": "vite",
     "build": "vite build",
-    "seed": "node server/seed/run.js",
-    "validate": "node server/seed/validate.js",
-    "start": "node server/index.js"
+    "preview": "vite preview --port 4173",
+    "postinstall": "node scripts/patch-rollup.cjs"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.21.2",
+    "framer-motion": "^11.11.17",
+    "lucide-react": "^0.462.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.28.0"
   },
   "devDependencies": {
+    "@rollup/wasm-node": "^4.71.0",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
-    "concurrently": "^9.1.0",
     "postcss": "^8.4.49",
-    "tailwindcss": "^3.4.17",
-    "vite": "^6.0.7"
-  },
-  "//": "This machine's Application Control policy blocks native .node addons, so Rollup runs as official WASM.",
-  "overrides": {
-    "rollup": "npm:@rollup/wasm-node@^4"
+    "tailwindcss": "^3.4.15",
+    "vite": "^5.4.11"
   }
 }

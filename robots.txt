@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+
+# Hotel Himalayan Palace — sitemap can be added once the final domain is live:
+# Sitemap: https://your-domain.com/sitemap.xml

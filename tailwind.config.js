@@ -1,84 +1,86 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
     extend: {
       colors: {
-        navy: {
-          50: '#eef2ff',
-          100: '#dfe6ff',
-          200: '#c4d0ff',
-          300: '#9db1ff',
-          400: '#7289fb',
-          500: '#4c63f2',
-          600: '#3a4ce6',
-          700: '#2f3cca',
-          800: '#2a35a4',
-          900: '#1b245e',
-          950: '#0b1230',
+        /* "espresso" is the brand's DEEP NAVY token (kept from the original
+           design system so every component class stays consistent). */
+        espresso: {
+          50: '#f4f7fb',
+          100: '#e7edf6',
+          200: '#ccd9ec',
+          300: '#a6bcd9',
+          400: '#7b96c1',
+          500: '#5a77a8',
+          600: '#465e8c',
+          700: '#3a4d72',
+          800: '#2c3c5b',
+          900: '#1a2943',
+          950: '#0b1728',
         },
-        royal: {
-          50: '#f3f1ff',
-          100: '#ebe6ff',
-          200: '#d9d0ff',
-          300: '#bdabff',
-          400: '#9b7dff',
-          500: '#7c4dff',
-          600: '#6d2ff5',
-          700: '#5f1fe0',
-          800: '#4f1bb8',
-          900: '#421a95',
+        cream: {
+          DEFAULT: '#faf6ef', /* warm ivory / beige-white */
+          soft: '#f5efe4',
+          deep: '#efe6d6',
+        },
+        caramel: {
+          DEFAULT: '#b0824a', /* warm bronze */
+          light: '#d3a86c',
+          dark: '#8f6535',
         },
         gold: {
-          300: '#fcd97f',
-          400: '#f9c74f',
-          500: '#f5b942',
-          600: '#e09e22',
+          DEFAULT: '#d4af37',
+          light: '#ecd27e',
+          dark: '#b08f2b',
         },
+        mocha: '#1c2942',
       },
       fontFamily: {
-        display: ['Sora', 'system-ui', 'sans-serif'],
-        body: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        display: ['"Playfair Display"', 'Georgia', 'serif'],
+        body: ['"Inter"', 'system-ui', 'sans-serif'],
+        accent: ['"Cormorant Garamond"', 'Georgia', 'serif'],
       },
       boxShadow: {
-        card: '0 10px 30px -12px rgba(11, 18, 48, 0.35)',
-        glow: '0 0 40px -8px rgba(124, 77, 255, 0.55)',
+        soft: '0 10px 40px -12px rgba(11, 23, 40, 0.16)',
+        card: '0 18px 50px -20px rgba(11, 23, 40, 0.35)',
+        glow: '0 0 0 1px rgba(212, 175, 55, 0.35), 0 12px 40px -16px rgba(212, 175, 55, 0.55)',
       },
       keyframes: {
-        floaty: {
-          '0%,100%': { transform: 'translateY(0px)' },
-          '50%': { transform: 'translateY(-14px)' },
+        float: {
+          '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+          '50%': { transform: 'translateY(-16px) rotate(3deg)' },
+        },
+        'float-slow': {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-26px)' },
+        },
+        'dust-drift': {
+          '0%': { transform: 'translate3d(0, -8vh, 0)', opacity: '0' },
+          '12%': { opacity: '0.6' },
+          '88%': { opacity: '0.45' },
+          '100%': { transform: 'translate3d(34px, 108vh, 0)', opacity: '0' },
         },
         shimmer: {
-          '0%': { backgroundPosition: '-400px 0' },
-          '100%': { backgroundPosition: '400px 0' },
+          '0%': { backgroundPosition: '-200% 0' },
+          '100%': { backgroundPosition: '200% 0' },
         },
-        pop: {
-          '0%': { transform: 'scale(0.6)', opacity: '0' },
-          '70%': { transform: 'scale(1.08)', opacity: '1' },
-          '100%': { transform: 'scale(1)' },
+        'pulse-ring': {
+          '0%': { transform: 'scale(0.9)', opacity: '0.7' },
+          '100%': { transform: 'scale(1.6)', opacity: '0' },
         },
-        slideUp: {
-          '0%': { transform: 'translateY(24px)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
-        },
-        drawline: {
-          '0%': { strokeDashoffset: '400' },
-          '100%': { strokeDashoffset: '0' },
-        },
-        confetti: {
-          '0%': { transform: 'translateY(0) rotate(0deg)', opacity: '1' },
-          '100%': { transform: 'translateY(220px) rotate(540deg)', opacity: '0' },
+        wiggle: {
+          '0%, 100%': { transform: 'rotate(-3deg)' },
+          '50%': { transform: 'rotate(3deg)' },
         },
       },
       animation: {
-        floaty: 'floaty 6s ease-in-out infinite',
-        shimmer: 'shimmer 1.6s linear infinite',
-        pop: 'pop .45s cubic-bezier(.2,.9,.3,1.4) both',
-        slideUp: 'slideUp .5s ease both',
-        drawline: 'drawline 1.4s ease forwards',
-        confetti: 'confetti 1.4s ease-in forwards',
+        float: 'float 6s ease-in-out infinite',
+        'float-slow': 'float-slow 9s ease-in-out infinite',
+        'dust-drift': 'dust-drift linear infinite',
+        shimmer: 'shimmer 2.4s linear infinite',
+        'pulse-ring': 'pulse-ring 1.8s ease-out infinite',
+        wiggle: 'wiggle 2.5s ease-in-out infinite',
       },
     },
   },

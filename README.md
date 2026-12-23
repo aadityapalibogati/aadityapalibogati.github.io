@@ -1,138 +1,163 @@
-# DR CHETAN NOTES — The Ultimate CEE Preparation Platform
+# Hotel Himalayan Palace — Website
 
-A complete, production-ready educational platform for CEE (Common Entrance Examination)
-preparation: subject folders, chapter-wise MCQ practice, two practice modes with instant
-tick/cross feedback, timed mock tests, performance analytics, a motivation zone and a full
-administrator panel.
+Premium multi-page website for **Hotel Himalayan Palace**, Lakeside Road, Pokhara, Kaski, Nepal
+(Founder: **Ashwin Bist**). Rooms & suites, an on-site restaurant with online food ordering,
+room **and** table reservations with live availability, gallery, facilities, local area guide,
+reviews, secure admin dashboard — built with React 18 + Vite + Tailwind CSS + Framer Motion.
 
-**No login system:** the app opens straight into the dashboard. A single local user owns all
-progress (tests, bookmarks, goals, streaks), and the admin panel is open to anyone using the
-app — nothing is gated behind accounts.
-
-## Tech stack
-
-| Layer      | Technology                                             |
-| ---------- | ------------------------------------------------------ |
-| Frontend   | React 18 + Vite 6 + Tailwind CSS 3 (SPA, dark/light)   |
-| Backend    | Node.js + Express 4 (REST API)                         |
-| Database   | SQLite via Node's built-in `node:sqlite` (zero native modules) |
-| Identity   | Single implicit local user — no login, no tokens       |
-| Charts     | Hand-rolled animated SVG (no heavy chart dependency)   |
+---
 
 ## Quick start
 
 ```bash
-npm install          # install dependencies
-npm run seed         # create syllabus, accounts, quotes, mock tests & question bank
-npm run dev          # API on :4000 + Vite dev server on :5173
+npm install          # also runs scripts/patch-rollup.cjs (WASM fallback for Rollup)
+npm run dev          # http://localhost:5173
+npm run build        # production build → dist/
+npm run preview      # serve the production build
 ```
 
-Open **http://localhost:5173**
+No backend, no API keys, no environment variables are required to run the site.
 
-Production:
+---
 
-```bash
-npm run build        # builds the frontend into dist/
-npm start            # Express serves the API + dist/ on http://localhost:4000
+## Design language
+
+| Token | Value | Use |
+| --- | --- | --- |
+| Navy | `#0b1728` (`espresso-950…`) | Hero, footer, dark sections |
+| Gold | `#d4af37` / `#ecd27e` | Accents, CTAs, badges |
+| Bronze | `#b0824a` (`caramel`) | Secondary accents |
+| Ivory | `#faf6ef` (`cream`) | Page background |
+| Display font | Playfair Display | Headings |
+| Body font | Inter | Copy |
+
+Animations: branded loader, scroll reveals, counters, gold-dust particles, marquee,
+floating **Book Now** button, WhatsApp/call button, back-to-top with scroll progress.
+Everything respects `prefers-reduced-motion`.
+
+---
+
+## Pages & routes
+
+| Route | Page |
+| --- | --- |
+| `/` | Home — hero, highlights, featured rooms, dining preview, gallery strip, offers, founder, reviews, area guide, CTA |
+| `/about` | About + founder Ashwin Bist |
+| `/rooms` | Rooms & Suites — details modal, month availability calendar, sample rates |
+| `/restaurant` | Restaurant — atmosphere, 12 categories, signature dishes |
+| `/menu` | Food Menu — search, category filters, veg toggle, dish modal, add to cart |
+| `/gallery` | Gallery — 10 categories, masonry, lightbox |
+| `/facilities` | Facilities (only services the hotel has confirmed) |
+| `/reservations` | **Room** and **Table** reservation forms with double-booking prevention |
+| `/contact` | Contact form + honest contact/map cards |
+| `/faq` | FAQ accordion |
+| `/policies/:key` | Privacy, Terms, Cancellation, Refund, Hotel Rules |
+| `/area-guide` | Local area guide (approx. distances only) |
+| `/orders` | Order tracking — six status steps, lookup by reference |
+| `/payments` | Scan & Pay / payment methods (no fake QR codes) |
+| `/login`, `/account` | Guest sign-in (local mode) + account page |
+| `/admin` | PIN-protected admin dashboard |
+
+---
+
+## Admin dashboard (`/admin`)
+
+On first visit the hotel creates a **private PIN** (only a salted SHA-256 hash is stored,
+never the plain PIN). 5 wrong attempts trigger a lockout; sessions expire after 2 hours.
+
+Panels: **Overview** (stats, recent orders/reservations, moderation queue, setup checklist) ·
+**Orders** (7 statuses: Order Received → Confirmed → Preparing → Ready for Pickup → Out for
+Delivery → Delivered / Cancelled) · **Reservations** (rooms + tables, confirm/cancel) ·
+**Rooms** (rates, inventory `count`, amenities, photos) · **Menu** (12 categories, 72 sample
+dishes, availability toggles) · **Payments** (verify guest references) · **Reviews**
+(moderation — nothing is published automatically) · **Inbox** · **Offers** · **Settings**
+(contact, hours, delivery zones, VAT/service %, coupons, QR, founder bio, legal text,
+import/export/reset).
+
+> Local mode: all data lives in the browser's `localStorage` under the `hhp:` namespace.
+> For a public multi-device deployment, swap the data/auth layer for Firebase — slots are
+> in `.env.example`. See “Production hardening” below.
+
+---
+
+## Honesty rules built into the code
+
+This site never fabricates business information:
+
+- **No invented phone numbers, e-mails, QR codes or account numbers.** Empty fields render a
+  friendly *“not configured yet — add it in Admin → Settings”* state instead of a fake button.
+- **No fake payment QR.** `/payments` shows an “official QR not uploaded” tile until the owner
+  uploads the real bank/wallet QR.
+- **Sample prices are labelled.** All room rates and menu prices are editable samples in NPR
+  and are marked as such; the hotel confirms the final amount.
+- **No fake testimonials.** Seeded review cards are flagged `isSample` and displayed with a
+  “Sample” badge; real submissions are stored as `approved: false` until moderated.
+- **Placeholder photos.** Unsplash images are labelled placeholders (gallery ribbons,
+  “Sample portrait” on the founder) until the hotel supplies its own photographs.
+- **Verified-only distances.** Area-guide entries keep the “Approx.” prefix and are editable.
+- **WhatsApp hand-off instead of fake success.** Orders/reservations are only claimed as
+  delivered when WhatsApp actually opened with the message; otherwise the UI says so plainly.
+
+---
+
+## Environment variables (optional)
+
+Copy `.env.example` → `.env` if you prefer file-based configuration:
+
+```
+VITE_CONTACT_PHONE=      # front-desk number
+VITE_WHATSAPP_NUMBER=    # international, no "+", e.g. 97798XXXXXXXX
+VITE_CONTACT_EMAIL=      # reservations e-mail
+VITE_FIREBASE_*          # optional Firebase slots for production
 ```
 
-No accounts to create — everything works immediately for the single local user.
+---
 
-## Scripts
+## Production hardening (before going live)
 
-| Script              | Purpose                                              |
-| ------------------- | ---------------------------------------------------- |
-| `npm run dev`       | Run API + frontend dev server together               |
-| `npm run dev:server`| API only (auto-restarts on changes)                  |
-| `npm run dev:client`| Vite dev server only                                 |
-| `npm run seed`      | Idempotent seed — fills only chapters that are empty |
-| `npm run seed -- --fresh` | **Wipes and regenerates the entire question bank** |
-| `npm run validate`  | Validates the whole question bank (schema, uniqueness, enums) |
-| `npm run build`     | Production frontend build                            |
-| `npm start`         | Production server (serves `dist/` + API)             |
+1. **Auth**: the admin PIN gate and guest accounts are *browser-local*. Replace
+   `src/lib/auth.js` + `src/lib/account.js` with Firebase Authentication (or any server-side
+   auth). Never hardcode a password in frontend code — anything shipped to the browser can be read.
+2. **Data**: replace `src/lib/storage.js` reads/writes with Firestore (or your API). The rest
+   of the app only talks to `SiteContext`, so the swap is contained.
+3. **Contact form**: currently stored in the dashboard inbox. Point it at Formspree/Brevo/
+   your API, or keep the WhatsApp hand-off.
+4. **SEO**: `index.html` carries meta, Open Graph and Hotel JSON-LD. Add a sitemap and your
+   production domain when deploying.
+5. **Images**: replace every placeholder photo with real hotel photographs via Admin.
 
-## Feature map
-
-- **Home (`/`)** — hero with animated educational glyphs, CEE PREPARATION branding,
-  subject folders, progress overview (streak, attempted, correct/incorrect, accuracy), quote of the day.
-- **Subjects (`/subjects`, `/subject/:slug`)** — 11 subject folders → 127 chapters with per-chapter
-  question counts and personal accuracy.
-- **Practice setup (`/practice/:subject/:chapter`)** — question counts (10–200, custom, unlimited),
-  4 question categories, 4 difficulty levels, instant-feedback vs exam mode, optional timer.
-- **Test player (`/test/:id`)** — timer, question navigation panel, remaining counter, keyboard
-  shortcuts (1–4, ←/→), instant ✓/✗ with green/red highlighting and explanations, or hidden
-  answers until submission. Unanswered questions are recorded as **skipped**, never incorrect.
-- **Results (`/results/:id`)** — score cards, animated donut/bars, subject-wise and chapter-wise
-  breakdown, review-all-answers, retry-incorrect, practice-weak-chapters, take-another-test.
-- **Mock tests (`/mock-tests`)** — full-length and subject-wise timed papers, balanced across
-  subjects, randomised, no repeats.
-- **Motivation zone (`/motivation`)** — quote of the day, daily goals with celebration animation,
-  30-day streak heatmap, weekly challenge, achievement badges, milestones, weekly activity chart.
-- **Student dashboard (`/dashboard`)** — study time, accuracy, chapter completion, weak areas,
-  saved questions / revision / difficult lists, incorrect-question history, recent results.
-- **Search (`/search`)** — keyword + subject + category + difficulty filtering over the whole bank.
-- **Admin (`/admin`)** — overview statistics, subject/chapter CRUD, question CRUD with editor,
-  CSV bulk import, mock-test configuration, student performance table.
-
-## Question bank integrity policy
-
-- Questions are **generated from verified academic templates** (computed answers, checked
-  distractors) and validated by `npm run validate` (schema, unique stems, unique options,
-  valid answer index, enum checks).
-- **`pyq` (Previous-Year) is a protected tag.** It may only be used together with
-  `verified=yes` and a source year — the API rejects unverified PYQ submissions. The seed bank
-  contains **no** fabricated past-paper questions; use the CSV importer to add genuinely
-  source-verified ones.
-- **`expected` questions are labelled predictions** derived from syllabus weightage — the UI
-  explicitly states they are *not* actual examination questions.
-- **Logical & conceptual mathematics pack** — 2,000 reasoning-driven maths questions (100 per
-  chapter across all 20 mathematics chapters) built from computed-answer templates and tagged
-  `logical` (analysis) or `new` (conceptual practice). Full-length mocks draw **balanced across
-  subjects**, so the larger maths bank can never dominate a paper.
-
-### CSV import format
-
-```
-subject,chapter,category,difficulty,topic,stem,opt1,opt2,opt3,opt4,answer,explanation,year,verified
-Physics,Kinematics,new,medium,Equation of motion,"A body starts from rest…",10 m,25 m,15 m,50 m,B,"s = ½at²…",,no
-```
-
-`answer` accepts `A–D` or `0–3`. Missing subjects/chapters are created automatically.
-Download the template from **Admin → CSV Import**.
+---
 
 ## Project structure
 
 ```
-dr-chetan-notes/
-├── server/
-│   ├── index.js              # Express app (API + static frontend)
-│   ├── db.js                 # SQLite schema & helpers (node:sqlite)
-│   ├── auth.js               # single local user + request middleware (no login)
-│   ├── syllabus.js           # 11 subjects · 127 chapters (single source of truth)
-│   ├── routes/               # auth, catalog, test, progress, admin
-│   └── seed/
-│       ├── run.js            # idempotent seeder
-│       ├── validate.js       # question bank validator
-│       ├── lib.js            # RNG + makeQ validation helpers
-│       ├── quotes.js         # motivation zone quotes
-│       └── generators/*.js   # per-subject question generators
-├── src/
-│   ├── pages/                # Home, Subjects, PracticeSetup, TestPlayer, Results…
-│   ├── components/           # Navbar, charts, icons, modals, toasts…
-│   ├── context/              # Auth & theme contexts
-│   └── lib/                  # api client, formatters
-└── dist/                     # production build (npm run build)
+src/
+├── App.jsx                 # routes
+├── main.jsx                # providers (Site, Cart, Account, Toast)
+├── config/site.js          # owner-editable defaults (settings + legal)
+├── context/                # SiteContext (all data), CartContext, AccountContext, ToastContext
+├── data/                   # rooms, menu (12 cats/72 items), gallery (10 cats/30 photos),
+│                           # attractions, facilities, faqs, reviews, offers
+├── pages/                  # one file per route (incl. Admin)
+├── sections/               # Home page sections
+├── components/             # Navbar, Footer, Logo, PageHeader, CartDrawer,
+│                           # CheckoutModal, Lightbox, SmartImage, Effects, Loader…
+├── admin/                  # dashboard panels + shared ui.jsx
+└── lib/                    # utils, status vocabularies, storage, auth, account,
+                            # hash, whatsapp builders, image optimiser
 ```
 
-## Environment variables
+---
 
-```
-PORT=4000
-DB_PATH=./data/drchetan.db
-```
+## Scripts
 
-## Note on this machine
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Vite dev server (port 5173) |
+| `npm run build` | Production build |
+| `npm run preview` | Preview the build (port 4173) |
+| `postinstall` | `scripts/patch-rollup.cjs` — WASM Rollup fallback (do not remove) |
 
-Windows Application Control blocks native `.node` addons here, so `package.json` overrides
-`rollup` with the official `@rollup/wasm-node` build (pure WASM, identical API). Keep this
-override if you deploy on the same machine; it is safe everywhere else too.
+---
+
+© 2026 Hotel Himalayan Palace. All Rights Reserved.
